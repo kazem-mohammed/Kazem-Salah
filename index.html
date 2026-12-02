@@ -1,990 +1,898 @@
-<!doctype html>
-<html lang="en" dir="ltr" data-theme="dark">
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Kazem Salah — Junior Media Buyer &amp; Data Scientist | Digital Portfolio</title>
-<meta name="description" content="Kazem Salah — Junior Media Buyer and Data Scientist in Sohag, Egypt. Paid social campaigns, A/B testing, KPI reporting, and six live digital-menu websites built for restaurants, cafés and dessert brands.">
-<meta name="author" content="Kazem Salah">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<link rel="canonical" href="https://kazem-salah.github.io/">
-<meta name="theme-color" content="#05070B" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#F5F7FA" media="(prefers-color-scheme: light)">
-
-<meta property="og:type" content="profile">
-<meta property="og:site_name" content="Kazem Salah — Portfolio">
-<meta property="og:title" content="Kazem Salah — Junior Media Buyer &amp; Data Scientist">
-<meta property="og:description" content="Paid social campaigns, performance analytics and six live digital-menu websites for restaurants, cafés and dessert brands.">
-<meta property="og:url" content="https://kazem-salah.github.io/">
-<meta property="og:locale" content="en_US">
-<meta property="og:locale:alternate" content="ar_EG">
-<meta property="og:image" content="assets/img/profile/kazem-formal.jpg">
-<meta property="og:image:alt" content="Kazem Salah in a suit wearing a Leadership Development Institute badge">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kazem Salah — Media Buyer · Data Scientist · Web Builder</title>
+<meta name="description" content="Kazem Salah — Junior Media Buyer & Data Scientist. Paid social, analytics and 10 live web builds for real businesses.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kazem Salah — Media Buyer · Data Scientist · Web Builder">
+<meta property="og:description" content="Kazem Salah — Junior Media Buyer & Data Scientist. Paid social, analytics and 10 live web builds for real businesses.">
+<meta property="og:url" content="https://phishscope-ops.github.io/kazem-portfolio/">
+<meta property="og:image" content="https://phishscope-ops.github.io/kazem-portfolio/assets/img/og-cover.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Kazem Salah — Junior Media Buyer &amp; Data Scientist">
-<meta name="twitter:description" content="Paid social campaigns, performance analytics and six live digital-menu websites.">
-<meta name="twitter:image" content="assets/img/profile/kazem-formal.jpg">
-
+<meta name="twitter:title" content="Kazem Salah — Media Buyer · Data Scientist · Web Builder">
+<meta name="twitter:description" content="Kazem Salah — Junior Media Buyer & Data Scientist. Paid social, analytics and 10 live web builds for real businesses.">
+<meta name="twitter:image" content="https://phishscope-ops.github.io/kazem-portfolio/assets/img/og-cover.png">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="assets/img/favicon.svg">
-<link rel="manifest" href="site.webmanifest">
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="image" href="assets/img/profile/kazem-formal.jpg" fetchpriority="high">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/styles.css">
-
-<script>
-  /* Applied before paint to avoid a flash of the wrong theme. */
-  (function () {
-    try {
-      /* Default = dark: it carries the amber/teal identity best.
-         "system" stays available as an explicit choice. */
-      var stored = localStorage.getItem('ks-theme') || 'dark';
-      var resolved = stored === 'system'
-        ? (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark')
-        : stored;
-      document.documentElement.setAttribute('data-theme', resolved);
-      document.documentElement.setAttribute('data-theme-pref', stored);
-
-      var lang = new URLSearchParams(location.search).get('lang');
-      if (!lang) lang = localStorage.getItem('ks-lang');
-      if (lang === 'ar' || lang === 'en') {
-        document.documentElement.setAttribute('lang', lang);
-        document.documentElement.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
-      }
-    } catch (e) { /* storage blocked — defaults still apply */ }
-  })();
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Kazem Salah",
-  "alternateName": "كازم محمد صلاح",
-  "jobTitle": "Junior Media Buyer & Data Scientist",
-  "description": "Junior Media Buyer and Data Scientist working across paid social campaigns, A/B testing and KPI reporting, with six live digital-menu websites built for restaurants, cafés and dessert brands.",
-  "url": "https://kazem-salah.github.io/",
-  "image": "https://kazem-salah.github.io/assets/img/profile/kazem-formal.jpg",
-  "email": "mailto:kazemsalah77@gmail.com",
-  "telephone": "+201115116456",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Sohag",
-    "addressCountry": "EG"
-  },
-  "knowsLanguage": ["ar", "en"],
-  "sameAs": [
-    "https://www.linkedin.com/in/kazem-mohamed",
-    "https://github.com/kazem-mohammed",
-    "https://www.instagram.com/kazem.salah.3",
-    "https://www.tiktok.com/@kazem__salah",
-    "https://www.snapchat.com/add/kazem_salah22"
-  ],
-  "alumniOf": {
-    "@type": "CollegeOrUniversity",
-    "name": "Port Said University",
-    "department": "Faculty of Management Technology and Information Systems"
-  },
-  "hasCredential": {
-    "@type": "EducationalOccupationalCredential",
-    "name": "Digital Marketing, AI & Digital Marketing, Sales",
-    "credentialCategory": "certificate",
-    "recognizedBy": { "@type": "Organization", "name": "Creative Hub Port Said" }
-  },
-  "knowsAbout": [
-    "Media Buying",
-    "Paid Social Advertising",
-    "Campaign Management",
-    "A/B Testing",
-    "Conversion Rate Optimization",
-    "Google Analytics",
-    "KPI Reporting",
-    "SEO",
-    "HTML5",
-    "CSS3",
-    "JavaScript",
-    "Responsive Web Design",
-    "Digital Menus"
-  ],
-  "hasCreated": [
-    { "@type": "CreativeWork", "name": "Beetle — Food & Drinks", "url": "https://kazem-mohammed.github.io/beetle-digital-menu/" },
-    { "@type": "CreativeWork", "name": "Galal Coffee Digital Menu", "url": "https://kazem-salah.github.io/galal-coffee/" },
-    { "@type": "CreativeWork", "name": "Al-Saidi Ice Cream Digital Menu", "url": "https://kazem-salah.github.io/Al-Saidi-ice-cream/" },
-    { "@type": "CreativeWork", "name": "Abo Rawia Digital Menu", "url": "https://kazem-salah.github.io/abo_rawia-/" },
-    { "@type": "CreativeWork", "name": "Baba Wael Digital Menu", "url": "https://kazem-salah.github.io/BABA-WAEL/" },
-    { "@type": "CreativeWork", "name": "Set Elsham Digital Menu", "url": "https://kazem-salah.github.io/Set-Elsham/" }
-  ]
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6fafe; --bg2:#e9f3fc; --card:#ffffff; --card2:#f0f8ff;
+  --line:rgba(7,60,110,.14); --text:#0b2740; --muted:#4d6a86; --accent:#0284c7; --accent2:#0ea5e9; --gold:#0284c7;
+  --grad:linear-gradient(120deg,#0284c7,#38bdf8);
+  --radius:20px; --font-en:'Space Grotesk','Inter',sans-serif; --font-body:'Inter','IBM Plex Sans Arabic',sans-serif;
 }
-</script>
+[dir="rtl"]{--font-body:'IBM Plex Sans Arabic','Inter',sans-serif;}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--font-body);overflow-x:hidden;line-height:1.6}
+::selection{background:var(--accent);color:#fff}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+
+/* ---------- preloader ---------- */
+#preloader{position:fixed;inset:0;background:radial-gradient(900px 620px at 50% 42%,#d8ecfd,var(--bg) 72%);z-index:1000;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:26px;transition:opacity .6s,visibility .6s}
+#preloader.done{opacity:0;visibility:hidden}
+#preloader.skip{display:none}
+.loader-stage{position:relative;width:150px;height:150px;display:grid;place-items:center}
+.loader-ico{position:absolute;inset:0;width:100%;height:100%;animation:icoSpin 14s linear infinite;opacity:.9}
+@keyframes icoSpin{to{transform:rotate(360deg)}}
+.loader-mark{font-family:var(--font-en);font-size:52px;font-weight:700;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;animation:pulse 1.4s ease-in-out infinite;filter:drop-shadow(0 0 16px rgba(2,132,199,.45)) drop-shadow(0 0 36px rgba(56,189,248,.35))}
+.loader-bar{width:180px;height:3px;background:var(--line);border-radius:99px;overflow:hidden}
+.loader-bar i{display:block;height:100%;width:40%;background:var(--grad);border-radius:99px;animation:slide 1.1s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.5;transform:scale(.97)}}
+@keyframes slide{0%{transform:translateX(-100%)}100%{transform:translateX(350%)}}
+
+/* ---------- nav ---------- */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:16px 5vw;display:flex;align-items:center;justify-content:space-between;transition:.35s;backdrop-filter:blur(0px)}
+nav.scrolled{background:rgba(246,250,254,.85);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.logo{font-family:var(--font-en);font-weight:700;font-size:22px;letter-spacing:.5px;display:flex;align-items:center;gap:10px}
+.logo b{width:38px;height:38px;border-radius:12px;background:var(--grad);display:grid;place-items:center;color:#fff;font-size:15px}
+.nav-links{display:flex;gap:28px;align-items:center}
+.nav-links a{font-size:14.5px;color:var(--muted);font-weight:500;transition:.25s;position:relative}
+.nav-links a:hover{color:var(--text)}
+.nav-links a::after{content:'';position:absolute;bottom:-5px;left:0;width:0;height:2px;background:var(--grad);transition:.3s;border-radius:2px}
+.nav-links a:hover::after{width:100%}
+.nav-cta{display:flex;gap:12px;align-items:center}
+.lang-btn{border:1px solid var(--line);border-radius:99px;padding:8px 16px;font-size:13.5px;font-weight:600;color:var(--muted);transition:.25s}
+.lang-btn:hover{color:var(--text);border-color:var(--accent)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:99px;font-weight:600;font-size:14.5px;transition:.3s;border:1px solid transparent}
+.btn-primary{background:var(--grad);color:#fff}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 34px rgba(2,132,199,.4)}
+.btn-ghost{border-color:var(--line);color:var(--text)}
+.btn-ghost:hover{border-color:var(--accent);background:rgba(2,132,199,.08)}
+.burger{display:none;flex-direction:column;gap:5px;padding:8px}
+.burger span{width:24px;height:2px;background:var(--text);border-radius:2px;transition:.3s}
+
+/* ---------- hero ---------- */
+.hero{min-height:100vh;display:flex;align-items:center;position:relative;padding:120px 5vw 60px;overflow:hidden}
+#particles{position:absolute;inset:0;z-index:0}
+.hero3d{position:absolute;inset:0;z-index:0;pointer-events:none}
+.hero-glow{position:absolute;width:640px;height:640px;border-radius:50%;filter:blur(140px);opacity:.22;z-index:0}
+.glow1{background:#38bdf8;top:-180px;left:-140px;animation:glowFloat 11s ease-in-out infinite alternate}
+.glow2{background:#7dd3fc;bottom:-220px;right:-160px;animation:glowFloat 13s ease-in-out -6s infinite alternate}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.25fr .9fr;gap:60px;align-items:center;width:100%;max-width:1240px;margin:0 auto}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13.5px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent2);border:1px solid rgba(14,165,233,.3);padding:8px 18px;border-radius:99px;margin-bottom:26px;background:rgba(14,165,233,.07)}
+.eyebrow::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--accent2);animation:pulse 1.6s infinite}
+.hero h1{font-family:var(--font-en);font-size:clamp(44px,6.4vw,84px);line-height:1.04;font-weight:700;letter-spacing:-1.5px}
+.hero h1 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-role{font-size:clamp(18px,2.2vw,24px);font-weight:600;margin-top:18px;color:var(--text)}
+.hero-lead{color:var(--muted);margin-top:16px;font-size:16.5px;max-width:56ch}
+.hero-ctas{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
+.hero-facts{display:flex;gap:34px;margin-top:44px;flex-wrap:wrap}
+.fact small{display:block;color:var(--muted);font-size:12.5px;letter-spacing:1px;text-transform:uppercase}
+.fact strong{font-size:15.5px;font-weight:600}
+.hero-visual{position:relative;display:flex;justify-content:center}
+.portrait{position:relative;width:min(360px,80%);aspect-ratio:4/5;border-radius:28px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px rgba(11,39,64,.25);transform-style:preserve-3d;transition:transform .2s ease-out}
+.portrait img{width:100%;height:100%;object-fit:cover}
+.portrait::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(11,39,64,.5));}
+.portrait-ring{position:absolute;inset:-14px;border-radius:36px;border:1px dashed rgba(2,132,199,.5);animation:spin 24s linear infinite;z-index:-1}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes glowFloat{from{transform:translate(0,0) scale(1)}to{transform:translate(60px,40px) scale(1.12)}}
+.chip{position:absolute;background:rgba(255,255,255,.88);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:16px;padding:12px 18px;font-size:13px;box-shadow:0 14px 40px rgba(11,39,64,.16);animation:float 5s ease-in-out infinite}
+.chip b{display:block;font-size:13.5px}
+.chip span{color:var(--muted);font-size:12px}
+.chip1{top:8%;left:-8%}
+.chip2{bottom:26%;right:-9%;animation-delay:1.4s}
+.chip3{bottom:-5%;left:6%;animation-delay:2.6s}
+@keyframes float{50%{transform:translateY(-12px)}}
+.scroll-hint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);color:var(--muted);font-size:12px;letter-spacing:2px;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:8px;z-index:1}
+.scroll-hint i{width:1px;height:44px;background:linear-gradient(var(--accent),transparent);animation:dropline 1.8s infinite}
+@keyframes dropline{0%{transform:scaleY(0);transform-origin:top}55%{transform:scaleY(1);transform-origin:top}56%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* ---------- stats ---------- */
+.stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2)}
+.stats-inner{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);padding:44px 5vw;gap:20px}
+.stat{text-align:center}
+.stat b{font-family:var(--font-en);font-size:clamp(30px,4vw,46px);font-weight:700;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{display:block;color:var(--muted);font-size:13.5px;margin-top:4px}
+
+/* ---------- marquee ---------- */
+.marquee{overflow:hidden;padding:26px 0;border-bottom:1px solid var(--line);white-space:nowrap}
+.marquee-track{display:inline-flex;gap:44px;animation:marq 26s linear infinite;font-family:var(--font-en);font-size:17px;font-weight:600;color:var(--muted)}
+.marquee-track em{font-style:normal;color:var(--accent)}
+@keyframes marq{to{transform:translateX(-50%)}}
+[dir="rtl"] .marquee-track{animation-name:marqR}
+@keyframes marqR{to{transform:translateX(50%)}}
+
+/* ---------- sections ---------- */
+section{padding:110px 5vw;max-width:1240px;margin:0 auto}
+.kicker{color:var(--accent2);font-size:13px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;margin-bottom:14px}
+.sec-title{font-family:var(--font-en);font-size:clamp(30px,4.4vw,52px);font-weight:700;letter-spacing:-1px;line-height:1.1}
+.sec-lead{color:var(--muted);margin-top:14px;max-width:62ch;font-size:16px}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- story ---------- */
+.story-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:54px}
+.story-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:32px;position:relative;overflow:hidden;transition:.35s}
+.story-card:hover{transform:translateY(-6px);border-color:rgba(2,132,199,.4);background:var(--card2)}
+.story-card .num{font-family:var(--font-en);font-size:56px;font-weight:700;color:transparent;-webkit-text-stroke:1px rgba(2,132,199,.55);line-height:1}
+.story-card h3{margin:14px 0 10px;font-size:19px;font-family:var(--font-en)}
+.story-card p{color:var(--muted);font-size:14.5px}
+
+/* ---------- timeline ---------- */
+.timeline{margin-top:54px;position:relative;padding-inline-start:34px}
+.timeline::before{content:'';position:absolute;inset-inline-start:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--accent),var(--accent2));border-radius:2px}
+.tl-item{position:relative;padding:0 0 42px 26px}
+[dir="rtl"] .tl-item{padding:0 26px 42px 0}
+.tl-item::before{content:'';position:absolute;inset-inline-start:-30px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.tl-item .tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--accent2);background:rgba(14,165,233,.09);border:1px solid rgba(14,165,233,.25);padding:4px 12px;border-radius:99px;margin-bottom:10px}
+.tl-item .period{color:var(--gold);font-size:13px;font-weight:600;letter-spacing:.5px}
+.tl-item h3{font-family:var(--font-en);font-size:20px;margin:6px 0 2px}
+.tl-item .meta{color:var(--text);opacity:.75;font-size:14px;font-weight:500}
+.tl-item p{color:var(--muted);font-size:14.5px;margin-top:8px;max-width:70ch}
+
+/* ---------- skills ---------- */
+.skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:54px}
+.skill-group{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px;transition:.35s}
+.skill-group:hover{border-color:rgba(14,165,233,.4);transform:translateY(-4px)}
+.skill-group h3{font-family:var(--font-en);font-size:17px;margin-bottom:18px;display:flex;align-items:center;gap:10px}
+.skill-group h3::before{content:'';width:10px;height:10px;border-radius:3px;background:var(--grad)}
+.skill-tags{display:flex;flex-wrap:wrap;gap:9px}
+.skill-tags span{font-size:13px;padding:7px 14px;border-radius:99px;background:rgba(2,132,199,.05);border:1px solid var(--line);color:var(--muted);transition:.25s}
+.skill-tags span:hover{color:var(--text);border-color:var(--accent);transform:translateY(-2px)}
+.stack-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px;justify-content:center}
+.stack-pill{display:flex;align-items:center;gap:9px;padding:11px 20px;border-radius:14px;background:var(--card);border:1px solid var(--line);font-size:13.5px;font-weight:600;transition:.3s}
+.stack-pill:hover{border-color:var(--accent2);transform:translateY(-3px)}
+.stack-pill small{display:block;color:var(--muted);font-weight:400;font-size:11.5px}
+
+/* ---------- work ---------- */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-top:38px}
+.filter-btn{padding:9px 20px;border-radius:99px;border:1px solid var(--line);color:var(--muted);font-size:13.5px;font-weight:600;transition:.25s}
+.filter-btn:hover{color:var(--text)}
+.filter-btn.active{background:var(--grad);color:#fff;border-color:transparent}
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.work-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.4s cubic-bezier(.2,.7,.2,1);cursor:pointer;position:relative}
+.work-card:hover{transform:translateY(-8px);border-color:rgba(2,132,199,.45);box-shadow:0 26px 60px rgba(11,39,64,.18)}
+.work-card .thumb{aspect-ratio:16/10;overflow:hidden;position:relative;background:#dcebfb}
+.work-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.work-card:hover .thumb img{transform:scale(1.07)}
+.work-card .thumb::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(11,39,64,.5))}
+.work-cat{position:absolute;top:14px;inset-inline-start:14px;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;background:rgba(255,255,255,.88);backdrop-filter:blur(8px);border:1px solid var(--line);padding:6px 13px;border-radius:99px;z-index:2}
+.work-featured{position:absolute;top:14px;inset-inline-end:14px;font-size:11px;font-weight:700;background:var(--grad);color:#fff;padding:6px 13px;border-radius:99px;z-index:2}
+.work-body{padding:22px}
+.work-body h3{font-family:var(--font-en);font-size:18.5px}
+.work-body .ar-name{color:var(--accent2);font-size:13.5px;font-weight:600;margin-top:2px}
+.work-body p{color:var(--muted);font-size:13.5px;margin-top:10px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.work-meta{display:flex;justify-content:space-between;align-items:center;margin-top:16px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+.work-meta .visit{color:var(--accent2);font-weight:700}
+.work-card.hidden{display:none}
+
+/* ---------- modal ---------- */
+.modal{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;padding:4vw}
+.modal.open{display:flex}
+.modal-bg{position:absolute;inset:0;background:rgba(11,39,64,.5);backdrop-filter:blur(10px)}
+.modal-card{position:relative;background:var(--bg2);border:1px solid var(--line);border-radius:24px;max-width:920px;width:100%;max-height:88vh;overflow-y:auto;padding:0;animation:pop .4s cubic-bezier(.2,.9,.3,1.2)}
+@keyframes pop{from{opacity:0;transform:scale(.94) translateY(20px)}}
+.modal-hero{aspect-ratio:16/8;overflow:hidden;position:relative}
+.modal-hero img{width:100%;height:100%;object-fit:cover}
+.modal-hero::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,var(--bg2))}
+.modal-close{position:absolute;top:18px;inset-inline-end:18px;z-index:3;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.92);border:1px solid var(--line);font-size:18px;display:grid;place-items:center;transition:.25s}
+.modal-close:hover{background:var(--accent)}
+.modal-body{padding:34px 38px 42px;margin-top:-60px;position:relative}
+.modal-body h3{font-family:var(--font-en);font-size:30px}
+.modal-body .m-cat{color:var(--accent2);font-size:13px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}
+.modal-body .m-summary{color:var(--text);opacity:.85;margin-top:12px;font-size:16px}
+.m-meta{display:flex;gap:30px;flex-wrap:wrap;margin:24px 0;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.m-meta div small{display:block;color:var(--muted);font-size:11.5px;text-transform:uppercase;letter-spacing:1px}
+.m-meta div b{font-size:14px}
+.modal-body h4{font-family:var(--font-en);font-size:16px;margin:26px 0 12px;color:var(--accent2)}
+.modal-body ul{list-style:none;display:grid;gap:9px}
+.modal-body ul li{color:var(--muted);font-size:14px;padding-inline-start:22px;position:relative}
+.modal-body ul li::before{content:'▸';position:absolute;inset-inline-start:0;color:var(--accent)}
+.m-tech{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.m-tech span{font-size:12px;padding:6px 13px;border-radius:99px;background:rgba(2,132,199,.1);border:1px solid rgba(2,132,199,.3)}
+.m-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.m-gallery img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;cursor:pointer;transition:.3s;border:1px solid var(--line)}
+.m-gallery img:hover{transform:scale(1.03);border-color:var(--accent)}
+.m-actions{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+
+/* ---------- impact ---------- */
+.impact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:54px}
+.impact-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;transition:.35s}
+.impact-card:hover{transform:translateY(-5px);border-color:rgba(56,189,248,.55)}
+.impact-card .ico{width:44px;height:44px;border-radius:13px;background:var(--grad);display:grid;place-items:center;font-size:19px;margin-bottom:16px;color:#fff}
+.impact-card h3{font-size:16.5px;font-family:var(--font-en);margin-bottom:8px}
+.impact-card p{color:var(--muted);font-size:13.5px}
+
+/* ---------- contact ---------- */
+.contact-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;margin-top:54px}
+.contact-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:36px}
+.contact-card h3{font-family:var(--font-en);font-size:20px;margin-bottom:8px}
+.contact-card>p{color:var(--muted);font-size:14px;margin-bottom:22px}
+.contact-actions{display:grid;gap:12px}
+.contact-line{display:flex;align-items:center;gap:16px;padding:16px 20px;border-radius:16px;background:rgba(2,132,199,.04);border:1px solid var(--line);transition:.3s}
+.contact-line:hover{border-color:var(--accent);transform:translateX(4px)}
+[dir="rtl"] .contact-line:hover{transform:translateX(-4px)}
+.contact-line .ico{width:42px;height:42px;border-radius:12px;background:rgba(2,132,199,.12);display:grid;place-items:center;font-size:17px;flex-shrink:0}
+.contact-line small{display:block;color:var(--muted);font-size:11.5px;text-transform:uppercase;letter-spacing:1px}
+.contact-line b{font-size:14.5px}
+.socials{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.socials a{width:46px;height:46px;border-radius:14px;border:1px solid var(--line);display:grid;place-items:center;font-size:17px;transition:.3s;background:rgba(2,132,199,.03)}
+.socials a:hover{background:var(--grad);color:#fff;transform:translateY(-4px);border-color:transparent}
+form .field{margin-bottom:16px}
+form label{display:block;font-size:12.5px;font-weight:600;color:var(--muted);margin-bottom:7px;text-transform:uppercase;letter-spacing:1px}
+form input,form textarea{width:100%;background:rgba(2,132,199,.04);border:1px solid var(--line);border-radius:13px;padding:14px 16px;color:var(--text);font-family:inherit;font-size:14.5px;transition:.25s;resize:vertical}
+form input:focus,form textarea:focus{outline:none;border-color:var(--accent);background:rgba(2,132,199,.07)}
+.form-btns{display:flex;gap:10px;flex-wrap:wrap}
+
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--line);padding:44px 5vw;background:var(--bg2)}
+.foot-inner{max-width:1240px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.foot-inner p{color:var(--muted);font-size:13.5px}
+.foot-links{display:flex;gap:22px}
+.foot-links a{color:var(--muted);font-size:13.5px;transition:.25s}
+.foot-links a:hover{color:var(--text)}
+#toTop{position:fixed;bottom:26px;inset-inline-end:26px;width:48px;height:48px;border-radius:50%;background:var(--grad);color:#fff;font-size:18px;display:grid;place-items:center;z-index:90;opacity:0;visibility:hidden;transition:.35s;box-shadow:0 10px 30px rgba(2,132,199,.4)}
+#toTop.show{opacity:1;visibility:visible}
+#toast{position:fixed;bottom:30px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--bg2);border:1px solid var(--accent);padding:13px 26px;border-radius:99px;font-size:14px;z-index:300;transition:.4s;opacity:0}
+#toast.show{transform:translateX(-50%) translateY(0);opacity:1}
+
+@media(max-width:960px){
+  .hero-inner{grid-template-columns:1fr;text-align:center;gap:48px}
+  .hero-lead{margin-inline:auto}
+  .hero-ctas,.hero-facts{justify-content:center}
+  .story-grid,.skills-grid,.contact-wrap{grid-template-columns:1fr}
+  .work-grid,.impact-grid{grid-template-columns:repeat(2,1fr)}
+  .nav-links{position:fixed;inset:0;background:rgba(246,250,254,.97);flex-direction:column;justify-content:center;gap:30px;font-size:20px;transform:translateY(-100%);transition:.4s;z-index:-1}
+  .nav-links.open{transform:none;z-index:99}
+  .burger{display:flex;z-index:100}
+}
+@media(max-width:620px){
+  .work-grid,.impact-grid,.stats-inner{grid-template-columns:1fr 1fr}
+  .m-gallery{grid-template-columns:1fr 1fr}
+  section{padding:80px 5vw}
+}
+
+/* ---------- hero entrance ---------- */
+@media (prefers-reduced-motion:no-preference){
+body:not(.play) .hero .eyebrow,body:not(.play) .hero h1,body:not(.play) .hero-role,body:not(.play) .hero-lead,body:not(.play) .hero-ctas,body:not(.play) .hero-facts,body:not(.play) .hero-visual,body:not(.play) .scroll-hint{opacity:0}
+body.play .hero .eyebrow{animation:hIn .8s cubic-bezier(.2,.7,.2,1) .05s both}
+body.play .hero h1{animation:hIn .9s cubic-bezier(.2,.7,.2,1) .18s both}
+body.play .hero-role{animation:hIn .9s cubic-bezier(.2,.7,.2,1) .32s both}
+body.play .hero-lead{animation:hIn .9s cubic-bezier(.2,.7,.2,1) .44s both}
+body.play .hero-ctas{animation:hIn .9s cubic-bezier(.2,.7,.2,1) .56s both}
+body.play .hero-facts{animation:hIn .9s cubic-bezier(.2,.7,.2,1) .68s both}
+body.play .hero-visual{animation:pIn 1.1s cubic-bezier(.2,.7,.2,1) .35s both}
+body.play .scroll-hint{animation:hIn 1s ease 1.3s both}
+}
+@keyframes hIn{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes pIn{from{opacity:0;transform:scale(.94) translateY(14px)}to{opacity:1;transform:none}}
+/* ---------- section motif (same wireframe as the hero) ---------- */
+.sec-ico{width:46px;height:46px;display:block;margin-bottom:16px}
+.sec-ico .g{transform-origin:0 0;animation:icoSpin 26s linear infinite}
+@media (prefers-reduced-motion:reduce){.loader-ico,.loader-mark,.sec-ico .g,.hero-glow,.hero h1 .grad,.stat b{animation:none}}
+/* ---------- extra motion ---------- */
+.hero h1 .grad,.stat b{background-size:200% auto;animation:gradShift 6s linear infinite}
+@keyframes gradShift{to{background-position:200% center}}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--grad);z-index:400;border-radius:0 3px 3px 0}
+.sec-title{position:relative;padding-bottom:14px}
+.sec-title::after{content:'';position:absolute;bottom:0;inset-inline-start:0;width:64px;height:4px;border-radius:4px;background:var(--grad);transform:scaleX(0);transform-origin:left;transition:transform .7s .35s cubic-bezier(.2,.7,.2,1)}
+[dir="rtl"] .sec-title::after{transform-origin:right}
+.sec-title.reveal.in::after{transform:scaleX(1)}
+</style>
 </head>
-
 <body>
-<a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+<div id="preloader"><div class="loader-stage"><svg class="loader-ico" viewBox="-50 -50 100 100" aria-hidden="true"><g fill="none" stroke="url(#icoGrad)" stroke-width="1.1" opacity=".85"><path d="M-20.0 -5.8L-27.0 -33.4M-20.0 -5.8L-42.0 9.2M-20.0 -5.8L-11.4 35.5M-20.0 -5.8L13.0 -33.4M-20.0 -5.8L22.6 9.2M-27.0 -33.4L-42.0 9.2M-27.0 -33.4L11.4 -35.5M-27.0 -33.4L-22.6 -9.2M-27.0 -33.4L13.0 -33.4M-42.0 9.2L-13.0 33.4M-42.0 9.2L-22.6 -9.2M-42.0 9.2L-11.4 35.5M11.4 -35.5L-22.6 -9.2M11.4 -35.5L13.0 -33.4M11.4 -35.5L20.0 5.8M11.4 -35.5L42.0 -9.2M-13.0 33.4L-22.6 -9.2M-13.0 33.4L-11.4 35.5M-13.0 33.4L20.0 5.8M-13.0 33.4L27.0 33.4M-22.6 -9.2L20.0 5.8M-11.4 35.5L22.6 9.2M-11.4 35.5L27.0 33.4M13.0 -33.4L22.6 9.2M13.0 -33.4L42.0 -9.2M22.6 9.2L27.0 33.4M22.6 9.2L42.0 -9.2M20.0 5.8L27.0 33.4M20.0 5.8L42.0 -9.2M27.0 33.4L42.0 -9.2"/></g></svg><div class="loader-mark">KS</div></div><div class="loader-bar"><i></i></div></div>
+<div id="progress" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="icoGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0284c7"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs></svg>
 
-<!-- ══ Icon sprite ══════════════════════════════════════════════ -->
-<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
-  <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.42v1.56h.04c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13m1.78 13.02H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0"/></symbol>
-  <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></symbol>
-  <symbol id="i-instagram" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.16c3.2 0 3.58.02 4.85.07 1.17.06 1.8.25 2.22.42.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.05.41 2.22.05 1.27.07 1.65.07 4.85s-.02 3.59-.07 4.85c-.06 1.17-.26 1.8-.42 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.05.36-2.22.41-1.27.06-1.65.07-4.85.07s-3.59-.01-4.86-.07c-1.17-.06-1.81-.26-2.23-.42-.57-.22-.96-.48-1.38-.9-.42-.42-.69-.82-.9-1.38-.17-.42-.36-1.05-.42-2.22C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.06-1.17.25-1.8.42-2.23.21-.56.48-.96.9-1.38.42-.42.81-.68 1.38-.9.42-.17 1.05-.36 2.22-.41C8.41 2.18 8.8 2.16 12 2.16m0 3.68a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32M12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8m7.85-10.4a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0"/></symbol>
-  <symbol id="i-facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07c0 5.99 4.39 10.95 10.13 11.85v-8.38H7.08v-3.47h3.05V9.43c0-3.01 1.79-4.67 4.53-4.67 1.31 0 2.69.24 2.69.24v2.95h-1.51c-1.49 0-1.96.93-1.96 1.87v2.25h3.33l-.53 3.47h-2.8v8.38C19.61 23.02 24 18.06 24 12.07"/></symbol>
-  <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.4-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.35-.35.52-.53.17-.17.23-.3.35-.5.11-.2.05-.37-.03-.52-.09-.15-.67-1.59-.91-2.18-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.87 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.37l-.36-.22-3.74.98 1-3.64-.24-.38a9.86 9.86 0 0 1-1.51-5.26C2.16 6.4 6.6 1.97 12.05 1.97c2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.42-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41"/></symbol>
-  <symbol id="i-tiktok" viewBox="0 0 24 24"><path fill="currentColor" d="M12.53.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97a11.3 11.3 0 0 1-1.62-.93c.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71l-.01-1.49c.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-1.4-.27-2.91.15-3.96 1.2-.94.93-1.42 2.19-1.31 3.5.09 1.19.71 2.28 1.64 2.96.76.56 1.73.84 2.64.77 1.31-.07 2.47-.72 3.2-1.81.63-.94.98-2.07.99-3.24V.02z"/></symbol>
-  <symbol id="i-snapchat" viewBox="0 0 24 24"><path fill="currentColor" d="M12.23.79c-.33 0-.66.01-.98.02a1.69 1.69 0 0 0-1.49 1.21c-.14.38-.29.77-.43 1.16-.33.88-.59 1.4-1.13 1.41-.36.01-.85-.06-1.48-.24-.43-.13-.89-.29-1.25-.31-.24-.02-.49.03-.71.16-.36.21-.62.52-.61 1.02.01.49.32.9.69 1.24.19.17.42.33.63.48.23.16.43.32.61.48.19.19.35.38.49.6.16.23.29.47.41.72.16.35.2.66.12.99-.09.35-.31.66-.63.85-.3.18-.65.3-.98.42-.35.13-.7.26-1.02.47-.28.19-.48.47-.48.78 0 .27.16.52.42.67.36.21.8.27 1.26.3.63.06 1.25.13 1.88.24.42.08.84.17 1.25.31.4.13.77.31 1.05.56.28.25.44.6.47 1 .03.4-.02.8-.12 1.18-.14.54-.4 1.04-.74 1.47-.35.44-.78.82-1.26 1.13-.47.3-1.02.53-1.62.62-.3.05-.63.08-.96.09-.33.01-.65.01-.97.01h-.02c-.32 0-.64 0-.97-.01-.33-.01-.66-.05-.96-.09-.6-.09-1.15-.32-1.62-.62-.48-.31-.91-.69-1.26-1.13-.34-.43-.6-.93-.74-1.47-.1-.38-.15-.78-.12-1.18.03-.4.19-.75.47-1 .28-.25.65-.43 1.05-.56.41-.14.83-.23 1.25-.31.63-.11 1.25-.18 1.88-.24.46-.03.9-.09 1.26-.3.26-.15.42-.4.42-.67 0-.31-.2-.6-.48-.78-.32-.21-.67-.34-1.02-.47-.33-.12-.68-.24-.98-.42-.32-.19-.55-.5-.63-.85-.08-.33-.04-.64.12-.99.12-.25.25-.49.4-.72.15-.22.31-.42.5-.6.17-.16.38-.32.61-.48.21-.15.44-.31.63-.48.37-.34.68-.75.69-1.24.01-.5-.25-.81-.61-1.02-.22-.13-.47-.18-.7-.16-.37.02-.83.18-1.26.31-.63.19-1.12.25-1.48.25-.53-.01-.8-.54-1.13-1.42-.14-.39-.29-.78-.43-1.16A1.69 1.69 0 0 0 12.23.79"/></symbol>
-  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2m0 4.2-8 5-8-5V6.4l8 5 8-5z"/></symbol>
-  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02z"/></symbol>
-  <symbol id="i-copy" viewBox="0 0 24 24"><path fill="currentColor" d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2m0 16H8V7h11z"/></symbol>
-  <symbol id="i-check" viewBox="0 0 24 24"><path fill="currentColor" d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></symbol>
-  <symbol id="i-share" viewBox="0 0 24 24"><path fill="currentColor" d="M18 16.08a2.9 2.9 0 0 0-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11A3 3 0 1 0 15 5a3 3 0 0 0 .06.58L7.98 9.7a3 3 0 1 0 0 4.6l7.12 4.16a3 3 0 1 0 2.9-2.38"/></symbol>
-  <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M4.4 4.4l1.6 1.6M18 18l1.6 1.6M2.6 12h2.2M19.2 12h2.2M4.4 19.6 6 18M18 6l1.6-1.6"/></symbol>
-  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="currentColor" d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79"/></symbol>
-  <symbol id="i-system" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2.6" y="4" width="18.8" height="12.6" rx="2.2"/><path d="M8.4 20.2h7.2M12 16.6v3.6"/></symbol>
-  <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3.5 7h17M3.5 12h17M3.5 17h17"/></symbol>
-  <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></symbol>
-  <symbol id="i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8.6 7H17v8.4"/></symbol>
-  <symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
-  <symbol id="i-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H5m6 6-6-6 6-6"/></symbol>
-  <symbol id="i-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5 8 12l7 7"/></symbol>
-  <symbol id="i-chevron-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></symbol>
-  <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v11m0 0 4-4m-4 4-4-4M4.5 17.5v1.2A1.8 1.8 0 0 0 6.3 20.5h11.4a1.8 1.8 0 0 0 1.8-1.8v-1.2"/></symbol>
-  <symbol id="i-expand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4H4v5M15 20h5v-5M20 9V4h-5M4 15v5h5"/></symbol>
-  <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M2.5 12S6 5.8 12 5.8 21.5 12 21.5 12 18 18.2 12 18.2 2.5 12 2.5 12"/><circle cx="12" cy="12" r="3.1"/></symbol>
-  <symbol id="i-zap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M13.5 2.5 4 14h7l-.5 7.5L20 10h-7z"/></symbol>
-  <symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.8"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></symbol>
-  <symbol id="i-database" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><ellipse cx="12" cy="5.8" rx="7.5" ry="3"/><path d="M4.5 5.8v12.4c0 1.66 3.36 3 7.5 3s7.5-1.34 7.5-3V5.8M4.5 12c0 1.66 3.36 3 7.5 3s7.5-1.34 7.5-3"/></symbol>
-  <symbol id="i-megaphone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 11v2a2 2 0 0 0 2 2h1l2 4.5a1 1 0 0 0 1.85.5l.6-1.6A1 1 0 0 0 9.6 17H12V7H9.6a1 1 0 0 0-.85.4l-.6 1.6L6.5 12H5a2 2 0 0 0-2 2M12 7l7-3v16l-7-3"/></symbol>
-  <symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m8.5 8.5-4 3.5 4 3.5M15.5 8.5l4 3.5-4 3.5M13.6 4.5l-3.2 15"/></symbol>
-  <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="m12 3 8.5 4.6L12 12.2 3.5 7.6zM3.5 12.4 12 17l8.5-4.6M3.5 16.8 12 21.4l8.5-4.6"/></symbol>
-  <symbol id="i-graduation" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M2.6 8.6 12 4.2l9.4 4.4L12 13zM6.5 10.6v4.8c0 1.7 2.5 3.2 5.5 3.2s5.5-1.5 5.5-3.2v-4.8M21.4 8.6v5.6"/></symbol>
-  <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.2 2.3 3.4 5.3 3.4 8.5s-1.2 6.2-3.4 8.5c-2.2-2.3-3.4-5.3-3.4-8.5S9.8 5.8 12 3.5"/></symbol>
-  <symbol id="i-filter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3.5 5.5h17l-6.5 7.6V20l-4-2.2v-4.7z"/></symbol>
-  <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 3.2 13.9 9l5.9 1.9-5.9 1.9L12 18.7l-1.9-5.9L4.2 10.9 10.1 9zM19 3.2l.7 2.1 2.1.7-2.1.7-.7 2.1-.7-2.1-2.1-.7 2.1-.7z"/></symbol>
-</svg>
-
-<!-- ══ Custom cursor (desktop, fine pointer only) ════════════════ -->
-<div class="cursor" id="cursor" aria-hidden="true" hidden>
-  <span class="cursor__ring"></span>
-  <span class="cursor__dot"></span>
-</div>
-
-<!-- ══ Scroll progress ═══════════════════════════════════════════ -->
-<div class="scroll-progress" id="scrollProgress" aria-hidden="true"><span></span></div>
-
-<!-- ══ Preloader ═════════════════════════════════════════════════ -->
-<div class="preloader" id="preloader" aria-hidden="true">
-  <div class="preloader__mark"><span>K</span><span>S</span></div>
-  <div class="preloader__bar"><i></i></div>
-</div>
-
-<!-- ══ Header ═════════════════════════════════════════════════════ -->
-<header class="site-header" id="siteHeader">
-  <div class="shell header__inner">
-    <a class="brand" href="#home" aria-label="Kazem Salah — home">
-      <span class="brand__mark" aria-hidden="true">KS</span>
-      <span class="brand__text">
-        <strong>Kazem&nbsp;Salah</strong>
-        <small data-i18n="brand.role">Junior Media Buyer</small>
-      </span>
-    </a>
-
-    <nav class="nav" id="primaryNav" aria-label="Primary">
-      <span class="nav__indicator" id="navIndicator" aria-hidden="true"></span>
-      <a href="#story"    data-i18n="nav.story">Story</a>
-      <a href="#experience" data-i18n="nav.experience">Experience</a>
-      <a href="#skills"   data-i18n="nav.skills">Skills</a>
-      <a href="#work"     data-i18n="nav.work">Work</a>
-      <a href="#contact"  data-i18n="nav.contact">Contact</a>
-    </nav>
-
-    <div class="header__actions">
-      <div class="theme-switch" role="group" aria-label="Colour theme">
-        <button type="button" class="theme-switch__btn" data-theme-set="light" aria-label="Light theme"><svg width="16" height="16" aria-hidden="true"><use href="#i-sun"/></svg></button>
-        <button type="button" class="theme-switch__btn" data-theme-set="dark" aria-label="Dark theme"><svg width="16" height="16" aria-hidden="true"><use href="#i-moon"/></svg></button>
-        <button type="button" class="theme-switch__btn" data-theme-set="system" aria-label="System theme"><svg width="16" height="16" aria-hidden="true"><use href="#i-system"/></svg></button>
-      </div>
-
-      <button type="button" class="icon-btn" id="langBtn" aria-label="Switch language" data-i18n-aria="a11y.langSwitch">
-        <span class="lang-btn__en">EN</span><span class="lang-btn__ar">ع</span>
-      </button>
-
-      <button type="button" class="icon-btn icon-btn--share" id="shareBtn" aria-label="Share this portfolio" data-i18n-aria="a11y.share">
-        <svg width="17" height="17" aria-hidden="true"><use href="#i-share"/></svg>
-      </button>
-
-      <a class="btn btn--primary btn--sm header__cta" href="#contact">
-        <span data-i18n="cta.hireMe">Hire Me</span>
-      </a>
-
-      <button type="button" class="icon-btn menu-toggle" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu" data-i18n-aria="a11y.openMenu">
-        <svg width="20" height="20" aria-hidden="true"><use href="#i-menu"/></svg>
-      </button>
-    </div>
+<nav id="nav">
+  <a href="#top" class="logo"><b>KS</b><span data-i18n="brand">Kazem Salah</span></a>
+  <div class="nav-links" id="navLinks">
+    <a href="#story" data-i18n="nav.story">Story</a>
+    <a href="#experience" data-i18n="nav.experience">Experience</a>
+    <a href="#skills" data-i18n="nav.skills">Skills</a>
+    <a href="#work" data-i18n="nav.work">Work</a>
+    <a href="#contact" data-i18n="nav.contact">Contact</a>
   </div>
-</header>
-
-<!-- ══ Mobile menu ══════════════════════════════════════════════ -->
-<div class="mobile-menu" id="mobileMenu" hidden>
-  <div class="mobile-menu__panel">
-    <p class="mobile-menu__label" data-i18n="nav.menuLabel">Menu</p>
-    <nav class="mobile-menu__links" aria-label="Mobile">
-      <a href="#story"      data-i18n="nav.story">Story</a>
-      <a href="#experience" data-i18n="nav.experience">Experience</a>
-      <a href="#skills"    data-i18n="nav.skills">Skills</a>
-      <a href="#work"      data-i18n="nav.work">Work</a>
-      <a href="#contact"   data-i18n="nav.contact">Contact</a>
-    </nav>
-    <div class="mobile-menu__cta">
-      <a class="btn btn--primary" href="#contact" data-i18n="cta.hireMe">Hire Me</a>
-      <button type="button" class="btn btn--ghost" id="cvBtnMobile" data-i18n="cta.downloadCv">Download CV</button>
-    </div>
-    <div class="mobile-menu__socials" id="socialLinksMobile"></div>
+  <div class="nav-cta">
+    <button class="lang-btn" id="langBtn">عربي</button>
+    <a href="#contact" class="btn btn-primary" data-i18n="cta.hire">Hire Me</a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
-</div>
-
-<!-- ══ Mobile bottom bar ════════════════════════════════════════ -->
-<nav class="bottom-nav" aria-label="Quick navigation">
-  <a href="#home"       data-icon="home"><span data-i18n="bottom.home">Home</span></a>
-  <a href="#experience" data-icon="zap"><span data-i18n="bottom.experience">Work</span></a>
-  <a href="#work"       data-icon="layers"><span data-i18n="bottom.work">Projects</span></a>
-  <a href="#contact"    data-icon="mail"><span data-i18n="bottom.contact">Contact</span></a>
 </nav>
 
-<main id="main">
-
-<!-- ══ HERO ══════════════════════════════════════════════════════ -->
-<section class="hero" id="home">
-  <div class="hero__bg" aria-hidden="true">
-    <span class="hero__mesh hero__mesh--a"></span>
-    <span class="hero__mesh hero__mesh--b"></span>
-    <span class="hero__mesh hero__mesh--c"></span>
-    <span class="hero__grid"></span>
-    <span class="hero__noise"></span>
+<header class="hero" id="top">
+  <canvas id="particles"></canvas>
+  <canvas class="hero3d" aria-hidden="true"></canvas>
+  <div class="hero-glow glow1"></div>
+  <div class="hero-glow glow2"></div>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <span class="eyebrow" data-i18n="hero.eyebrow">Junior Media Buyer · Data Scientist</span>
+      <h1><span data-i18n="hero.hi">Kazem</span> <span class="grad" data-i18n="hero.name">Salah</span></h1>
+      <div class="hero-role" data-i18n="hero.role">I turn ad spend and data into growth — then build the web experiences that carry it.</div>
+      <p class="hero-lead" data-i18n="hero.lead">Junior Media Buyer working across paid social campaigns, A/B testing and KPI reporting — with ten live websites and apps shipped for real businesses.</p>
+      <div class="hero-ctas">
+        <a href="#work" class="btn btn-primary" data-i18n="cta.work">View My Work</a>
+        <a href="Kazem-Salah-CV.pdf" class="btn btn-ghost" download data-i18n="cta.cv">Download CV</a>
+      </div>
+      <div class="hero-facts">
+        <div class="fact"><small data-i18n="hero.f1l">Based in</small><strong data-i18n="hero.f1v">Sohag, Egypt</strong></div>
+        <div class="fact"><small data-i18n="hero.f2l">Focus</small><strong data-i18n="hero.f2v">Media Buying · Analytics</strong></div>
+        <div class="fact"><small data-i18n="hero.f3l">Languages</small><strong>العربية · English</strong></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="portrait" id="portrait">
+        <img src="assets/img/profile/kazem-formal.jpg" alt="Portrait of Kazem Salah">
+      </div>
+      <div class="portrait-ring"></div>
+      <div class="chip chip1"><b data-i18n="chip1t">Media Buying</b></span><span data-i18n="chip1s">Facebook · Instagram Ads</span></div>
+      <div class="chip chip2"><b data-i18n="chip2t">Data Reporting</b><span data-i18n="chip2s">GA · KPI · A/B Testing</span></div>
+      <div class="chip chip3"><b data-i18n="chip3t">Web Builds</b><span data-i18n="chip3s">10 live projects</span></div>
+    </div>
   </div>
+  <div class="scroll-hint"><span data-i18n="hero.scroll">Scroll</span><i></i></div>
+</header>
 
-  <div class="shell hero__inner">
-    <div class="hero__copy">
-      <p class="eyebrow reveal">
-        <span class="eyebrow__pulse" aria-hidden="true"></span>
-        <span data-i18n="hero.eyebrow">Junior Media Buyer · Data Scientist</span>
-      </p>
+<div class="stats">
+  <div class="stats-inner">
+    <div class="stat reveal"><b data-count="10">0</b><span data-i18n="st1">Live projects shipped</span></div>
+    <div class="stat reveal"><b data-count="6">0</b><span data-i18n="st2">Client digital menus</span></div>
+    <div class="stat reveal"><b data-count="2">0</b><span data-i18n="st3">Current roles</span></div>
+    <div class="stat reveal"><b data-count="2027">0</b><span data-i18n="st4">Graduation year</span></div>
+  </div>
+</div>
 
-      <h1 class="hero__title reveal" data-delay="1">
-        <span class="hero__title-line" data-i18n="hero.greeting">Kazem Salah</span>
-        <span class="hero__title-accent" data-i18n="hero.role">I turn ad spend and data into growth — then build the web experiences that carry it.</span>
-      </h1>
+<div class="marquee"><div class="marquee-track" id="marquee"></div></div>
 
-      <p class="hero__lead reveal" data-delay="2" data-i18n="hero.lead">
-        Junior Media Buyer working across paid social campaigns, A/B testing and KPI reporting — with six live
-        digital-menu websites delivered for restaurants, cafés and dessert brands.
-      </p>
+<section id="story">
+  <svg class="sec-ico" viewBox="-50 -50 100 100" aria-hidden="true"><g class="g" fill="none" stroke="url(#icoGrad)" stroke-width="1.4" opacity=".8"><path d="M-20.0 -5.8L-27.0 -33.4M-20.0 -5.8L-42.0 9.2M-20.0 -5.8L-11.4 35.5M-20.0 -5.8L13.0 -33.4M-20.0 -5.8L22.6 9.2M-27.0 -33.4L-42.0 9.2M-27.0 -33.4L11.4 -35.5M-27.0 -33.4L-22.6 -9.2M-27.0 -33.4L13.0 -33.4M-42.0 9.2L-13.0 33.4M-42.0 9.2L-22.6 -9.2M-42.0 9.2L-11.4 35.5M11.4 -35.5L-22.6 -9.2M11.4 -35.5L13.0 -33.4M11.4 -35.5L20.0 5.8M11.4 -35.5L42.0 -9.2M-13.0 33.4L-22.6 -9.2M-13.0 33.4L-11.4 35.5M-13.0 33.4L20.0 5.8M-13.0 33.4L27.0 33.4M-22.6 -9.2L20.0 5.8M-11.4 35.5L22.6 9.2M-11.4 35.5L27.0 33.4M13.0 -33.4L22.6 9.2M13.0 -33.4L42.0 -9.2M22.6 9.2L27.0 33.4M22.6 9.2L42.0 -9.2M20.0 5.8L27.0 33.4M20.0 5.8L42.0 -9.2M27.0 33.4L42.0 -9.2"/></g></svg>
+  <div class="kicker reveal" data-i18n="story.kicker">The story</div>
+  <h2 class="sec-title reveal" data-i18n="story.title">Built by doing the work</h2>
+  <p class="sec-lead reveal" data-i18n="story.lead">A path built by doing — not by claiming.</p>
+  <div class="story-grid" id="storyGrid"></div>
+</section>
 
-      <div class="hero__cta reveal" data-delay="3">
-        <a class="btn btn--primary" href="#contact">
-          <span data-i18n="cta.hireMe">Hire Me</span>
-          <svg width="17" height="17" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+<section id="experience">
+  <svg class="sec-ico" viewBox="-50 -50 100 100" aria-hidden="true"><g class="g" fill="none" stroke="url(#icoGrad)" stroke-width="1.4" opacity=".8"><path d="M-20.0 -5.8L-27.0 -33.4M-20.0 -5.8L-42.0 9.2M-20.0 -5.8L-11.4 35.5M-20.0 -5.8L13.0 -33.4M-20.0 -5.8L22.6 9.2M-27.0 -33.4L-42.0 9.2M-27.0 -33.4L11.4 -35.5M-27.0 -33.4L-22.6 -9.2M-27.0 -33.4L13.0 -33.4M-42.0 9.2L-13.0 33.4M-42.0 9.2L-22.6 -9.2M-42.0 9.2L-11.4 35.5M11.4 -35.5L-22.6 -9.2M11.4 -35.5L13.0 -33.4M11.4 -35.5L20.0 5.8M11.4 -35.5L42.0 -9.2M-13.0 33.4L-22.6 -9.2M-13.0 33.4L-11.4 35.5M-13.0 33.4L20.0 5.8M-13.0 33.4L27.0 33.4M-22.6 -9.2L20.0 5.8M-11.4 35.5L22.6 9.2M-11.4 35.5L27.0 33.4M13.0 -33.4L22.6 9.2M13.0 -33.4L42.0 -9.2M22.6 9.2L27.0 33.4M22.6 9.2L42.0 -9.2M20.0 5.8L27.0 33.4M20.0 5.8L42.0 -9.2M27.0 33.4L42.0 -9.2"/></g></svg>
+  <div class="kicker reveal" data-i18n="exp.kicker">Experience & education</div>
+  <h2 class="sec-title reveal" data-i18n="exp.title">The timeline so far</h2>
+  <p class="sec-lead reveal" data-i18n="exp.lead">Roles, study and training arranged chronologically.</p>
+  <div class="timeline" id="timeline"></div>
+</section>
+
+<section id="skills">
+  <svg class="sec-ico" viewBox="-50 -50 100 100" aria-hidden="true"><g class="g" fill="none" stroke="url(#icoGrad)" stroke-width="1.4" opacity=".8"><path d="M-20.0 -5.8L-27.0 -33.4M-20.0 -5.8L-42.0 9.2M-20.0 -5.8L-11.4 35.5M-20.0 -5.8L13.0 -33.4M-20.0 -5.8L22.6 9.2M-27.0 -33.4L-42.0 9.2M-27.0 -33.4L11.4 -35.5M-27.0 -33.4L-22.6 -9.2M-27.0 -33.4L13.0 -33.4M-42.0 9.2L-13.0 33.4M-42.0 9.2L-22.6 -9.2M-42.0 9.2L-11.4 35.5M11.4 -35.5L-22.6 -9.2M11.4 -35.5L13.0 -33.4M11.4 -35.5L20.0 5.8M11.4 -35.5L42.0 -9.2M-13.0 33.4L-22.6 -9.2M-13.0 33.4L-11.4 35.5M-13.0 33.4L20.0 5.8M-13.0 33.4L27.0 33.4M-22.6 -9.2L20.0 5.8M-11.4 35.5L22.6 9.2M-11.4 35.5L27.0 33.4M13.0 -33.4L22.6 9.2M13.0 -33.4L42.0 -9.2M22.6 9.2L27.0 33.4M22.6 9.2L42.0 -9.2M20.0 5.8L27.0 33.4M20.0 5.8L42.0 -9.2M27.0 33.4L42.0 -9.2"/></g></svg>
+  <div class="kicker reveal" data-i18n="skills.kicker">Skills & abilities</div>
+  <h2 class="sec-title reveal" data-i18n="skills.title">What I actually work with</h2>
+  <p class="sec-lead reveal" data-i18n="skills.lead">Grouped by how they are used — every item below is a tool I have genuinely used or studied.</p>
+  <div class="skills-grid" id="skillsGrid"></div>
+  <h3 class="reveal" style="margin-top:44px;font-family:var(--font-en);font-size:18px;text-align:center" data-i18n="skills.stack">Interactive technology stack</h3>
+  <div class="stack-row reveal" id="stackRow"></div>
+</section>
+
+<section id="work">
+  <svg class="sec-ico" viewBox="-50 -50 100 100" aria-hidden="true"><g class="g" fill="none" stroke="url(#icoGrad)" stroke-width="1.4" opacity=".8"><path d="M-20.0 -5.8L-27.0 -33.4M-20.0 -5.8L-42.0 9.2M-20.0 -5.8L-11.4 35.5M-20.0 -5.8L13.0 -33.4M-20.0 -5.8L22.6 9.2M-27.0 -33.4L-42.0 9.2M-27.0 -33.4L11.4 -35.5M-27.0 -33.4L-22.6 -9.2M-27.0 -33.4L13.0 -33.4M-42.0 9.2L-13.0 33.4M-42.0 9.2L-22.6 -9.2M-42.0 9.2L-11.4 35.5M11.4 -35.5L-22.6 -9.2M11.4 -35.5L13.0 -33.4M11.4 -35.5L20.0 5.8M11.4 -35.5L42.0 -9.2M-13.0 33.4L-22.6 -9.2M-13.0 33.4L-11.4 35.5M-13.0 33.4L20.0 5.8M-13.0 33.4L27.0 33.4M-22.6 -9.2L20.0 5.8M-11.4 35.5L22.6 9.2M-11.4 35.5L27.0 33.4M13.0 -33.4L22.6 9.2M13.0 -33.4L42.0 -9.2M22.6 9.2L27.0 33.4M22.6 9.2L42.0 -9.2M20.0 5.8L27.0 33.4M20.0 5.8L42.0 -9.2M27.0 33.4L42.0 -9.2"/></g></svg>
+  <div class="kicker reveal" data-i18n="work.kicker">Selected work</div>
+  <h2 class="sec-title reveal" data-i18n="work.title">Live websites & apps, not concepts</h2>
+  <p class="sec-lead reveal" data-i18n="work.lead">Every project below is published and reachable. Open any card for the full brief and gallery.</p>
+  <div class="filters reveal" id="filters"></div>
+  <div class="work-grid" id="workGrid"></div>
+</section>
+
+<section id="impact">
+  <svg class="sec-ico" viewBox="-50 -50 100 100" aria-hidden="true"><g class="g" fill="none" stroke="url(#icoGrad)" stroke-width="1.4" opacity=".8"><path d="M-20.0 -5.8L-27.0 -33.4M-20.0 -5.8L-42.0 9.2M-20.0 -5.8L-11.4 35.5M-20.0 -5.8L13.0 -33.4M-20.0 -5.8L22.6 9.2M-27.0 -33.4L-42.0 9.2M-27.0 -33.4L11.4 -35.5M-27.0 -33.4L-22.6 -9.2M-27.0 -33.4L13.0 -33.4M-42.0 9.2L-13.0 33.4M-42.0 9.2L-22.6 -9.2M-42.0 9.2L-11.4 35.5M11.4 -35.5L-22.6 -9.2M11.4 -35.5L13.0 -33.4M11.4 -35.5L20.0 5.8M11.4 -35.5L42.0 -9.2M-13.0 33.4L-22.6 -9.2M-13.0 33.4L-11.4 35.5M-13.0 33.4L20.0 5.8M-13.0 33.4L27.0 33.4M-22.6 -9.2L20.0 5.8M-11.4 35.5L22.6 9.2M-11.4 35.5L27.0 33.4M13.0 -33.4L22.6 9.2M13.0 -33.4L42.0 -9.2M22.6 9.2L27.0 33.4M22.6 9.2L42.0 -9.2M20.0 5.8L27.0 33.4M20.0 5.8L42.0 -9.2M27.0 33.4L42.0 -9.2"/></g></svg>
+  <div class="kicker reveal" data-i18n="impact.kicker">Achievement highlights</div>
+  <h2 class="sec-title reveal" data-i18n="impact.title">Things that are actually done</h2>
+  <p class="sec-lead reveal" data-i18n="impact.lead">No invented metrics — each card below points to work you can open and check.</p>
+  <div class="impact-grid" id="impactGrid"></div>
+</section>
+
+<section id="contact">
+  <svg class="sec-ico" viewBox="-50 -50 100 100" aria-hidden="true"><g class="g" fill="none" stroke="url(#icoGrad)" stroke-width="1.4" opacity=".8"><path d="M-20.0 -5.8L-27.0 -33.4M-20.0 -5.8L-42.0 9.2M-20.0 -5.8L-11.4 35.5M-20.0 -5.8L13.0 -33.4M-20.0 -5.8L22.6 9.2M-27.0 -33.4L-42.0 9.2M-27.0 -33.4L11.4 -35.5M-27.0 -33.4L-22.6 -9.2M-27.0 -33.4L13.0 -33.4M-42.0 9.2L-13.0 33.4M-42.0 9.2L-22.6 -9.2M-42.0 9.2L-11.4 35.5M11.4 -35.5L-22.6 -9.2M11.4 -35.5L13.0 -33.4M11.4 -35.5L20.0 5.8M11.4 -35.5L42.0 -9.2M-13.0 33.4L-22.6 -9.2M-13.0 33.4L-11.4 35.5M-13.0 33.4L20.0 5.8M-13.0 33.4L27.0 33.4M-22.6 -9.2L20.0 5.8M-11.4 35.5L22.6 9.2M-11.4 35.5L27.0 33.4M13.0 -33.4L22.6 9.2M13.0 -33.4L42.0 -9.2M22.6 9.2L27.0 33.4M22.6 9.2L42.0 -9.2M20.0 5.8L27.0 33.4M20.0 5.8L42.0 -9.2M27.0 33.4L42.0 -9.2"/></g></svg>
+  <div class="kicker reveal" data-i18n="contact.kicker">Let's connect</div>
+  <h2 class="sec-title reveal" data-i18n="contact.title">Ready to talk campaigns or builds?</h2>
+  <p class="sec-lead reveal" data-i18n="contact.lead">The fastest route is WhatsApp or a direct email. If it is easier, call — I answer both.</p>
+  <div class="contact-wrap">
+    <div class="contact-card reveal">
+      <h3 data-i18n="contact.details">Direct details</h3>
+      <p data-i18n="contact.elsewhere">Elsewhere</p>
+      <div class="contact-actions">
+        <a class="contact-line" href="https://wa.me/201115116456" target="_blank" rel="noopener">
+          <span class="ico">✆</span><span><small data-i18n="contact.phone">Phone · WhatsApp</small><b>+20 111 511 6456</b></span>
         </a>
-        <a class="btn btn--ghost" href="#work">
-          <svg width="17" height="17" aria-hidden="true"><use href="#i-layers"/></svg>
-          <span data-i18n="cta.viewWork">View My Work</span>
+        <a class="contact-line" href="mailto:kazemsalah77@gmail.com">
+          <span class="ico">✉</span><span><small>Email</small><b>kazemsalah77@gmail.com</b></span>
         </a>
-        <button type="button" class="btn btn--outline" id="cvBtn" data-cv-trigger aria-haspopup="dialog" aria-expanded="false">
-          <svg width="17" height="17" aria-hidden="true"><use href="#i-download"/></svg>
-          <span data-i18n="cta.downloadCv">Download CV</span>
-        </button>
       </div>
-
-      <dl class="hero__facts reveal" data-delay="4">
-        <div><dt data-i18n="hero.fact1Label">Based in</dt><dd data-i18n="hero.fact1Value">Sohag, Egypt</dd></div>
-        <div><dt data-i18n="hero.fact2Label">Focus</dt><dd data-i18n="hero.fact2Value">Media Buying · Analytics</dd></div>
-        <div><dt data-i18n="hero.fact3Label">Languages</dt><dd>العربية · English</dd></div>
-      </dl>
+      <div class="socials" id="socials"></div>
     </div>
-
-    <div class="hero__visual reveal" data-delay="2">
-      <div class="stage" id="heroStage">
-        <div class="stage__glow" aria-hidden="true"></div>
-        <figure class="portrait-card">
-          <img src="assets/img/profile/kazem-formal.jpg" width="864" height="1184" fetchpriority="high" decoding="async"
-               alt="Kazem Salah wearing a suit with a Leadership Development Institute badge">
-          <figcaption class="visually-hidden" data-i18n="hero.portraitAlt">Portrait of Kazem Salah</figcaption>
-        </figure>
-        <div class="chip chip--a" data-tilt="1">
-          <svg width="16" height="16" aria-hidden="true"><use href="#i-megaphone"/></svg>
-          <span><strong data-i18n="chip1.title">Media Buying</strong><em data-i18n="chip1.sub">Facebook · Instagram Ads</em></span>
+    <div class="contact-card reveal">
+      <h3 data-i18n="contact.compose">Quick message</h3>
+      <p data-i18n="contact.composeNote">This opens your own email app with the text filled in — nothing is sent from this website.</p>
+      <form id="msgForm">
+        <div class="field"><label data-i18n="contact.subject">Subject</label><input type="text" id="fSubject" data-i18n-ph="contact.subjectPh" placeholder="Media buying opportunity"></div>
+        <div class="field"><label data-i18n="contact.message">Message</label><textarea id="fMessage" rows="5" data-i18n-ph="contact.messagePh" placeholder="Tell me about the role or the project…"></textarea></div>
+        <div class="form-btns">
+          <button type="submit" class="btn btn-primary" data-i18n="contact.send">Open in email app</button>
+          <button type="button" class="btn btn-ghost" id="waSend" data-i18n="contact.sendWa">Send via WhatsApp</button>
         </div>
-        <div class="chip chip--b" data-tilt="1">
-          <svg width="16" height="16" aria-hidden="true"><use href="#i-database"/></svg>
-          <span><strong data-i18n="chip2.title">Data Reporting</strong><em data-i18n="chip2.sub">GA · KPI · A/B Testing</em></span>
-        </div>
-        <div class="chip chip--c" data-tilt="1">
-          <svg width="16" height="16" aria-hidden="true"><use href="#i-code"/></svg>
-          <span><strong data-i18n="chip3.title">Web Builds</strong><em data-i18n="chip3.sub">6 live client sites</em></span>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <a class="scroll-hint" href="#story" aria-label="Scroll to content">
-    <span class="scroll-hint__line" aria-hidden="true"></span>
-    <span data-i18n="hero.scroll">Scroll</span>
-  </a>
-</section>
-
-<!-- ══ STORY ═════════════════════════════════════════════════════ -->
-<section class="section section--story" id="story">
-  <div class="section__bg section__bg--dots" aria-hidden="true"></div>
-  <div class="shell">
-    <div class="section__head reveal">
-      <p class="kicker" data-i18n="story.kicker">Professional story</p>
-      <h2 class="section__title" data-i18n="story.title">From operations to optimisation</h2>
-      <p class="section__lead" data-i18n="story.lead">
-        A path built by doing the work — not by claiming it.
-      </p>
-    </div>
-
-    <div class="story">
-      <article class="story__item reveal">
-        <span class="story__marker" aria-hidden="true">01</span>
-        <div>
-          <h3 data-i18n="story.1.title">Beginning — inside the operation</h3>
-          <p data-i18n="story.1.body">I started in customer service at D2D Express in Port Said, registering incoming orders, requesting products from suppliers on Alibaba, Taobao and 1688, and tracking every shipment until it reached the customer. That job taught me how a business actually moves — and where it usually slows down.</p>
-        </div>
-      </article>
-
-      <article class="story__item reveal">
-        <span class="story__marker" aria-hidden="true">02</span>
-        <div>
-          <h3 data-i18n="story.2.title">Education — systems and IT</h3>
-          <p data-i18n="story.2.body">Studying at Port Said University, Faculty of Management Technology and Information Systems (IT Department), where the coursework is rooted in information systems. The degree runs 2023 to 2027.</p>
-        </div>
-      </article>
-
-      <article class="story__item reveal">
-        <span class="story__marker" aria-hidden="true">03</span>
-        <div>
-          <h3 data-i18n="story.3.title">Career development — into paid media</h3>
-          <p data-i18n="story.3.body">I trained at Creative Hub Port Said in Digital Marketing, AI &amp; Digital Marketing and Sales, then moved into buying and running campaigns: targeted audiences, A/B tests, budget allocation and performance tracking.</p>
-        </div>
-      </article>
-
-      <article class="story__item reveal">
-        <span class="story__marker" aria-hidden="true">04</span>
-        <div>
-          <h3 data-i18n="story.4.title">Major projects — shipped for real businesses</h3>
-          <p data-i18n="story.4.body">Alongside the marketing work, I design and publish complete websites for restaurants, cafés and dessert brands. Six of them are live right now — each one a working digital menu, not a mock-up.</p>
-        </div>
-      </article>
-
-      <article class="story__item reveal">
-        <span class="story__marker" aria-hidden="true">05</span>
-        <div>
-          <h3 data-i18n="story.5.title">Current direction</h3>
-          <p data-i18n="story.5.body">Today I work as a Junior Media Buyer, supporting campaign performance and data accuracy, and at FlueroGen as a Data Scientist producing SEO content, multi-channel campaigns and KPI reporting. My aim is to keep growing on both sides of the work — media and data — and to build the digital experiences that support it.</p>
-        </div>
-      </article>
+      </form>
     </div>
   </div>
 </section>
 
-<!-- ══ EXPERIENCE ═══════════════════════════════════════════════ -->
-<section class="section section--experience" id="experience">
-  <div class="section__bg section__bg--lines" aria-hidden="true"></div>
-  <div class="shell">
-    <div class="section__head reveal">
-      <p class="kicker" data-i18n="exp.kicker">Experience &amp; education</p>
-      <h2 class="section__title" data-i18n="exp.title">The timeline so far</h2>
-      <p class="section__lead" data-i18n="exp.lead">Roles, study and training arranged chronologically.</p>
-    </div>
-
-    <ol class="timeline" id="timeline">
-      <li class="timeline__item reveal" data-type="education">
-        <span class="timeline__dot" aria-hidden="true"></span>
-        <div class="timeline__card">
-          <p class="timeline__period" data-i18n="exp.t1.period">2023 — 2027</p>
-          <h3 data-i18n="exp.t1.title">Port Said University</h3>
-          <p class="timeline__meta" data-i18n="exp.t1.meta">B.Sc. · Faculty of Management Technology and Information Systems · IT Department</p>
-          <p data-i18n="exp.t1.body">Ongoing undergraduate degree combining management studies with an information-systems and IT track.</p>
-          <span class="pill" data-i18n="exp.t1.tag">Education</span>
-        </div>
-      </li>
-
-      <li class="timeline__item reveal" data-type="training">
-        <span class="timeline__dot" aria-hidden="true"></span>
-        <div class="timeline__card">
-          <p class="timeline__period" data-i18n="exp.t2.period">Training</p>
-          <h3 data-i18n="exp.t2.title">Creative Hub Port Said</h3>
-          <p class="timeline__meta" data-i18n="exp.t2.meta">Digital Marketing · AI &amp; Digital Marketing · Sales</p>
-          <p data-i18n="exp.t2.body">Practical training in paid media fundamentals, AI-driven marketing and sales communication.</p>
-          <span class="pill" data-i18n="exp.t2.tag">Certification</span>
-        </div>
-      </li>
-
-      <li class="timeline__item reveal" data-type="work">
-        <span class="timeline__dot" aria-hidden="true"></span>
-        <div class="timeline__card">
-          <p class="timeline__period" data-i18n="exp.t3.period">2025 — 2026</p>
-          <h3 data-i18n="exp.t3.title">D2D Express · Port Said</h3>
-          <p class="timeline__meta" data-i18n="exp.t3.meta">Customer Service</p>
-          <p data-i18n="exp.t3.body">Registered customer orders, coordinated product requests through Alibaba, Taobao and 1688, and followed each shipment through to delivery.</p>
-          <span class="pill" data-i18n="exp.t3.tag">Experience</span>
-        </div>
-      </li>
-
-      <li class="timeline__item reveal" data-type="work">
-        <span class="timeline__dot" aria-hidden="true"></span>
-        <div class="timeline__card">
-          <p class="timeline__period" data-i18n="exp.t4.period">Current role</p>
-          <h3 data-i18n="exp.t4.title">Junior Media Buyer</h3>
-          <p class="timeline__meta" data-i18n="exp.t4.meta">Campaigns · Performance · CRO</p>
-          <p data-i18n="exp.t4.body">Segmented data to improve lead quality, optimised budget allocation through KPI analysis, applied consumer trends to sharpen targeting, and raised click-through and conversions through A/B testing.</p>
-          <span class="pill" data-i18n="exp.t4.tag">Experience</span>
-        </div>
-      </li>
-
-      <li class="timeline__item reveal" data-type="work">
-        <span class="timeline__dot" aria-hidden="true"></span>
-        <div class="timeline__card">
-          <p class="timeline__period" data-i18n="exp.t5.period">Data role</p>
-          <h3 data-i18n="exp.t5.title">FlueroGen</h3>
-          <p class="timeline__meta" data-i18n="exp.t5.meta">Data Scientist</p>
-          <p data-i18n="exp.t5.body">Developed SEO-friendly content for organic traffic and rankings, executed multi-channel campaigns for engagement and leads, managed paid ads and A/B testing for CTR and ROI, and tracked KPIs in Google Analytics to deliver actionable growth insights.</p>
-          <span class="pill" data-i18n="exp.t5.tag">Experience</span>
-        </div>
-      </li>
-
-      <li class="timeline__item reveal" data-type="freelance">
-        <span class="timeline__dot" aria-hidden="true"></span>
-        <div class="timeline__card">
-          <p class="timeline__period" data-i18n="exp.t6.period">Freelance</p>
-          <h3 data-i18n="exp.t6.title">Paid social, independently</h3>
-          <p class="timeline__meta" data-i18n="exp.t6.meta">Facebook &amp; Instagram advertising</p>
-          <p data-i18n="exp.t6.body">Creating paid advertisements on Facebook and Instagram as a freelance service for business owners.</p>
-          <span class="pill" data-i18n="exp.t6.tag">Extracurricular</span>
-        </div>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<!-- ══ SKILLS ════════════════════════════════════════════════════ -->
-<section class="section section--skills" id="skills">
-  <div class="section__bg section__bg--glow" aria-hidden="true"></div>
-  <div class="shell">
-    <div class="section__head reveal">
-      <p class="kicker" data-i18n="skills.kicker">Skills &amp; abilities</p>
-      <h2 class="section__title" data-i18n="skills.title">What I actually work with</h2>
-      <p class="section__lead" data-i18n="skills.lead">Grouped by how they are used — every item below is a tool I have genuinely used or studied.</p>
-    </div>
-
-    <div class="skill-map reveal" id="skillMap">
-      <div class="skill-map__intro">
-        <svg width="22" height="22" aria-hidden="true"><use href="#i-spark"/></svg>
-        <p data-i18n="skills.mapIntro">Hover or focus a node to see how the skills connect.</p>
-      </div>
-      <div class="skill-map__canvas" id="skillMapCanvas"></div>
-    </div>
-
-    <div class="skill-groups">
-      <article class="skill-group reveal">
-        <header>
-          <span class="skill-group__icon"><svg width="18" height="18" aria-hidden="true"><use href="#i-megaphone"/></svg></span>
-          <h3 data-i18n="skills.g1.title">Media Buying &amp; Paid Ads</h3>
-        </header>
-        <ul class="tag-list">
-          <li data-i18n="skills.g1.t1">Paid Social Ads</li>
-          <li data-i18n="skills.g1.t2">Facebook Ads</li>
-          <li data-i18n="skills.g1.t3">Instagram Ads</li>
-          <li data-i18n="skills.g1.t4">Campaign Management</li>
-          <li data-i18n="skills.g1.t5">Targeted Campaigns</li>
-          <li data-i18n="skills.g1.t6">A/B Testing</li>
-          <li data-i18n="skills.g1.t7">Ad Optimization</li>
-          <li data-i18n="skills.g1.t8">CRO</li>
-          <li data-i18n="skills.g1.t9">Performance Tracking</li>
-          <li data-i18n="skills.g1.t10">Budget &amp; ROI Analysis</li>
-          <li data-i18n="skills.g1.t11">Market Insights</li>
-        </ul>
-      </article>
-
-      <article class="skill-group reveal">
-        <header>
-          <span class="skill-group__icon"><svg width="18" height="18" aria-hidden="true"><use href="#i-database"/></svg></span>
-          <h3 data-i18n="skills.g2.title">Data &amp; Analytics</h3>
-        </header>
-        <ul class="tag-list">
-          <li data-i18n="skills.g2.t1">Google Analytics</li>
-          <li data-i18n="skills.g2.t2">KPI Tracking</li>
-          <li data-i18n="skills.g2.t3">Data Reporting</li>
-          <li data-i18n="skills.g2.t4">SEO &amp; Content</li>
-          <li data-i18n="skills.g2.t5">Multi-channel Campaigns</li>
-          <li data-i18n="skills.g2.t6">Conversion Analysis</li>
-        </ul>
-      </article>
-
-      <article class="skill-group reveal">
-        <header>
-          <span class="skill-group__icon"><svg width="18" height="18" aria-hidden="true"><use href="#i-code"/></svg></span>
-          <h3 data-i18n="skills.g3.title">Web &amp; Digital Experiences</h3>
-        </header>
-        <ul class="tag-list">
-          <li data-i18n="skills.g3.t1">HTML5</li>
-          <li data-i18n="skills.g3.t2">CSS3</li>
-          <li data-i18n="skills.g3.t3">JavaScript</li>
-          <li data-i18n="skills.g3.t4">Responsive Design</li>
-          <li data-i18n="skills.g3.t5">Arabic / English RTL UI</li>
-          <li data-i18n="skills.g3.t6">Digital Menus</li>
-          <li data-i18n="skills.g3.t7">QR Code Generation</li>
-          <li data-i18n="skills.g3.t8">GitHub Pages</li>
-        </ul>
-      </article>
-
-      <article class="skill-group reveal">
-        <header>
-          <span class="skill-group__icon"><svg width="18" height="18" aria-hidden="true"><use href="#i-layers"/></svg></span>
-          <h3 data-i18n="skills.g4.title">Operations &amp; Soft Skills</h3>
-        </header>
-        <ul class="tag-list">
-          <li data-i18n="skills.g4.t1">Customer Service</li>
-          <li data-i18n="skills.g4.t2">Order Management</li>
-          <li data-i18n="skills.g4.t3">Alibaba · Taobao · 1688</li>
-          <li data-i18n="skills.g4.t4">Management</li>
-          <li data-i18n="skills.g4.t5">Problem Solving</li>
-          <li data-i18n="skills.g4.t6">Communication</li>
-          <li data-i18n="skills.g4.t7">Negotiation</li>
-          <li data-i18n="skills.g4.t8">First Aid</li>
-        </ul>
-      </article>
-    </div>
-
-    <div class="stack reveal">
-      <h3 class="stack__title" data-i18n="skills.stackTitle">Interactive technology stack</h3>
-      <ul class="stack__list" id="stackList"></ul>
-    </div>
-  </div>
-</section>
-
-<!-- ══ PROJECTS ══════════════════════════════════════════════════ -->
-<section class="section section--work" id="work">
-  <div class="section__bg section__bg--mesh" aria-hidden="true"></div>
-  <div class="shell">
-    <div class="section__head reveal">
-      <p class="kicker" data-i18n="work.kicker">Selected work</p>
-      <h2 class="section__title" data-i18n="work.title">Live websites, not concepts</h2>
-      <p class="section__lead" data-i18n="work.lead">Every project below is published and reachable. Open any card for the full brief, gallery and source.</p>
-    </div>
-
-    <div class="filters reveal" role="group" aria-label="Project filters" id="filters">
-      <button type="button" class="filter is-active" data-filter="all"><span data-i18n="work.f.all">All Projects</span><i class="filter__count">6</i></button>
-      <button type="button" class="filter" data-filter="featured"><span data-i18n="work.f.featured">Featured</span><i class="filter__count">3</i></button>
-      <button type="button" class="filter" data-filter="restaurant"><span data-i18n="work.f.restaurant">Restaurants</span><i class="filter__count">3</i></button>
-      <button type="button" class="filter" data-filter="cafe"><span data-i18n="work.f.cafe">Cafés</span><i class="filter__count">2</i></button>
-      <button type="button" class="filter" data-filter="dessert"><span data-i18n="work.f.dessert">Desserts &amp; Ice Cream</span><i class="filter__count">1</i></button>
-      <button type="button" class="filter" data-filter="web"><span data-i18n="work.f.web">Digital Menus</span><i class="filter__count">6</i></button>
-    </div>
-
-    <div class="projects" id="projectGrid">
-      <!-- Beetle -->
-      <article class="project project--featured reveal" data-category="cafe web" data-featured="true" data-project="beetle">
-        <div class="project__media">
-          <img src="assets/img/projects/beetle.jpg" width="1156" height="1536" loading="lazy" decoding="async" alt="Beetle café hero photograph of a coffee cup">
-          <span class="project__badge" data-i18n="work.featuredBadge">Featured</span>
-          <span class="project__overlay">
-            <span class="project__cta"><span data-i18n="work.openCase">Open case study</span>
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
-          </span>
-        </div>
-        <div class="project__body">
-          <p class="project__type" data-i18n="work.cat.cafe">Café · Coffee</p>
-          <h3 class="project__title">Beetle<span> — Food &amp; Drinks</span></h3>
-          <p class="project__desc" data-i18n="work.p.beetle.desc">An editorial-style digital experience for a coffee house — hero photography, a long brand story, searchable menu categories and a product quick-view dialog.</p>
-          <ul class="project__meta">
-            <li><span data-i18n="work.meta.role">Role</span><strong data-i18n="work.p.beetle.role">Design &amp; Development</strong></li>
-            <li><span data-i18n="work.meta.stack">Stack</span><strong>HTML5 · CSS3 · JS</strong></li>
-          </ul>
-          <div class="project__foot">
-            <span class="project__cats"><i>Web</i><i>Café</i></span>
-            <a class="project__link" href="https://kazem-mohammed.github.io/beetle-digital-menu/" target="_blank" rel="noopener noreferrer" data-i18n="work.visit">Visit site ↗</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Galal Coffee -->
-      <article class="project project--featured reveal" data-category="cafe web" data-featured="true" data-project="galal">
-        <div class="project__media">
-          <img src="assets/img/projects/galal-coffee.jpg" width="1229" height="1536" loading="lazy" decoding="async" alt="Galal Coffee hero photograph of an iced coffee">
-          <span class="project__badge" data-i18n="work.featuredBadge">Featured</span>
-          <span class="project__overlay">
-            <span class="project__cta"><span data-i18n="work.openCase">Open case study</span>
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
-          </span>
-        </div>
-        <div class="project__body">
-          <p class="project__type" data-i18n="work.cat.cafe">Café · Coffee</p>
-          <h3 class="project__title">Galal Coffee<span> — جلال كوفي</span></h3>
-          <p class="project__desc" data-i18n="work.p.galal.desc">A three-branch coffee brand site with a full-screen hero, menu search, a photo strip of the bar and branch cards that open directly in Google Maps.</p>
-          <ul class="project__meta">
-            <li><span data-i18n="work.meta.role">Role</span><strong data-i18n="work.p.galal.role">Design &amp; Development</strong></li>
-            <li><span data-i18n="work.meta.stack">Stack</span><strong>HTML5 · CSS3 · JS</strong></li>
-          </ul>
-          <div class="project__foot">
-            <span class="project__cats"><i>Web</i><i>Café</i></span>
-            <a class="project__link" href="https://kazem-salah.github.io/galal-coffee/" target="_blank" rel="noopener noreferrer" data-i18n="work.visit">Visit site ↗</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Al-Saidi -->
-      <article class="project project--featured reveal" data-category="dessert web" data-featured="true" data-project="saidi">
-        <div class="project__media">
-          <img src="assets/img/projects/al-saidi.jpg" width="1229" height="1536" loading="lazy" decoding="async" alt="Al-Saidi ice cream shop front">
-          <span class="project__badge" data-i18n="work.featuredBadge">Featured</span>
-          <span class="project__overlay">
-            <span class="project__cta"><span data-i18n="work.openCase">Open case study</span>
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
-          </span>
-        </div>
-        <div class="project__body">
-          <p class="project__type" data-i18n="work.cat.dessert">Dessert · Ice Cream</p>
-          <h3 class="project__title">Al-Saidi<span> — جيلاتى الصعيدي</span></h3>
-          <p class="project__desc" data-i18n="work.p.saidi.desc">Ice cream and rice-pudding brand with six menu categories, instant search, a “from our place” photo gallery and direct map links for the branch.</p>
-          <ul class="project__meta">
-            <li><span data-i18n="work.meta.role">Role</span><strong data-i18n="work.p.saidi.role">Design &amp; Development</strong></li>
-            <li><span data-i18n="work.meta.stack">Stack</span><strong>HTML5 · CSS3 · JS</strong></li>
-          </ul>
-          <div class="project__foot">
-            <span class="project__cats"><i>Web</i><i>Dessert</i></span>
-            <a class="project__link" href="https://kazem-salah.github.io/Al-Saidi-ice-cream/" target="_blank" rel="noopener noreferrer" data-i18n="work.visit">Visit site ↗</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Abo Rawia -->
-      <article class="project reveal" data-category="restaurant web" data-project="rawia">
-        <div class="project__media">
-          <img src="assets/img/projects/abo-rawia.png" width="520" height="540" loading="lazy" decoding="async" alt="Abo Rawia restaurant logo">
-          <span class="project__overlay">
-            <span class="project__cta"><span data-i18n="work.openCase">Open case study</span>
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
-          </span>
-        </div>
-        <div class="project__body">
-          <p class="project__type" data-i18n="work.cat.restaurant">Restaurant · Since 1968</p>
-          <h3 class="project__title">Abo Rawia<span> — أبو راويه</span></h3>
-          <p class="project__desc" data-i18n="work.p.rawia.desc">A full menu site for a long-running Alexandria restaurant, including an in-page QR generator so staff can print a scannable code that opens the published menu.</p>
-          <ul class="project__meta">
-            <li><span data-i18n="work.meta.role">Role</span><strong data-i18n="work.p.rawia.role">Design &amp; Development</strong></li>
-            <li><span data-i18n="work.meta.stack">Stack</span><strong>HTML5 · CSS3 · JS · QR</strong></li>
-          </ul>
-          <div class="project__foot">
-            <span class="project__cats"><i>Web</i><i>Restaurant</i></span>
-            <a class="project__link" href="https://kazem-salah.github.io/abo_rawia-/" target="_blank" rel="noopener noreferrer" data-i18n="work.visit">Visit site ↗</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Baba Wael -->
-      <article class="project reveal" data-category="restaurant web" data-project="wael">
-        <div class="project__media">
-          <img src="assets/img/projects/baba-wael.jpg" width="1400" height="1400" loading="lazy" decoding="async" alt="Baba Wael half-chicken plate with side dishes">
-          <span class="project__overlay">
-            <span class="project__cta"><span data-i18n="work.openCase">Open case study</span>
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
-          </span>
-        </div>
-        <div class="project__body">
-          <p class="project__type" data-i18n="work.cat.restaurant">Restaurant · Grills</p>
-          <h3 class="project__title">Baba Wael<span> — بابا وائل</span></h3>
-          <p class="project__desc" data-i18n="work.p.wael.desc">A food-photography led menu with a running offer banner, category browsing, an item detail modal and a sticky mobile action bar for calls and WhatsApp.</p>
-          <ul class="project__meta">
-            <li><span data-i18n="work.meta.role">Role</span><strong data-i18n="work.p.wael.role">Design &amp; Development</strong></li>
-            <li><span data-i18n="work.meta.stack">Stack</span><strong>HTML5 · CSS3 · JS</strong></li>
-          </ul>
-          <div class="project__foot">
-            <span class="project__cats"><i>Web</i><i>Restaurant</i></span>
-            <a class="project__link" href="https://kazem-salah.github.io/BABA-WAEL/" target="_blank" rel="noopener noreferrer" data-i18n="work.visit">Visit site ↗</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Set Elsham -->
-      <article class="project reveal" data-category="restaurant web" data-project="sham">
-        <div class="project__media">
-          <img src="assets/img/projects/set-elsham.jpg" width="315" height="325" loading="lazy" decoding="async" alt="Set Elsham Syrian restaurant logo">
-          <span class="project__overlay">
-            <span class="project__cta"><span data-i18n="work.openCase">Open case study</span>
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
-          </span>
-        </div>
-        <div class="project__body">
-          <p class="project__type" data-i18n="work.cat.restaurant">Restaurant · Syrian</p>
-          <h3 class="project__title">Set Elsham<span> — ست الشام</span></h3>
-          <p class="project__desc" data-i18n="work.p.sham.desc">A Syrian-food menu site with instant search, category navigation, two location cards, opening hours, contact actions and a clear VAT note for dine-in.</p>
-          <ul class="project__meta">
-            <li><span data-i18n="work.meta.role">Role</span><strong data-i18n="work.p.sham.role">Design &amp; Development</strong></li>
-            <li><span data-i18n="work.meta.stack">Stack</span><strong>HTML5 · CSS3 · JS</strong></li>
-          </ul>
-          <div class="project__foot">
-            <span class="project__cats"><i>Web</i><i>Restaurant</i></span>
-            <a class="project__link" href="https://kazem-salah.github.io/Set-Elsham/" target="_blank" rel="noopener noreferrer" data-i18n="work.visit">Visit site ↗</a>
-          </div>
-        </div>
-      </article>
-    </div>
-
-    <p class="projects__empty" id="projectsEmpty" hidden data-i18n="work.empty">No projects match this filter.</p>
-  </div>
-</section>
-
-<!-- ══ ACHIEVEMENTS ══════════════════════════════════════════════ -->
-<section class="section section--impact" id="impact">
-  <div class="section__bg section__bg--grid" aria-hidden="true"></div>
-  <div class="shell">
-    <div class="section__head reveal">
-      <p class="kicker" data-i18n="impact.kicker">Achievement highlights</p>
-      <h2 class="section__title" data-i18n="impact.title">Things that are actually done</h2>
-      <p class="section__lead" data-i18n="impact.lead">No invented metrics — each card below points to work you can open and check.</p>
-    </div>
-
-    <div class="highlights">
-      <article class="highlight reveal">
-        <span class="highlight__icon"><svg width="20" height="20" aria-hidden="true"><use href="#i-layers"/></svg></span>
-        <h3 data-i18n="impact.h1.title">Six live client websites</h3>
-        <p data-i18n="impact.h1.body">Digital menus published for restaurants, cafés and a dessert brand across Alexandria, Port Said and the Delta — each one reachable from this page.</p>
-      </article>
-      <article class="highlight reveal">
-        <span class="highlight__icon"><svg width="20" height="20" aria-hidden="true"><use href="#i-code"/></svg></span>
-        <h3 data-i18n="impact.h2.title">Print-ready QR codes</h3>
-        <p data-i18n="impact.h2.body">Built an in-page QR generator into the Abo Rawia menu so restaurant staff can print a scannable code that opens the published menu, with PNG download built in.</p>
-      </article>
-      <article class="highlight reveal">
-        <span class="highlight__icon"><svg width="20" height="20" aria-hidden="true"><use href="#i-globe"/></svg></span>
-        <h3 data-i18n="impact.h3.title">Arabic-first RTL interfaces</h3>
-        <p data-i18n="impact.h3.body">Every menu is built natively right-to-left in Arabic with an English brand layer, rather than an English template translated afterwards.</p>
-      </article>
-      <article class="highlight reveal">
-        <span class="highlight__icon"><svg width="20" height="20" aria-hidden="true"><use href="#i-zap"/></svg></span>
-        <h3 data-i18n="impact.h4.title">Search and filters everywhere</h3>
-        <p data-i18n="impact.h4.body">Instant in-menu search plus tabbed categories in all six projects, so a guest finds the dish in seconds instead of scrolling.</p>
-      </article>
-      <article class="highlight reveal">
-        <span class="highlight__icon"><svg width="20" height="20" aria-hidden="true"><use href="#i-database"/></svg></span>
-        <h3 data-i18n="impact.h5.title">KPI reporting with Google Analytics</h3>
-        <p data-i18n="impact.h5.body">Tracked campaign KPIs in Google Analytics and turned the numbers into actionable growth insights for the team.</p>
-      </article>
-      <article class="highlight reveal">
-        <span class="highlight__icon"><svg width="20" height="20" aria-hidden="true"><use href="#i-target"/></svg></span>
-        <h3 data-i18n="impact.h6.title">Experimentation, not guesswork</h3>
-        <p data-i18n="impact.h6.body">A/B testing applied to paid ads and landing pages to move click-through rate and conversions, supported by segmented targeting and consumer-trend research.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ══ CONTACT ═══════════════════════════════════════════════════ -->
-<section class="section section--contact" id="contact">
-  <div class="section__bg section__bg--radial" aria-hidden="true"></div>
-  <div class="shell">
-    <div class="contact">
-      <div class="contact__intro reveal">
-        <p class="kicker" data-i18n="contact.kicker">Let's connect</p>
-        <h2 class="section__title" data-i18n="contact.title">Ready to talk campaigns or builds?</h2>
-        <p class="contact__lead" data-i18n="contact.lead">
-          The fastest route is WhatsApp or a direct email. If it is easier, call — I answer both.
-        </p>
-        <div class="contact__primary">
-          <a class="btn btn--primary btn--wa" href="https://wa.me/201115116456" target="_blank" rel="noopener noreferrer">
-            <svg width="18" height="18" aria-hidden="true"><use href="#i-whatsapp"/></svg>
-            <span data-i18n="contact.whatsapp">Message on WhatsApp</span>
-          </a>
-          <a class="btn btn--outline" href="mailto:kazemsalah77@gmail.com">
-            <svg width="17" height="17" aria-hidden="true"><use href="#i-mail"/></svg>
-            <span data-i18n="contact.email">Send an email</span>
-          </a>
-        </div>
-
-        <div class="composer" id="composer">
-          <h3 class="composer__title" data-i18n="contact.composeTitle">Quick message</h3>
-          <p class="composer__note" data-i18n="contact.composeNote">This opens your own email app with the text filled in — nothing is sent from this website.</p>
-          <form class="composer__form" id="composeForm" novalidate>
-            <label class="field">
-              <span data-i18n="contact.fieldSubject">Subject</span>
-              <input type="text" id="composeSubject" name="subject" maxlength="90" required
-                     data-i18n-placeholder="contact.subjectPlaceholder" placeholder="Media buying opportunity">
-            </label>
-            <label class="field">
-              <span data-i18n="contact.fieldMessage">Message</span>
-              <textarea id="composeBody" name="body" rows="4" maxlength="1200" required
-                        data-i18n-placeholder="contact.messagePlaceholder" placeholder="Tell me about the role or the project…"></textarea>
-            </label>
-            <div class="composer__foot">
-              <button type="submit" class="btn btn--primary btn--sm">
-                <svg width="16" height="16" aria-hidden="true"><use href="#i-mail"/></svg>
-                <span data-i18n="contact.composeCta">Open in email app</span>
-              </button>
-              <button type="button" class="btn btn--ghost btn--sm" id="composeWhatsApp">
-                <svg width="16" height="16" aria-hidden="true"><use href="#i-whatsapp"/></svg>
-                <span data-i18n="contact.composeWa">Send via WhatsApp</span>
-              </button>
-            </div>
-          </form>
-        </div>
-      </div>
-
-      <div class="contact__panel reveal">
-        <h3 class="contact__panelTitle" data-i18n="contact.detailsTitle">Direct details</h3>
-        <ul class="contact-list">
-          <li>
-            <span class="contact-list__icon"><svg width="17" height="17" aria-hidden="true"><use href="#i-mail"/></svg></span>
-            <div class="contact-list__body">
-              <span class="contact-list__label">Email</span>
-              <a href="mailto:kazemsalah77@gmail.com">kazemsalah77@gmail.com</a>
-            </div>
-            <button type="button" class="copy-btn" data-copy="kazemsalah77@gmail.com" aria-label="Copy email address" data-i18n-aria="a11y.copyEmail">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-copy"/></svg>
-            </button>
-          </li>
-          <li>
-            <span class="contact-list__icon"><svg width="17" height="17" aria-hidden="true"><use href="#i-phone"/></svg></span>
-            <div class="contact-list__body">
-              <span class="contact-list__label" data-i18n="contact.phone">Phone · WhatsApp</span>
-              <a href="tel:+201115116456" dir="ltr">011 151 16456</a>
-            </div>
-            <button type="button" class="copy-btn" data-copy="01115116456" aria-label="Copy phone number" data-i18n-aria="a11y.copyPhone">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-copy"/></svg>
-            </button>
-          </li>
-        </ul>
-
-        <h3 class="contact__panelTitle" data-i18n="contact.socialTitle">Elsewhere</h3>
-        <ul class="social-list" id="socialLinks"></ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-</main>
-
-<!-- ══ FOOTER ════════════════════════════════════════════════════ -->
-<footer class="site-footer">
-  <div class="shell footer__inner">
-    <div class="footer__brand">
-      <span class="brand__mark" aria-hidden="true">KS</span>
-      <p data-i18n="footer.tagline">Media buying, data reporting and digital experiences — built end to end.</p>
-    </div>
-    <nav class="footer__nav" aria-label="Footer">
-      <a href="#story" data-i18n="nav.story">Story</a>
-      <a href="#experience" data-i18n="nav.experience">Experience</a>
-      <a href="#skills" data-i18n="nav.skills">Skills</a>
-      <a href="#work" data-i18n="nav.work">Work</a>
-      <a href="#contact" data-i18n="nav.contact">Contact</a>
-    </nav>
-    <div class="footer__end">
-      <p>© <span id="year">2026</span> Kazem Salah</p>
-      <button type="button" class="footer__top" id="toTop">
-        <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
-        <span data-i18n="footer.backTop">Back to top</span>
-      </button>
-    </div>
+<footer>
+  <div class="foot-inner">
+    <a href="#top" class="logo"><b>KS</b></a>
+    <p data-i18n="footer.tag">Media buying, data reporting and digital experiences — built end to end.</p>
+    <div class="foot-links"><span>© 2026 Kazem Salah</span></div>
   </div>
 </footer>
 
-<!-- ══ Back to top ═══════════════════════════════════════════════ -->
-<button type="button" class="to-top" id="toTopBtn" aria-label="Back to top" data-i18n-aria="a11y.backTop">
-  <svg width="18" height="18" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
-</button>
-
-<!-- ══ Project modal ═════════════════════════════════════════════ -->
-<div class="modal" id="projectModal" hidden>
-  <div class="modal__backdrop" data-close-modal></div>
-  <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="pmTitle" tabindex="-1">
-    <button type="button" class="modal__close" data-close-modal aria-label="Close project details" data-i18n-aria="a11y.close">
-      <svg width="18" height="18" aria-hidden="true"><use href="#i-close"/></svg>
-    </button>
-    <div class="modal__scroll" id="pmScroll">
-      <div class="pm-hero" id="pmHero"></div>
-      <div class="pm-body">
-        <p class="pm-type" id="pmType"></p>
-        <h2 class="pm-title" id="pmTitle"></h2>
-        <p class="pm-summary" id="pmSummary"></p>
-        <dl class="pm-facts" id="pmFacts"></dl>
-        <section class="pm-block">
-          <h3 data-i18n="pm.about">About this project</h3>
-          <p id="pmAbout"></p>
-        </section>
-        <section class="pm-block" id="pmFeaturesBlock">
-          <h3 data-i18n="pm.features">What was built</h3>
-          <ul class="pm-list" id="pmFeatures"></ul>
-        </section>
-        <section class="pm-block">
-          <h3 data-i18n="pm.gallery">Gallery</h3>
-          <div class="pm-gallery" id="pmGallery"></div>
-        </section>
-        <section class="pm-block">
-          <h3 data-i18n="pm.tech">Tools &amp; technologies</h3>
-          <div class="pm-tech" id="pmTech"></div>
-        </section>
-        <div class="pm-actions" id="pmActions"></div>
+<div class="modal" id="modal">
+  <div class="modal-bg" id="modalBg"></div>
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose">✕</button>
+    <div class="modal-hero"><img id="mImg" src="" alt=""></div>
+    <div class="modal-body">
+      <div class="m-cat" id="mCat"></div>
+      <h3 id="mTitle"></h3>
+      <p class="m-summary" id="mSummary"></p>
+      <div class="m-meta">
+        <div><small data-i18n="pm.role">Role</small><b id="mRole"></b></div>
+        <div><small data-i18n="pm.year">Year</small><b id="mYear"></b></div>
+        <div><small data-i18n="pm.loc">Location</small><b id="mLoc"></b></div>
+      </div>
+      <h4 data-i18n="pm.about">About this project</h4>
+      <p id="mAbout" style="color:var(--muted);font-size:14.5px"></p>
+      <h4 data-i18n="pm.features">What was built</h4>
+      <ul id="mFeatures"></ul>
+      <h4 data-i18n="pm.tech">Tools & technologies</h4>
+      <div class="m-tech" id="mTech"></div>
+      <div id="mGalleryWrap" style="display:none"><h4 data-i18n="pm.gallery">Gallery</h4><div class="m-gallery" id="mGallery"></div></div>
+      <div class="m-actions">
+        <a class="btn btn-primary" id="mVisit" href="#" target="_blank" rel="noopener" data-i18n="pm.visit">Open live site ↗</a>
+        <a class="btn btn-ghost" id="mSource" href="#" target="_blank" rel="noopener" data-i18n="pm.source">View source code</a>
       </div>
     </div>
   </div>
 </div>
 
-<!-- ══ Lightbox ═══════════════════════════════════════════════════ -->
-<div class="lightbox" id="lightbox" hidden>
-  <div class="lightbox__backdrop" data-lb-close></div>
-  <button type="button" class="lightbox__close" data-lb-close aria-label="Close image viewer" data-i18n-aria="a11y.closeViewer">
-    <svg width="18" height="18" aria-hidden="true"><use href="#i-close"/></svg>
-  </button>
-  <button type="button" class="lightbox__nav lightbox__nav--prev" id="lbPrev" aria-label="Previous image" data-i18n-aria="a11y.prevImage">
-    <svg width="22" height="22" aria-hidden="true"><use href="#i-chevron-left"/></svg>
-  </button>
-  <figure class="lightbox__figure">
-    <img id="lbImage" alt="">
-    <figcaption id="lbCaption"></figcaption>
-  </figure>
-  <button type="button" class="lightbox__nav lightbox__nav--next" id="lbNext" aria-label="Next image" data-i18n-aria="a11y.nextImage">
-    <svg width="22" height="22" aria-hidden="true"><use href="#i-chevron-right"/></svg>
-  </button>
-  <p class="lightbox__counter" id="lbCounter" aria-live="polite"></p>
-</div>
+<button id="toTop" aria-label="Back to top">↑</button>
+<div id="toast"></div>
+<script>
+const I18N = {
+en: {
+ 'brand':'Kazem Salah','nav.story':'Story','nav.experience':'Experience','nav.skills':'Skills','nav.work':'Work','nav.contact':'Contact','cta.hire':'Hire Me','cta.work':'View My Work','cta.cv':'Download CV',
+ 'hero.eyebrow':'Junior Media Buyer · Data Scientist','hero.hi':'Kazem','hero.name':'Salah',
+ 'hero.role':'I turn ad spend and data into growth — then build the web experiences that carry it.',
+ 'hero.lead':'Junior Media Buyer working across paid social campaigns, A/B testing and KPI reporting — with ten live websites and apps shipped for real businesses.',
+ 'hero.f1l':'Based in','hero.f1v':'Sohag, Egypt','hero.f2l':'Focus','hero.f2v':'Media Buying · Analytics','hero.f3l':'Languages','hero.scroll':'Scroll',
+ 'chip1t':'Media Buying','chip1s':'Facebook · Instagram Ads','chip2t':'Data Reporting','chip2s':'GA · KPI · A/B Testing','chip3t':'Web Builds','chip3s':'10 live projects',
+ 'st1':'Live projects shipped','st2':'Client digital menus','st3':'Current roles','st4':'Graduation year',
+ 'story.kicker':'The story','story.title':'Built by doing the work','story.lead':'A path built by doing — not by claiming.',
+ 'exp.kicker':'Experience & education','exp.title':'The timeline so far','exp.lead':'Roles, study and training arranged chronologically.',
+ 'skills.kicker':'Skills & abilities','skills.title':'What I actually work with','skills.lead':'Grouped by how they are used — every item below is a tool I have genuinely used or studied.','skills.stack':'Interactive technology stack',
+ 'work.kicker':'Selected work','work.title':'Live websites & apps, not concepts','work.lead':'Every project below is published and reachable. Open any card for the full brief and gallery.',
+ 'f.all':'All Projects','f.featured':'Featured','f.apps':'Apps & Products','f.menus':'Digital Menus','f.sites':'Websites',
+ 'impact.kicker':'Achievement highlights','impact.title':'Things that are actually done','impact.lead':'No invented metrics — each card below points to work you can open and check.',
+ 'contact.kicker':"Let's connect",'contact.title':'Ready to talk campaigns or builds?','contact.lead':'The fastest route is WhatsApp or a direct email. If it is easier, call — I answer both.',
+ 'contact.details':'Direct details','contact.elsewhere':'Find me on every platform','contact.phone':'Phone · WhatsApp',
+ 'contact.compose':'Quick message','contact.composeNote':'This opens your own email app with the text filled in — nothing is sent from this website.',
+ 'contact.subject':'Subject','contact.subjectPh':'Media buying opportunity','contact.message':'Message','contact.messagePh':'Tell me about the role or the project…','contact.send':'Open in email app','contact.sendWa':'Send via WhatsApp',
+ 'footer.tag':'Media buying, data reporting and digital experiences — built end to end.',
+ 'pm.role':'Role','pm.year':'Year','pm.loc':'Location','pm.about':'About this project','pm.features':'What was built','pm.tech':'Tools & technologies','pm.gallery':'Gallery','pm.visit':'Open live site ↗','pm.source':'View source code',
+ 'feat':'Featured','visit':'Visit site ↗'
+},
+ar: {
+ 'brand':'كازم محمد صلاح','nav.story':'قصتي','nav.experience':'الخبرة','nav.skills':'المهارات','nav.work':'الأعمال','nav.contact':'تواصل','cta.hire':'وظّفني','cta.work':'استعرض أعمالي','cta.cv':'تحميل السيرة الذاتية',
+ 'hero.eyebrow':'ميديا باير · داتا ساينتست','hero.hi':'كازم','hero.name':'محمد صلاح',
+ 'hero.role':'أحوّل الإنفاق الإعلاني والبيانات إلى نمو حقيقي — ثم أبني التجارب الرقمية التي تحمله.',
+ 'hero.lead':'ميديا باير أعمل على الحملات المدفوعة واختبارات A/B وتقارير مؤشرات الأداء — مع ١٠ مواقع وتطبيقات منشورة لأعمال حقيقية.',
+ 'hero.f1l':'الإقامة','hero.f1v':'سوهاج، مصر','hero.f2l':'التخصص','hero.f2v':'إدارة الإعلانات · تحليل البيانات','hero.f3l':'اللغات','hero.scroll':'مرّر',
+ 'chip1t':'إدارة الإعلانات','chip1s':'فيسبوك · إنستجرام','chip2t':'تقارير البيانات','chip2s':'Analytics · مؤشرات · A/B','chip3t':'بناء المواقع','chip3s':'١٠ مشاريع منشورة',
+ 'st1':'مشروعًا منشورًا','st2':'منيو رقمي للعملاء','st3':'وظيفتان حاليتان','st4':'سنة التخرج',
+ 'story.kicker':'القصة المهنية','story.title':'مسار بُني بالعمل','story.lead':'طريق بُني بالفعل — لا بالادعاءات.',
+ 'exp.kicker':'الخبرة والتعليم','exp.title':'المسار الزمني حتى الآن','exp.lead':'الوظائف والدراسة والتدريب مرتبة زمنيًا.',
+ 'skills.kicker':'المهارات والقدرات','skills.title':'ما أعمل به فعليًا','skills.lead':'مرتبة حسب طريقة الاستخدام — كل عنصر أدناه أداة استخدمتها أو درستها بالفعل.','skills.stack':'التقنيات المستخدمة',
+ 'work.kicker':'أعمال مختارة','work.title':'مواقع وتطبيقات منشورة، لا أفكار','work.lead':'كل مشروع أدناه منشور ويمكن الوصول إليه. افتح أي بطاقة لعرض التفاصيل والمعرض.',
+ 'f.all':'كل المشاريع','f.featured':'المميزة','f.apps':'تطبيقات ومنتجات','f.menus':'المنيو الرقمي','f.sites':'مواقع',
+ 'impact.kicker':'أبرز الإنجازات','impact.title':'أعمال أُنجزت فعلًا','impact.lead':'لا أرقام مُختلقة — كل بطاقة أدناه تشير إلى عمل يمكنك فتحه والتحقق منه.',
+ 'contact.kicker':'لنتواصل','contact.title':'مستعد للحديث عن الحملات أو المشاريع؟','contact.lead':'أسرع طريق هو واتساب أو بريد إلكتروني مباشر. وإذا كان الاتصال أسهل لك، اتصل بي — أرد على الاثنين.',
+ 'contact.details':'بيانات التواصل المباشرة','contact.elsewhere':'تجدني على كل المنصات','contact.phone':'هاتف · واتساب',
+ 'contact.compose':'رسالة سريعة','contact.composeNote':'هذا يفتح برنامج البريد لديك مع النص جاهزًا — لا يُرسل شيء من الموقع نفسه.',
+ 'contact.subject':'الموضوع','contact.subjectPh':'فرصة في إدارة الإعلانات','contact.message':'الرسالة','contact.messagePh':'أخبرني عن الوظيفة أو المشروع…','contact.send':'افتح في برنامج البريد','contact.sendWa':'أرسل عبر واتساب',
+ 'footer.tag':'إدارة إعلانات، وتقارير بيانات، وتجارب رقمية — من البداية إلى النهاية.',
+ 'pm.role':'الدور','pm.year':'السنة','pm.loc':'الموقع','pm.about':'عن هذا المشروع','pm.features':'ما تم بناؤه','pm.tech':'الأدوات والتقنيات','pm.gallery':'معرض الصور','pm.visit':'فتح الموقع المنشور ↗','pm.source':'عرض الكود المصدري',
+ 'feat':'مميز','visit':'زيارة الموقع ↗'
+}};
 
-<!-- ══ CV modal ══════════════════════════════════════════════════ -->
-<div class="modal modal--cv" id="cvModal" hidden>
-  <div class="modal__backdrop" data-close-cv></div>
-  <div class="modal__dialog modal__dialog--cv" role="dialog" aria-modal="true" aria-labelledby="cvTitle" tabindex="-1">
-    <button type="button" class="modal__close" data-close-cv aria-label="Close CV" data-i18n-aria="a11y.close">
-      <svg width="18" height="18" aria-hidden="true"><use href="#i-close"/></svg>
-    </button>
-    <div class="cv-head">
-      <h2 id="cvTitle" data-i18n="cv.title">Your CV</h2>
-      <div class="cv-options" role="group" aria-label="Choose CV version">
-        <button type="button" class="cv-option is-active" data-cv-file="Kazem-Salah-CV.pdf" data-cv-label="Full CV" data-cv-label-ar="السيرة الذاتية الكاملة">
-          <strong data-cv-name>Full CV</strong>
-          <span data-i18n="cv.optFull">Full CV · details &amp; hobbies</span>
-        </button>
-        <button type="button" class="cv-option" data-cv-file="Kazem-Salah-CV-Compact.pdf" data-cv-label="Compact CV" data-cv-label-ar="السيرة الذاتية المختصرة">
-          <strong data-cv-name>Compact CV</strong>
-          <span data-i18n="cv.optCompact">Compact CV · one-page layout</span>
-        </button>
+const STORY = [
+ {en:{t:'Beginning — inside the operation',b:'I started in customer service at D2D Express in Port Said, registering incoming orders, requesting products from suppliers on Alibaba, Taobao and 1688, and tracking every shipment until it reached the customer. That job taught me how a business actually moves — and where it usually slows down.'},
+  ar:{t:'البداية — من داخل العمل التنفيذي',b:'بدأت في خدمة العملاء بشركة D2D Express في بورسعيد، حيث كنت أسجّل الطلبات الواردة، وأطلب المنتجات من الموردين عبر Alibaba وTaobao و1688، وأتابع كل شحنة حتى تصل إلى العميل. تعلّمت من هذه الوظيفة كيف يعمل النشاط فعليًا — وأين يتباطأ عادةً.'}},
+ {en:{t:'Education — systems and IT',b:'Studying at Port Said University, Faculty of Management Technology and Information Systems (IT Department), where the coursework is rooted in information systems. The degree runs 2023 to 2027.'},
+  ar:{t:'التعليم — النظم وتكنولوجيا المعلومات',b:'أدرس في جامعة بورسعيد، كلية تكنولوجيا الإدارة ونظم المعلومات (قسم IT)، حيث يرتكز المحتوى الدراسي على نظم المعلومات. الدراسة من 2023 إلى 2027.'}},
+ {en:{t:'Career development — into paid media',b:'I trained at Creative Hub Port Said in Digital Marketing, AI & Digital Marketing and Sales, then moved into buying and running campaigns: targeted audiences, A/B tests, budget allocation and performance tracking.'},
+  ar:{t:'التطور المهني — إلى الإعلام المدفوع',b:'تدربت في Creative Hub بورسعيد على التسويق الرقمي والذكاء الاصطناعي والمبيعات، ثم انتقلت إلى شراء الحملات وإدارتها: تقسيم الجمهور، واختبارات A/B، وتوزيع الميزانية، ومتابعة الأداء.'}},
+ {en:{t:'Major projects — shipped for real businesses',b:'Alongside the marketing work, I design and publish complete websites and apps: six live digital menus for restaurants and cafés, an AI career platform, an anti-phishing app, a POS product and more — all published, none of them mock-ups.'},
+  ar:{t:'المشاريع الكبرى — مُنجزة لأعمال حقيقية',b:'إلى جانب العمل التسويقي، أصمّم وأنشر مواقع وتطبيقات متكاملة: ستة منيوهات رقمية منشورة، ومنصة توظيف بالذكاء الاصطناعي، وتطبيق مكافحة تصيّد، ونظام كاشير خاص بي — كلها منشورة فعليًا وليست مجرد تصورات.'}},
+ {en:{t:'Current direction',b:'Today I work as a Junior Media Buyer, supporting campaign performance and data accuracy, and at FlueroGen as a Data Scientist producing SEO content, multi-channel campaigns and KPI reporting. My aim is to keep growing on both sides — media and data — and to build the digital experiences that support it.'},
+  ar:{t:'اتجاهي الحالي',b:'أعمل حاليًا كـ Junior Media Buyer أدعم أداء الحملات ودقة البيانات، وأعمل في FlueroGen كـ Data Scientist أقدّم محتوى SEO وحملات متعددة القنوات وتقارير مؤشرات الأداء. هدفي الاستمرار في النمو على الجانبين — الإعلام والبيانات — وبناء التجارب الرقمية التي تدعم ذلك.'}}
+];
+
+const EXP = [
+ {period:{en:'2023 — 2027',ar:'2023 — 2027'},title:{en:'Port Said University',ar:'جامعة بورسعيد'},meta:{en:'B.Sc. · Faculty of Management Technology and Information Systems · IT Department',ar:'بكالوريوس · كلية تكنولوجيا الإدارة ونظم المعلومات · قسم IT'},body:{en:'Ongoing undergraduate degree combining management studies with an information-systems and IT track.',ar:'دراسة جامعية جارية تجمع بين إدارة الأعمال ومسار نظم المعلومات وتكنولوجيا المعلومات.'},tag:{en:'Education',ar:'تعليم'}},
+ {period:{en:'Training',ar:'تدريب'},title:{en:'Creative Hub Port Said',ar:'Creative Hub بورسعيد'},meta:{en:'Digital Marketing · AI & Digital Marketing · Sales',ar:'التسويق الرقمي · الذكاء الاصطناعي والتسويق · المبيعات'},body:{en:'Practical training in paid media fundamentals, AI-driven marketing and sales communication.',ar:'تدريب عملي على أساسيات الإعلام المدفوع، والتسويق المعتمد على الذكاء الاصطناعي، وتواصل المبيعات.'},tag:{en:'Certification',ar:'شهادة'}},
+ {period:{en:'2025 — 2026',ar:'2025 — 2026'},title:{en:'D2D Express · Port Said',ar:'D2D Express · بورسعيد'},meta:{en:'Customer Service',ar:'خدمة العملاء'},body:{en:'Registered customer orders, coordinated product requests through Alibaba, Taobao and 1688, and followed each shipment through to delivery.',ar:'تسجيل طلبات العملاء، وتنسيق طلب المنتجات عبر Alibaba وTaobao و1688، ومتابعة كل شحنة حتى التسليم.'},tag:{en:'Experience',ar:'خبرة'}},
+ {period:{en:'Current role',ar:'الوظيفة الحالية'},title:{en:'Junior Media Buyer',ar:'Junior Media Buyer'},meta:{en:'Campaigns · Performance · CRO',ar:'حملات · أداء · CRO'},body:{en:'Segmented data to improve lead quality, optimised budget allocation through KPI analysis, applied consumer trends to sharpen targeting, and raised click-through and conversions through A/B testing.',ar:'تقسيم البيانات لتحسين جودة العملاء المحتملين، وتحسين توزيع الميزانية عبر تحليل مؤشرات الأداء، واستخدام اتجاهات المستهلك في إحكام الاستهداف، ورفع نسبة النقر والتحويلات عبر اختبارات A/B.'},tag:{en:'Experience',ar:'خبرة'}},
+ {period:{en:'Data role',ar:'وظيفة في البيانات'},title:{en:'FlueroGen',ar:'FlueroGen'},meta:{en:'Data Scientist',ar:'Data Scientist'},body:{en:'Developed SEO-friendly content for organic traffic and rankings, executed multi-channel campaigns for engagement and leads, managed paid ads and A/B testing for CTR and ROI, and tracked KPIs in Google Analytics to deliver actionable growth insights.',ar:'تطوير محتوى متوافق مع SEO لرفع الزيارات والترتيب، وتنفيذ حملات متعددة القنوات، وإدارة الإعلانات المدفوعة واختبارات A/B لتحسين CTR وROI، وتتبع المؤشرات عبر Google Analytics لتقديم رؤى نمو قابلة للتنفيذ.'},tag:{en:'Experience',ar:'خبرة'}},
+ {period:{en:'Freelance',ar:'عمل حر'},title:{en:'Paid social, independently',ar:'إعلانات على منصات التواصل'},meta:{en:'Facebook & Instagram advertising',ar:'إعلانات فيسبوك وإنستجرام'},body:{en:'Creating paid advertisements on Facebook and Instagram as a freelance service for business owners.',ar:'إنشاء إعلانات مدفوعة على فيسبوك وإنستجرام كخدمة مستقلة لأصحاب المشروعات.'},tag:{en:'Extracurricular',ar:'نشاط إضافي'}}
+];
+
+const SKILLS = [
+ {title:{en:'Media Buying & Paid Ads',ar:'إدارة الإعلانات المدفوعة'},items:{en:['Paid Social Ads','Facebook Ads','Instagram Ads','Campaign Management','Targeted Campaigns','A/B Testing','Ad Optimization','CRO','Performance Tracking','Budget & ROI Analysis','Market Insights'],ar:['إعلانات مدفوعة','إعلانات فيسبوك','إعلانات إنستجرام','إدارة الحملات','حملات مستهدفة','اختبارات A/B','تحسين الإعلانات','CRO','تتبع الأداء','تحليل الميزانية وROI','رؤى السوق']}},
+ {title:{en:'Data & Analytics',ar:'البيانات والتحليل'},items:{en:['Google Analytics','KPI Tracking','Data Reporting','SEO & Content','Multi-channel Campaigns','Conversion Analysis'],ar:['Google Analytics','تتبع المؤشرات','تقارير البيانات','SEO والمحتوى','حملات متعددة القنوات','تحليل التحويلات']}},
+ {title:{en:'Web & Digital Experiences',ar:'الويب والتجارب الرقمية'},items:{en:['HTML5','CSS3','JavaScript','Python · Flask','Responsive Design','Arabic / English RTL UI','Digital Menus','QR Code Generation','GitHub Pages'],ar:['HTML5','CSS3','JavaScript','Python · Flask','تصميم متجاوب','واجهات عربية / إنجليزية RTL','المنيو الرقمي','توليد رموز QR','GitHub Pages']}},
+ {title:{en:'Operations & Soft Skills',ar:'العمليات والمهارات الشخصية'},items:{en:['Customer Service','Order Management','Alibaba · Taobao · 1688','Management','Problem Solving','Communication','Negotiation','First Aid'],ar:['خدمة العملاء','إدارة الطلبات','Alibaba · Taobao · 1688','الإدارة','حل المشكلات','التواصل','التفاوض','الإسعافات الأولية']}}
+];
+
+const STACK = [
+ {n:'Meta Ads',s:'Facebook · Instagram'},{n:'A/B Testing',s:'Experimentation'},{n:'Google Analytics',s:'KPI reporting'},{n:'SEO',s:'Organic content'},
+ {n:'HTML5',s:'Structure'},{n:'CSS3',s:'Layout & motion'},{n:'JavaScript',s:'Interaction'},{n:'Python · Flask',s:'Backend & ML'},{n:'Flutter',s:'Android apps'},{n:'QR Codes',s:'Print & scan'},{n:'GitHub Pages',s:'Hosting'},{n:'Render',s:'Cloud deploy'}
+];
+
+const SOCIALS = [
+ {icon:'in',label:'LinkedIn',url:'https://www.linkedin.com/in/kazem-mohamed'},
+ {icon:'GH',label:'GitHub',url:'https://github.com/kazem-mohammed'},
+ {icon:'IG',label:'Instagram',url:'https://www.instagram.com/kazem.salah.3'},
+ {icon:'FB',label:'Facebook',url:'https://www.facebook.com/share/1HZuuNx31K/'},
+ {icon:'WA',label:'WhatsApp',url:'https://wa.me/201115116456'},
+ {icon:'TT',label:'TikTok',url:'https://www.tiktok.com/@kazem__salah'},
+ {icon:'SC',label:'Snapchat',url:'https://www.snapchat.com/add/kazem_salah22'}
+];
+
+const IMPACT = [
+ {icon:'◈',t:{en:'Ten live projects',ar:'١٠ مشاريع منشورة'},b:{en:'Websites and apps published for restaurants, cafés, a dessert brand, students and businesses — each one reachable from this page.',ar:'مواقع وتطبيقات منشورة لمطاعم وكافيهات وعلامة حلويات وللطلاب والأعمال — كل واحد منها متاح من هذه الصفحة.'}},
+ {icon:'▣',t:{en:'Print-ready QR codes',ar:'رموز QR جاهزة للطباعة'},b:{en:'Built an in-page QR generator into the Abo Rawia menu so staff can print a scannable code that opens the published menu, with PNG download built in.',ar:'بنيت مولّد رموز QR داخل منيو أبو راويه ليتمكن العاملون من طباعة كود يفتح المنيو المنشور، مع تحميله كصورة PNG.'}},
+ {icon:'↔',t:{en:'Arabic-first RTL interfaces',ar:'واجهات عربية أصلية RTL'},b:{en:'Every menu and app is built natively right-to-left in Arabic with an English layer, rather than an English template translated afterwards.',ar:'كل منيو وتطبيق بُني أساسًا بالعربية من اليمين لليسار مع طبقة إنجليزية، وليس قالبًا إنجليزيًا مترجمًا لاحقًا.'}},
+ {icon:'⌕',t:{en:'Search and filters everywhere',ar:'بحث وتصفية في كل مشروع'},b:{en:'Instant search plus tabbed categories across the menus and platforms, so a guest finds the dish — or the job — in seconds.',ar:'بحث فوري مع أقسام قابلة للتنقل في المنيوهات والمنصات، فيجد الضيف الطبق — أو الوظيفة — في ثوانٍ.'}},
+ {icon:'◷',t:{en:'KPI reporting with Google Analytics',ar:'تقارير مؤشرات عبر Google Analytics'},b:{en:'Tracked campaign KPIs in Google Analytics and turned the numbers into actionable growth insights for the team.',ar:'تتبّعت مؤشرات الحملات في Google Analytics وحوّلت الأرقام إلى رؤى نمو قابلة للتنفيذ للفريق.'}},
+ {icon:'⚗',t:{en:'Experimentation, not guesswork',ar:'تجربة وقياس، لا تخمين'},b:{en:'A/B testing applied to paid ads and landing pages to move click-through rate and conversions, supported by segmented targeting and consumer-trend research.',ar:'اختبارات A/B مطبّقة على الإعلانات وصفحات الهبوط لرفع نسبة النقر والتحويلات، مدعومة بالاستهداف المجزأ ودراسة اتجاهات المستهلك.'}}
+];
+const PROJECTS = [
+ {id:'masarak',featured:true,filters:['featured','apps'],cover:'assets/img/projects/masarak.jpg',
+  name:'Masarak',nameAr:'مسارك',url:'https://masarak-ai.onrender.com',source:'https://github.com/phishscope-ops/degreepath-ai',
+  cat:{en:'Web App · AI',ar:'تطبيق ويب · ذكاء اصطناعي'},role:{en:'Design, Development & ML',ar:'تصميم وتطوير وذكاء اصطناعي'},year:{en:'2026',ar:'2026'},loc:{en:'Egypt',ar:'مصر'},
+  summary:{en:'An Arabic-first platform that maps a student’s courses to skills, matches them to 49 career tracks, shows the skill gap and builds a free learning roadmap.',ar:'منصة عربية أولًا تربط مواد الطالب بالمهارات، وتطابقها مع ٤٩ مسارًا وظيفيًا، وتوضح الفجوة المهارية وتبني خطة تعلم مجانية.'},
+  about:{en:'Masarak is a full course-to-career platform for Egyptian students. A rule dictionary plus a trained TF-IDF / logistic-regression model (F1 0.87) extracts skills from 261 faculty courses across 4 departments, matches them against 49 job specializations, computes the skill gap and suggests free learning roadmaps. It includes student accounts, an admin dashboard and a daily jobs feed with hundreds of real openings.',ar:'مسارك منصة متكاملة من المادة الدراسية إلى الوظيفة للطلاب في مصر. يستخرج المهارات من ٢٦١ مادة في ٤ كليات عبر قاموس قواعد ونموذج TF-IDF / انحدار لوجستي مدرّب (بدقة F1 تساوي 0.87)، ويطابقها مع ٤٩ تخصصًا وظيفيًا، ويحسب الفجوة المهارية ويقترح خطط تعلم مجانية. تشمل المنصة حسابات للطلاب ولوحة تحكم للمشرف وموجز وظائف يومي بمئات الوظائف الحقيقية.'},
+  features:{en:['49 career tracks with 3-stage free learning maps','261 faculty courses mapped to skills across 4 departments','ML skill extraction: rule dictionary + TF-IDF / logistic regression (F1 0.87)','Daily jobs feed with hundreds of live openings','Student accounts, profiles and an owner admin dashboard','Arabic-first RTL interface, mobile-first'],ar:['٤٩ مسارًا وظيفيًا بخطط تعلم مجانية من ٣ مراحل','٢٦١ مادة جامعية مرتبطة بالمهارات في ٤ كليات','استخراج المهارات بالذكاء الاصطناعي: قاموس قواعد + TF-IDF / انحدار لوجستي (F1 تساوي 0.87)','موجز وظائف يومي بمئات الوظائف الحقيقية','حسابات للطلاب ولوحة تحكم للمشرف','واجهة عربية أولًا مصممة للجوال']},
+  tech:['Python','Flask','PostgreSQL','scikit-learn','JavaScript','Render']},
+ {id:'phishscope',featured:true,filters:['featured','apps'],cover:'assets/img/projects/phishscope.jpg',
+  name:'PhishScope',nameAr:'فيجي سكوب',url:'https://phishscope-api-ltt0.onrender.com/',source:'https://github.com/phishscope-ops',
+  cat:{en:'Cybersecurity · AI',ar:'أمن سيبراني · ذكاء اصطناعي'},role:{en:'Backend & ML · graduation team project',ar:'باك إند وذكاء اصطناعي · مشروع تخرج جماعي'},year:{en:'2026',ar:'2026'},loc:{en:'Egypt',ar:'مصر'},
+  summary:{en:'The graduation anti-phishing project: an Android app and web scanner that check SMS, links, emails and QR codes with ML models and a live risk engine.',ar:'مشروع التخرج لمكافحة التصيّد: تطبيق أندرويد وفحص ويب يتحققان من الرسائل والروابط والإيميلات ورموز QR بنماذج ذكاء اصطناعي ومحرك تقييم مخاطر مباشر.'},
+  about:{en:'PhishScope scans incoming SMS and warns about phishing, checks URLs, emails and QR codes, ships a secure in-app browser that verifies every link before it opens, and includes a device scan. Kazem owns the scanning backend (URL / email / SMS + secure browser) and the ML layer: XGBoost classifiers trained on ~46.5k URLs and ~21.9k messages, combined with static analysis, domain intelligence, urlscan and URLhaus evidence.',ar:'يفحص فيجي سكوب الرسائل الواردة ويحذر من التصيّد، ويتحقق من الروابط والإيميلات ورموز QR، ويحتوي متصفحًا آمنًا يفحص كل رابط قبل فتحه، إضافة إلى فحص للجهاز. يتولى كازم بناء محرك الفحص الخلفي (روابط / إيميلات / رسائل + المتصفح الآمن) وطبقة الذكاء الاصطناعي: نماذج XGBoost مدرّبة على نحو ٤٦.٥ ألف رابط و٢١.٩ ألف رسالة، مع التحليل الساكن وبيانات النطاقات وأدلة urlscan وURLhaus.'},
+  features:{en:['SMS, URL, email and QR scanning with a decisive verdict','Secure in-app browser that checks every link before opening','XGBoost ML models trained on ~46.5k URLs and ~21.9k messages','Android APK built with Flutter, Arabic UI','FastAPI backend, PostgreSQL, daily model retraining','Owner admin dashboard and SOC alerting'],ar:['فحص الرسائل والروابط والإيميلات ورموز QR بحكم حاسم','متصفح آمن داخل التطبيق يفحص كل رابط قبل فتحه','نماذج XGBoost مدرّبة على ٤٦.٥ ألف رابط و٢١.٩ ألف رسالة','تطبيق أندرويد مبني بـ Flutter بواجهة عربية','باك إند FastAPI وقاعدة PostgreSQL وإعادة تدريب يومية','لوحة تحكم للمالك وتنبيهات SOC']},
+  tech:['Python','FastAPI','Flutter','XGBoost','PostgreSQL','Render']},
+ {id:'vokepos',featured:true,filters:['featured','apps'],cover:'assets/img/projects/vokepos.jpg',
+  name:'VokePOS',nameAr:'VokePOS — فوك بوس',url:'https://vokeapps.com',source:null,
+  cat:{en:'Product · SaaS',ar:'منتج · برمجيات'},role:{en:'Founder · Design & Development',ar:'مؤسس · تصميم وتطوير'},year:{en:'2026',ar:'2026'},loc:{en:'Egypt',ar:'مصر'},
+  summary:{en:'His own product: an integrated POS and QR digital-menu system for restaurants, cafés and gaming lounges, sold to Egyptian businesses.',ar:'منتجه الخاص: نظام كاشير متكامل ومنيو رقمي بـ QR للمطاعم والكافيهات وصالات البلايستيشن، يُباع للأعمال المصرية.'},
+  about:{en:'VokePOS (VokeApps) is Kazem’s own software business: a full POS for sales, inventory and branches, plus QR digital menus guests open by scanning a code on the table. It ships in three subscription tiers for restaurants, cafés and PlayStation lounges, with Arabic-first dashboards, and is marketed through a dedicated site and a reels campaign.',ar:'فوك بوس (VokeApps) هو مشروع كازم الخاص: نظام كاشير متكامل للمبيعات والمخزون والفروع، مع منيو رقمي بـ QR يفتحه الضيف بمسح الكود على الطاولة. يُقدَّم بثلاث باقات اشتراك للمطاعم والكافيهات وصالات البلايستيشن، بلوحات تحكم عربية، ويُسوَّق عبر موقع مخصص وحملة فيديوهات قصيرة.'},
+  features:{en:['Integrated POS for sales, inventory and branches','QR digital menus with instant search','Arabic-first dashboards for owners and staff','Three subscription tiers for different business sizes','Marketing site and social reels campaign'],ar:['نظام كاشير متكامل للمبيعات والمخزون والفروع','منيو رقمي بـ QR مع بحث فوري','لوحات تحكم عربية للمالك والعاملين','ثلاث باقات اشتراك تناسب أحجام الأعمال','موقع تسويقي وحملة فيديوهات قصيرة']},
+  tech:['SaaS','POS','QR Menus','Arabic RTL','Marketing']},
+ {id:'beetle',featured:false,filters:['menus'],cover:'assets/img/projects/beetle.jpg',
+  name:'Beetle',nameAr:'بيتل',url:'https://kazem-mohammed.github.io/beetle-digital-menu/',source:'https://github.com/kazem-mohammed',
+  cat:{en:'Café · Coffee',ar:'كافيه · قهوة'},role:{en:'Design & Development',ar:'تصميم وتطوير'},year:{en:'2026',ar:'2026'},loc:{en:'Egypt',ar:'مصر'},
+  summary:{en:'An editorial-style digital experience for a coffee house — hero photography, a long brand story, searchable menu categories and a product quick-view dialog.',ar:'تجربة رقمية بأسلوب تحريري لكافيه — صورة غلاف ضخمة، وقصة طويلة عن العلامة، وتصنيفات منيو قابلة للبحث، ونافذة تفاصيل سريعة لكل منتج.'},
+  about:{en:'Beetle asked for more than a menu. The site moves from an editorial hero into the brand story, then into the menu, and finally into a locations block. The menu is split into espresso, hot drinks, juices, desserts and signature items, each with its own category and a minimum-order note. A product dialog gives every item a detail view without leaving the page.',ar:'طلب بيتل أكثر من مجرد منيو. يمتد الموقع من غلاف تحريري إلى قصة العلامة، ثم إلى المنيو، وأخيرًا إلى الفروع. يُقسّم المنيو إلى إسبريسو ومشروبات ساخنة وعصائر وحلويات وأصناف مميزة، لكل قسم ملاحظة الحد الأدنى للطلب. وتتيح نافذة تفاصيل عرض أي منتج دون مغادرة الصفحة.'},
+  features:{en:['Full-bleed hero photograph with an editorial headline','Long brand story: the founding, the branches, the philosophy','Menu split into espresso, hot drinks, juices, desserts and signatures','Instant search across every category with a clear empty state','Product quick-view dialog with category, description and price','Floating actions for WhatsApp, map and back-to-top'],ar:['غلاف بصورة بملء الشاشة مع عنوان تحريري','قصة طويلة للعلامة: التأسيس والفروع والفلسفة','منيو مقسّم إلى إسبريسو وساخن وعصائر وحلويات وأصناف مميزة','بحث فوري في كل الأقسام مع رسالة واضحة','نافذة تفاصيل لكل منتج بالقسم والوصف والسعر','أزرار عائمة لواتساب والخريطة والعودة للأعلى']},
+  tech:['HTML5','CSS3','JavaScript','Google Fonts','GitHub Pages'],
+  gallery:['assets/img/projects/gallery/beetle-signatures.jpg','assets/img/projects/gallery/beetle-espresso.jpg','assets/img/projects/gallery/beetle-hot-drinks.jpg','assets/img/projects/gallery/beetle-desserts.jpg','assets/img/projects/gallery/beetle-juices.jpg']},
+ {id:'galal',featured:false,filters:['menus'],cover:'assets/img/projects/galal-coffee.jpg',
+  name:'Galal Coffee',nameAr:'جلال كوفي',url:'https://kazem-salah.github.io/galal-coffee/',source:'https://github.com/kazem-mohammed',
+  cat:{en:'Café · Coffee',ar:'كافيه · قهوة'},role:{en:'Design & Development',ar:'تصميم وتطوير'},year:{en:'2026',ar:'2026'},loc:{en:'Port Said',ar:'بورسعيد'},
+  summary:{en:'A three-branch coffee brand site with a full-screen hero, menu search, a photo strip of the bar and branch cards that open directly in Google Maps.',ar:'موقع كافيه بثلاث فروع مع غلاف بملء الشاشة، وبحث في المنيو، وشريط صور للمقهى، وبطاقات فروع تفتح مباشرة على خرائط جوجل.'},
+  about:{en:'Galal Coffee runs three branches in Port Said, so the site had to carry the brand rather than just the menu. The hero uses a full-width photograph, the menu is searchable and category-based, and a visual strip gives the place a sense of atmosphere. Below that, every branch is a card with its own Google Maps link.',ar:'يمتلك جلال كوفي ثلاثة فروع في بورسعيد، لذلك كان على الموقع أن يحمل العلامة وليس المنيو فقط. يستخدم الغلاف صورة بملء العرض، والمنيو قابل للبحث ومقسّم للأقسام، ويمنح شريط الصور المكان إحساسًا بالأجواء. وأسفل ذلك تُعرض الفروع كبطاقات مرتبطة مباشرة بخرائط جوجل.'},
+  features:{en:['Full-screen hero with a coffee-led visual','Instant menu search with category navigation','Photo strip showing bar preparation and the drink range','Three branch cards, each opening directly in Google Maps','Instagram and Facebook links for the brand'],ar:['غلاف بملء الشاشة بصورة قهوة','بحث فوري في المنيو مع تصفح للأقسام','شريط صور يعرض التحضير ومجموعة المشروبات','ثلاث بطاقات فروع تفتح مباشرة على خرائط جوجل','روابط إنستجرام وفيسبوك للعلامة']},
+  tech:['HTML5','CSS3','JavaScript','Google Fonts','GitHub Pages'],
+  gallery:['assets/img/projects/gallery/galal-barista.jpg','assets/img/projects/gallery/galal-matcha.jpg','assets/img/projects/gallery/galal-promo.jpg','assets/img/projects/gallery/galal-logo.png']},
+ {id:'saidi',featured:false,filters:['menus'],cover:'assets/img/projects/al-saidi.jpg',
+  name:'Al-Saidi',nameAr:'جيلاتى الصعيدي',url:'https://kazem-salah.github.io/Al-Saidi-ice-cream/',source:'https://github.com/kazem-mohammed',
+  cat:{en:'Dessert · Ice Cream',ar:'حلويات · آيس كريم'},role:{en:'Design & Development',ar:'تصميم وتطوير'},year:{en:'2026',ar:'2026'},loc:{en:'Alexandria',ar:'الإسكندرية'},
+  summary:{en:'Ice cream and rice-pudding brand with six menu categories, instant search, a “from our place” photo gallery and direct map links for the branch.',ar:'علامة آيس كريم وأرز باللبن بستة أقسام للمنيو، وبحث فوري، ومعرض صور "من أجواء المكان"، وروابط مباشرة لموقع الفرع.'},
+  about:{en:'Al-Saidi sells two things people look for by name: ice cream and rice pudding — so the menu is split into six clear categories covering ice cream, rice pudding, family size, fruit rice and extras. Quick action cards sit under the hero, and a gallery shows the shop itself so customers recognise the place before they arrive.',ar:'يبيع جيلاتى الصعيدي صنفين يبحث عنهما الزبون بالاسم: الآيس كريم والأرز باللبن — لذلك قُسّم المنيو إلى ستة أقسام واضحة تشمل الآيس كريم والأرز باللبن والحجم العائلي وأرز الفواكه والإضافات. وتوجد بطاقات إجراءات سريعة أسفل الغلاف، ومعرض صور يعرض المحل نفسه ليتعرف عليه الزبون قبل الوصول.'},
+  features:{en:['Six menu categories: ice cream, rice pudding, family size, fruit rice and extras','Instant search with a clear no-results message','Quick-action cards for the menu, the map and the Facebook page','“From our place” gallery with real photographs of the branch','Brand notice clarifying unaffiliated carts'],ar:['ستة أقسام: آيس كريم وأرز باللبن وحجم عائلي وأرز فواكه وإضافات','بحث فوري مع رسالة واضحة عند عدم وجود نتائج','بطاقات إجراءات سريعة للمنيو والخريطة وصفحة فيسبوك','معرض "من أجواء المكان" بصور حقيقية للفرع','تنبيه يوضح العربات غير التابعة للعلامة']},
+  tech:['HTML5','CSS3','JavaScript','GitHub Pages'],
+  gallery:['assets/img/projects/gallery/saidi-ice-cream.jpg','assets/img/projects/gallery/saidi-rice-variety.jpg','assets/img/projects/gallery/saidi-rice-honey.jpg','assets/img/projects/gallery/saidi-logo.png']},
+ {id:'rawia',featured:false,filters:['menus'],cover:'assets/img/projects/abo-rawia.png',
+  name:'Abo Rawia',nameAr:'أبو راويه',url:'https://kazem-salah.github.io/abo_rawia-/',source:'https://github.com/kazem-mohammed',
+  cat:{en:'Restaurant · Since 1968',ar:'مطعم · منذ 1968'},role:{en:'Design & Development',ar:'تصميم وتطوير'},year:{en:'2026',ar:'2026'},loc:{en:'Alexandria',ar:'الإسكندرية'},
+  summary:{en:'A full menu site for a long-running Alexandria restaurant, including an in-page QR generator so staff can print a scannable code that opens the published menu.',ar:'موقع منيو كامل لمطعم عريق في الإسكندرية، يشمل مولّد رموز QR داخل الصفحة لطباعة كود يفتح المنيو المنشور.'},
+  about:{en:'Abo Rawia has been serving since 1968, so the site treats the menu as the product. The menu is organised into grills, oriental dishes, appetisers, soups, rice, drinks, family trays and offers, each with dine-in and takeaway pricing. The distinctive addition is the QR panel: staff paste the published menu URL and the page generates a high-correction QR code they can download as a PNG and print for the tables.',ar:'يعمل أبو راويه منذ 1968، لذلك يتعامل الموقع مع المنيو بوصفه المنتج. قُسّم المنيو إلى مشويات وأكل شرقي ومقبلات وشوربات وأرز ومشروبات وصواني عائلية وعروض، مع سعرين لكل صنف. الإضافة المميزة هي لوحة QR: يلصق العامل رابط المنيو فتنتج الصفحة رمزًا بدقة تصحيح عالية يُحمَّل PNG ويُطبع على الطاولات.'},
+  features:{en:['Eight menu sections with dine-in and takeaway pricing','Family tray packages and party/event offers','In-page QR code generator with PNG download for printing','Restaurant contact block with phone, WhatsApp and map links','Brand banner with the restaurant logo and “Since 1968”'],ar:['ثمانية أقسام بأسعار داخل المطعم والتوصيل','باقات صواني عائلية وعروض للحفلات والمناسبات','مولّد QR داخل الصفحة مع تحميل PNG للطباعة','كتلة تواصل بالهاتف وواتساب والخريطة','غلاف بالعلامة مع شعار المطعم و"منذ 1968"']},
+  tech:['HTML5','CSS3','JavaScript','qrcodejs','GitHub Pages'],
+  gallery:['assets/img/projects/gallery/abo-rawia-logo.png']},
+ {id:'wael',featured:false,filters:['menus'],cover:'assets/img/projects/baba-wael.jpg',
+  name:'Baba Wael',nameAr:'بابا وائل',url:'https://kazem-salah.github.io/BABA-WAEL/',source:'https://github.com/kazem-mohammed',
+  cat:{en:'Restaurant · Grills',ar:'مطعم · مشويات'},role:{en:'Design & Development',ar:'تصميم وتطوير'},year:{en:'2026',ar:'2026'},loc:{en:'Alexandria',ar:'الإسكندرية'},
+  summary:{en:'A food-photography led menu with a running offer banner, category browsing, an item detail modal and a sticky mobile action bar for calls and WhatsApp.',ar:'منيو قائم على تصوير الطعام مع شريط عرض متحرك، وتصفح الأقسام، ونافذة تفاصيل لكل صنف، وشريط إجراءات ثابت أسفل الجوال للاتصال وواتساب.'},
+  about:{en:'Baba Wael sells a lot of grill and pizza, so the site opens with a photograph of the food rather than an abstract banner, and keeps a running offer visible. Browsing happens by category with instant search; every item opens in a detail modal showing the description and price without a page reload. On phones a sticky bar keeps call, WhatsApp and location one tap away.',ar:'يقدّم بابا وائل تشكيلة كبيرة من المشويات والبيتزا، لذلك يبدأ الموقع بصورة للطعام بدل غلاف مجرد، مع شريط عرض ظاهر دائمًا. التصفح بالأقسام مع بحث فوري، ويفتح أي صنف في نافذة تفاصيل بالوصف والسعر دون إعادة تحميل. وعلى الجوال يبقى شريط ثابت للاتصال وواتساب والموقع.'},
+  features:{en:['Food-photography hero with a menu entry point','Running offer banner with the current price','Category navigation plus instant menu search','Item detail modal with description and price','Sticky mobile action bar for call, WhatsApp and map'],ar:['غلاف بصورة طعام مع مدخل واضح للمنيو','شريط عرض متحرك بالسعر الحالي','تصفح للأقسام مع بحث فوري','نافذة تفاصيل لكل صنف بالوصف والسعر','شريط إجراءات ثابت أسفل الجوال للاتصال وواتساب والخريطة']},
+  tech:['HTML5','CSS3','JavaScript','GitHub Pages'],
+  gallery:['assets/img/projects/gallery/baba-wael-logo.png']},
+ {id:'sham',featured:false,filters:['menus'],cover:'assets/img/projects/set-elsham.jpg',
+  name:'Set Elsham',nameAr:'ست الشام',url:'https://kazem-salah.github.io/Set-Elsham/',source:'https://github.com/kazem-mohammed',
+  cat:{en:'Restaurant · Syrian',ar:'مطعم · مأكولات سورية'},role:{en:'Design & Development',ar:'تصميم وتطوير'},year:{en:'2026',ar:'2026'},loc:{en:'Alexandria',ar:'الإسكندرية'},
+  summary:{en:'A Syrian-food menu site with instant search, category navigation, two location cards, opening hours, contact actions and a clear VAT note for dine-in.',ar:'موقع منيو لمطعم مأكولات سورية، فيه بحث فوري وتصفح للأقسام وبطاقتا موقع وساعات عمل وإجراءات تواصل وملاحظة واضحة عن الضريبة.'},
+  about:{en:'Set Elsham is a Syrian kitchen with two Alexandria addresses, so the site answers two questions immediately: what can I order, and where is the nearest branch. The header carries the hours and phone and WhatsApp actions; the menu supports instant search and category jumps; two location cards open Google Maps, and a note explains the 14% VAT added on dine-in bills.',ar:'ست الشام مطبخ سوري بعنوانين في الإسكندرية، لذلك يجيب الموقع فورًا عن سؤالين: ماذا أطلب؟ وأين أقرب فرع؟ تحمل الترويسة ساعات العمل وإجراءات الهاتف وواتساب، ويتيح المنيو بحثًا فوريًا وتنقلًا بين الأقسام، وبطاقتا موقع تفتحان خرائط جوجل، مع ملاحظة تشرح ضريبة 14% على فواتير الصالة.'},
+  features:{en:['Instant menu search across dishes and sections','Category navigation with a clear active state','Opening hours and quick contact actions in the header','Two location cards that open Google Maps','A clear 14% dine-in VAT note'],ar:['بحث فوري في الأطباق والأقسام','تصفح للأقسام مع حالة نشطة واضحة','ساعات العمل وإجراءات تواصل سريعة في الترويسة','بطاقتا موقع تفتحان خرائط جوجل','ملاحظة واضحة عن ضريبة 14% للصالة']},
+  tech:['HTML5','CSS3','JavaScript','GitHub Pages'],
+  gallery:['assets/img/projects/gallery/set-elsham-logo.jpg']},
+ {id:'luxor',featured:false,filters:['sites'],cover:'assets/img/projects/luxor.jpg',
+  name:'Luxor Horizon',nameAr:'لوكسور هورايزون',url:'https://phishscope-ops.github.io/luxor-horizon/',source:'https://github.com/phishscope-ops/luxor-horizon',
+  cat:{en:'Tourism · Website',ar:'سياحة · موقع'},role:{en:'Design & Development',ar:'تصميم وتطوير'},year:{en:'2026',ar:'2026'},loc:{en:'Luxor',ar:'الأقصر'},
+  summary:{en:'A cinematic private-tours site for Luxor: an animated dawn-to-night temple hero, nine filterable tours with hourly itineraries and a WhatsApp trip builder.',ar:'موقع سينمائي لرحلات الأقصر الخاصة: غلاف متحرك للمعابد من الفجر إلى الليل، وتسع رحلات قابلة للتصفية ببرامج يومية مفصلة، ومُنشئ رحلات عبر واتساب.'},
+  about:{en:'Built to beat six competitor Luxor tour sites. The hero is a fully illustrated dawn-to-night scene of the Luxor skyline with animated sun, balloons and river. Nine private tours each have their own page with an hourly itinerary, and a trip-builder composes a ready WhatsApp message so the visitor books in one tap.',ar:'بُني ليتفوق على ستة مواقع منافسة لرحلات الأقصر. الغلاف مشهد مرسوم بالكامل لأفق الأقصر من الفجر إلى الليل بشمس ومناطيد ونهر متحركة. تسع رحلات خاصة لكل منها صفحة ببرنامج يومي مفصّل، ومُنشئ رحلات يجهّز رسالة واتساب جاهزة ليحجز الزائر بضغطة واحدة.'},
+  features:{en:['Animated dawn-to-night illustrated hero of the Luxor skyline','Nine filterable private tours with hourly itinerary pages','WhatsApp trip builder that composes the booking message','Price transparency: every price printed on the card','Fully responsive, fast static site on GitHub Pages'],ar:['غلاف متحرك مرسوم لأفق الأقصر من الفجر إلى الليل','تسع رحلات خاصة قابلة للتصفية بصفحات برامج يومية','مُنشئ رحلات يجهّز رسالة الحجز عبر واتساب','شفافية أسعار: كل سعر مطبوع على البطاقة','موقع سريع متجاوب بالكامل على GitHub Pages']},
+  tech:['HTML5','CSS3','JavaScript','GitHub Pages']},
+];
+let lang = 'en';
+const $ = s => document.querySelector(s);
+const $$ = s => document.querySelectorAll(s);
+const t = k => (I18N[lang] && I18N[lang][k]) || I18N.en[k] || k;
+const L = o => o ? (o[lang] || o.en) : '';
+
+/* ---------- i18n ---------- */
+function applyLang(){
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  $$('[data-i18n]').forEach(el => el.textContent = t(el.dataset.i18n));
+  $$('[data-i18n-ph]').forEach(el => el.placeholder = t(el.dataset.i18nPh));
+  $('#langBtn').textContent = lang === 'ar' ? 'EN' : 'عربي';
+  renderAll();
+}
+$('#langBtn').addEventListener('click', () => { lang = lang === 'ar' ? 'en' : 'ar'; applyLang(); });
+
+/* ---------- render ---------- */
+function renderMarquee(){
+  const items = ['Media Buying','Data Analytics','A/B Testing','SEO','HTML5','CSS3','JavaScript','Python','Flutter','Digital Menus','QR Codes','RTL UI'];
+  const seq = items.map(i => `<span>${i}</span><em>✦</em>`).join('');
+  $('#marquee').innerHTML = seq + seq;
+}
+function renderStory(){
+  $('#storyGrid').innerHTML = STORY.map((s,i) => `
+    <div class="story-card reveal"><div class="num">0${i+1}</div><h3>${L(s).t}</h3><p>${L(s).b}</p></div>`).join('');
+}
+function renderExp(){
+  $('#timeline').innerHTML = EXP.map(e => `
+    <div class="tl-item reveal">
+      <span class="tag">${L(e.tag)}</span>
+      <div class="period">${L(e.period)}</div>
+      <h3>${L(e.title)}</h3>
+      <div class="meta">${L(e.meta)}</div>
+      <p>${L(e.body)}</p>
+    </div>`).join('');
+}
+function renderSkills(){
+  $('#skillsGrid').innerHTML = SKILLS.map(g => `
+    <div class="skill-group reveal"><h3>${L(g.title)}</h3>
+    <div>${L(g.items).map(i => `<span class="skill-tag" style="display:inline-block;margin:0 6px 10px 0;padding:8px 15px;border-radius:99px;background:rgba(2,132,199,.05);border:1px solid var(--line);font-size:13px;color:var(--muted)">${i}</span>`).join('')}</div></div>`).join('');
+  $('.stack-row').innerHTML = STACK.map(s => `<div class="stack-pill reveal"><span><b>${s.n}</b><small>${s.s}</small></span></div>`).join('');
+}
+function renderFilters(){
+  const fs = ['all','featured','apps','menus','sites'];
+  $('#filters').innerHTML = fs.map((f,i) => `<button class="filter-btn${i===0?' active':''}" data-f="${f}">${t('f.'+f)}</button>`).join('');
+  $$('.filter-btn').forEach(b => b.addEventListener('click', () => {
+    $$('.filter-btn').forEach(x => x.classList.remove('active'));
+    b.classList.add('active');
+    const f = b.dataset.f;
+    $$('.work-card').forEach(c => {
+      c.classList.toggle('hidden', f !== 'all' && !c.dataset.filters.split(' ').includes(f));
+    });
+  }));
+}
+function renderWork(){
+  $('#workGrid').innerHTML = PROJECTS.map(p => `
+    <article class="work-card reveal" data-filters="${p.filters.join(' ')}" data-id="${p.id}">
+      <div class="thumb">
+        <span class="work-cat">${L(p.cat)}</span>
+        ${p.featured ? `<span class="work-featured">${t('feat')}</span>` : ''}
+        <img src="${p.cover}" alt="${p.name}" loading="lazy">
       </div>
-    </div>
-    <div class="cv-frame">
-      <iframe id="cvFrame" title="CV preview" src="about:blank"></iframe>
-    </div>
-    <div class="cv-foot">
-      <p class="cv-note" data-i18n="cv.note">Original PDF files — unchanged.</p>
-      <a class="btn btn--primary btn--sm" id="cvDownload" href="Kazem-Salah-CV.pdf" download="Kazem-Salah-CV.pdf">
-        <svg width="16" height="16" aria-hidden="true"><use href="#i-download"/></svg>
-        <span data-i18n="cta.downloadCv">Download CV</span>
-      </a>
-    </div>
-  </div>
-</div>
+      <div class="work-body">
+        <h3>${p.name}</h3>
+        <div class="ar-name">${lang === 'ar' ? '' : p.nameAr}</div>
+        <p>${L(p.summary)}</p>
+        <div class="work-meta"><span>${L(p.loc)} · ${L(p.year)}</span><span class="visit">${t('visit')}</span></div>
+      </div>
+    </article>`).join('');
+  $$('.work-card').forEach(c => c.addEventListener('click', () => openModal(c.dataset.id)));
+}
+function renderImpact(){
+  $('#impactGrid').innerHTML = IMPACT.map(i => `
+    <div class="impact-card reveal"><div class="ico">${i.icon}</div><h3>${L(i.t)}</h3><p>${L(i.b)}</p></div>`).join('');
+}
+function renderSocials(){
+  $('#socials').innerHTML = SOCIALS.map(s => `<a href="${s.url}" target="_blank" rel="noopener" title="${s.label}" aria-label="${s.label}">${s.icon}</a>`).join('');
+}
+function renderAll(){
+  renderMarquee(); renderStory(); renderExp(); renderSkills(); renderFilters(); renderWork(); renderImpact(); renderSocials();
+  observeReveals();
+}
 
-<!-- ══ Toast ═════════════════════════════════════════════════════ -->
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
+/* ---------- modal ---------- */
+function openModal(id){
+  const p = PROJECTS.find(x => x.id === id);
+  if (!p) return;
+  $('#mImg').src = p.cover; $('#mImg').alt = p.name;
+  $('#mCat').textContent = L(p.cat);
+  $('#mTitle').textContent = lang === 'ar' ? p.nameAr : p.name;
+  $('#mSummary').textContent = L(p.summary);
+  $('#mRole').textContent = L(p.role);
+  $('#mYear').textContent = L(p.year);
+  $('#mLoc').textContent = L(p.loc);
+  $('#mAbout').textContent = L(p.about);
+  $('#mFeatures').innerHTML = L(p.features).map(f => `<li>${f}</li>`).join('');
+  $('#mTech').innerHTML = p.tech.map(x => `<span>${x}</span>`).join('');
+  const g = $('#mGalleryWrap');
+  if (p.gallery && p.gallery.length){
+    g.style.display = 'block';
+    $('#mGallery').innerHTML = p.gallery.map(src => `<img src="${src}" style="width:100%;border-radius:14px;border:1px solid var(--line);aspect-ratio:16/10;object-fit:cover" loading="lazy">`).join('');
+    $('#mGallery').style.cssText = 'display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px';
+  } else g.style.display = 'none';
+  $('#mVisit').href = p.url;
+  const s = $('#mSource');
+  if (p.source){ s.style.display = ''; s.href = p.source; } else s.style.display = 'none';
+  if (p.altUrl){
+    if (!$('#mAlt')){ const a = document.createElement('a'); a.id = 'mAlt'; a.className = 'btn btn-ghost'; a.target = '_blank'; a.rel = 'noopener'; $('.m-actions').appendChild(a); }
+    $('#mAlt').style.display = ''; $('#mAlt').href = p.altUrl; $('#mAlt').textContent = L(p.altLabel);
+  } else if ($('#mAlt')) $('#mAlt').style.display = 'none';
+  $('#modal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeModal(){ $('#modal').classList.remove('open'); document.body.style.overflow = ''; }
+$('#modalClose').addEventListener('click', closeModal);
+$('#modalBg').addEventListener('click', closeModal);
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
 
-<script src="assets/js/data.js" defer></script>
-<script src="assets/js/app.js" defer></script>
+/* ---------- reveal on scroll ---------- */
+let io;
+function observeReveals(){
+  if (io) io.disconnect();
+  io = new IntersectionObserver(es => es.forEach((e,i) => {
+    if (e.isIntersecting){ setTimeout(() => e.target.classList.add('in'), (e.target.dataset.d || 0)); io.unobserve(e.target); }
+  }), { threshold: .12 });
+  $$('.reveal').forEach((el,i) => { el.dataset.d = (i % 4) * 90; io.observe(el); });
+}
+
+/* ---------- counters ---------- */
+const cio = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const el = e.target, target = +el.dataset.count, dur = 1400, t0 = performance.now();
+  (function step(now){
+    const p = Math.min((now - t0) / dur, 1), v = Math.round(target * (1 - Math.pow(1 - p, 3)));
+    el.textContent = lang === 'ar' ? v.toLocaleString('ar-EG') : v;
+    if (p < 1) requestAnimationFrame(step);
+  })(t0);
+  cio.unobserve(el);
+}), { threshold: .5 });
+$$('[data-count]').forEach(el => cio.observe(el));
+
+/* ---------- nav ---------- */
+window.addEventListener('scroll', () => {
+  $('#nav').classList.toggle('scrolled', scrollY > 40);
+  $('#toTop').classList.toggle('show', scrollY > 600);
+  const h = document.documentElement;
+  $('#progress').style.width = (scrollY / (h.scrollHeight - h.clientHeight || 1) * 100) + '%';
+}, { passive: true });
+$('#toTop').addEventListener('click', () => scrollTo({ top: 0, behavior: 'smooth' }));
+$('#burger').addEventListener('click', () => $('#navLinks').classList.toggle('open'));
+$$('.nav-links a').forEach(a => a.addEventListener('click', () => $('#navLinks').classList.remove('open')));
+
+/* ---------- portrait tilt ---------- */
+const portrait = $('#portrait');
+if (portrait){
+  portrait.parentElement.addEventListener('mousemove', e => {
+    const r = portrait.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+    portrait.style.transform = `rotateY(${x * 10}deg) rotateX(${-y * 10}deg)`;
+  });
+  portrait.parentElement.addEventListener('mouseleave', () => portrait.style.transform = '');
+}
+
+/* ---------- particles ---------- */
+const cv = $('#particles'), ctx = cv.getContext('2d');
+let pts = [];
+function sizeCanvas(){ cv.width = cv.offsetWidth; cv.height = cv.offsetHeight; }
+function initPts(){
+  pts = [];
+  const n = Math.min(80, Math.floor(cv.width * cv.height / 16000));
+  for (let i = 0; i < n; i++) pts.push({ x: Math.random() * cv.width, y: Math.random() * cv.height, vx: (Math.random() - .5) * .4, vy: (Math.random() - .5) * .4, r: Math.random() * 1.8 + .6 });
+}
+function drawPts(){
+  ctx.clearRect(0, 0, cv.width, cv.height);
+  for (const p of pts){
+    p.x += p.vx; p.y += p.vy;
+    if (p.x < 0 || p.x > cv.width) p.vx *= -1;
+    if (p.y < 0 || p.y > cv.height) p.vy *= -1;
+    ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 7); ctx.fillStyle = 'rgba(2,132,199,.5)'; ctx.fill();
+  }
+  for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++){
+    const a = pts[i], b = pts[j], d = Math.hypot(a.x - b.x, a.y - b.y);
+    if (d < 130){ ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.strokeStyle = `rgba(56,189,248,${(1 - d / 130) * .22})`; ctx.stroke(); }
+  }
+  requestAnimationFrame(drawPts);
+}
+const weakDevice = matchMedia('(prefers-reduced-motion: reduce)').matches
+  || (navigator.connection && navigator.connection.saveData)
+  || (navigator.hardwareConcurrency || 8) <= 2 || (navigator.deviceMemory || 8) <= 2
+  || ((navigator.hardwareConcurrency || 8) <= 4 && (navigator.deviceMemory || 8) <= 4);
+if (!weakDevice) {
+  sizeCanvas(); initPts(); drawPts();
+  window.addEventListener('resize', () => { sizeCanvas(); initPts(); });
+}
+
+/* ---------- contact form ---------- */
+function compose(){
+  const s = $('#fSubject').value.trim(), m = $('#fMessage').value.trim();
+  if (!s){ toast(t('contact.subject')); $('#fSubject').focus(); return null; }
+  if (!m){ toast(t('contact.message')); $('#fMessage').focus(); return null; }
+  return { s, m };
+}
+$('#msgForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const c = compose(); if (!c) return;
+  location.href = `mailto:kazemsalah77@gmail.com?subject=${encodeURIComponent(c.s)}&body=${encodeURIComponent(c.m)}`;
+});
+$('#waSend').addEventListener('click', () => {
+  const c = compose(); if (!c) return;
+  open(`https://wa.me/201115116456?text=${encodeURIComponent(c.s + '\n\n' + c.m)}`, '_blank');
+});
+function toast(msg){
+  const el = $('#toast'); el.textContent = msg; el.classList.add('show');
+  setTimeout(() => el.classList.remove('show'), 2600);
+}
+
+/* ---------- boot ---------- */
+applyLang();
+const preloader = document.getElementById('preloader');
+let introSeen = true;
+try { introSeen = !!sessionStorage.getItem('ks-seen'); } catch (e) {}
+function endIntro(){
+  if (preloader && !preloader.classList.contains('done') && !preloader.classList.contains('skip')) {
+    preloader.classList.add('done');
+    try { sessionStorage.setItem('ks-seen', '1'); } catch (e) {}
+  }
+  document.body.classList.add('play');
+}
+if (introSeen || weakDevice) {
+  if (preloader) preloader.classList.add('skip');
+  document.body.classList.add('play');
+} else {
+  window.addEventListener('load', () => setTimeout(endIntro, 1300));
+  setTimeout(endIntro, 4200);
+}
+</script>
+<script src="assets/hero3d.js"></script>
+<script>initHero3D(document.querySelector(".hero3d"), { colors: ["#0284c7", "#38bdf8", "#7dd3fc"], count: 0, shape: true, spin: 0.0002, opacity: 0.55 });</script>
 </body>
 </html>
