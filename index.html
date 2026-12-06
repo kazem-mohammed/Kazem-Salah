@@ -4,15 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Kazem Salah — Media Buyer · Data Scientist · Web Builder</title>
-<meta name="description" content="Kazem Salah — Junior Media Buyer & Data Scientist. Paid social, analytics and 10 live web builds for real businesses.">
+<meta name="description" content="Kazem Salah — Junior Media Buyer & Data Scientist. Paid social, analytics and 11 live web builds for real businesses.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Kazem Salah — Media Buyer · Data Scientist · Web Builder">
-<meta property="og:description" content="Kazem Salah — Junior Media Buyer & Data Scientist. Paid social, analytics and 10 live web builds for real businesses.">
+<meta property="og:description" content="Kazem Salah — Junior Media Buyer & Data Scientist. Paid social, analytics and 11 live web builds for real businesses.">
 <meta property="og:url" content="https://phishscope-ops.github.io/kazem-portfolio/">
 <meta property="og:image" content="https://phishscope-ops.github.io/kazem-portfolio/assets/img/og-cover.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Kazem Salah — Media Buyer · Data Scientist · Web Builder">
-<meta name="twitter:description" content="Kazem Salah — Junior Media Buyer & Data Scientist. Paid social, analytics and 10 live web builds for real businesses.">
+<meta name="twitter:description" content="Kazem Salah — Junior Media Buyer & Data Scientist. Paid social, analytics and 11 live web builds for real businesses.">
 <meta name="twitter:image" content="https://phishscope-ops.github.io/kazem-portfolio/assets/img/og-cover.png">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -173,7 +173,7 @@ section{padding:110px 5vw;max-width:1240px;margin:0 auto}
 .work-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .work-card:hover .thumb img{transform:scale(1.07)}
 .work-card .thumb::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(11,39,64,.5))}
-.work-cat{position:absolute;top:14px;inset-inline-start:14px;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;background:rgba(255,255,255,.88);backdrop-filter:blur(8px);border:1px solid var(--line);padding:6px 13px;border-radius:99px;z-index:2}
+.work-cat{position:absolute;top:14px;inset-inline-start:14px;max-width:calc(100% - 118px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;background:rgba(255,255,255,.88);backdrop-filter:blur(8px);border:1px solid var(--line);padding:6px 13px;border-radius:99px;z-index:2}
 .work-featured{position:absolute;top:14px;inset-inline-end:14px;font-size:11px;font-weight:700;background:var(--grad);color:#fff;padding:6px 13px;border-radius:99px;z-index:2}
 .work-body{padding:22px}
 .work-body h3{font-family:var(--font-en);font-size:18.5px}
@@ -211,6 +211,66 @@ section{padding:110px 5vw;max-width:1240px;margin:0 auto}
 .m-gallery img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;cursor:pointer;transition:.3s;border:1px solid var(--line)}
 .m-gallery img:hover{transform:scale(1.03);border-color:var(--accent)}
 .m-actions{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+
+/* ---------- certificates ---------- */
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(330px,100%),1fr));gap:22px;margin-top:34px;align-items:start}
+.cert-view-points-wrap{margin-top:20px}
+.cert-view-points-wrap h4{font-family:var(--font-en);font-size:14px;margin-bottom:10px;color:var(--accent2);text-transform:uppercase;letter-spacing:1.2px}
+.cert-view-points{list-style:none;display:grid;gap:9px}
+.cert-view-points li{color:var(--muted);font-size:14px;padding-inline-start:22px;position:relative}
+.cert-view-points li::before{content:'▸';position:absolute;inset-inline-start:0;color:var(--accent)}
+.cert-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.4s cubic-bezier(.2,.7,.2,1);display:flex;flex-direction:column;position:relative}
+.cert-card.has-img{cursor:pointer}
+.cert-card.has-img:hover{transform:translateY(-6px);border-color:rgba(2,132,199,.45);box-shadow:0 26px 58px rgba(11,39,64,.17)}
+.cert-card.has-img:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.cert-shot{position:relative;aspect-ratio:3/2;background:linear-gradient(150deg,#f2f9ff,#dcebfb);border-bottom:1px solid var(--line);display:grid;place-items:center;overflow:hidden}
+.cert-shot.tall{aspect-ratio:1/1}
+.cert-shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.cert-card.has-img:hover .cert-shot img{transform:scale(1.035)}
+.cert-zoom{position:absolute;bottom:12px;inset-inline-end:12px;z-index:2;font-size:11.5px;font-weight:700;color:#fff;background:var(--grad);padding:6px 13px;border-radius:99px;opacity:0;transform:translateY(6px);transition:.3s}
+.cert-card.has-img:hover .cert-zoom{opacity:1;transform:none}
+.cert-badge{position:absolute;top:12px;inset-inline-end:12px;z-index:2;font-size:10.5px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--text);background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border:1px solid var(--line);padding:6px 12px;border-radius:99px}
+.cert-view-cap{color:var(--muted);font-size:12.5px;margin-top:10px;text-align:center}
+.cert-shot.placeholder{background:radial-gradient(120% 120% at 20% 0%,#eaf6ff,#e2effc 60%,#d7e9fb)}
+.cert-shot.placeholder::after{content:'';position:absolute;inset:14px;border:1px dashed rgba(2,132,199,.34);border-radius:14px;pointer-events:none}
+.cert-shot .ph{display:grid;place-items:center;gap:12px;padding:30px;text-align:center}
+.cert-shot .ph svg{width:54px;height:54px;opacity:.9}
+.cert-shot .ph span{font-size:11.5px;font-weight:600;letter-spacing:.5px;color:var(--muted);background:rgba(255,255,255,.85);border:1px solid rgba(2,132,199,.22);padding:6px 14px;border-radius:99px}
+.cert-body{padding:22px;display:flex;flex-direction:column;gap:9px;flex:1}
+.cert-date{display:flex;align-items:center;gap:9px;font-family:var(--font-en);font-size:12px;font-weight:700;letter-spacing:.9px;text-transform:uppercase;color:var(--accent2)}
+.cert-date::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--grad);flex-shrink:0}
+.cert-body h4{font-family:var(--font-en);font-size:18px;line-height:1.28;letter-spacing:-.2px}
+.cert-issuer{font-size:13.5px;font-weight:600;color:var(--text);opacity:.78}
+.cert-note{color:var(--muted);font-size:13.5px;margin-top:2px}
+.cert-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:16px;border-top:1px solid var(--line)}
+.cert-meta span{font-size:11.5px;font-weight:600;color:var(--muted);background:rgba(2,132,199,.05);border:1px solid var(--line);padding:5px 11px;border-radius:99px}
+.cert-meta .cert-type{color:var(--accent);background:rgba(2,132,199,.09);border-color:rgba(2,132,199,.26);font-size:10.5px;letter-spacing:.9px;text-transform:uppercase;font-weight:700}
+
+/* ---------- certificate viewer ---------- */
+.cert-view{position:fixed;inset:0;z-index:210;display:none;align-items:center;justify-content:center;padding:4vw}
+.cert-view.open{display:flex}
+.cert-view-bg{position:absolute;inset:0;background:rgba(11,39,64,.6);backdrop-filter:blur(10px)}
+.cert-view-card{position:relative;width:100%;max-width:960px;max-height:90vh;overflow-y:auto;background:var(--bg2);border:1px solid var(--line);border-radius:24px;padding:60px 22px 22px;animation:pop .4s cubic-bezier(.2,.9,.3,1.2)}
+.cert-view-close{position:absolute;top:13px;inset-inline-end:13px;z-index:3;width:36px;height:36px;border-radius:50%;background:#fff;border:1px solid var(--line);display:grid;place-items:center;font-size:14px;transition:.25s}
+.cert-view-close:hover{background:var(--accent);color:#fff}
+.cert-view-stage{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:grid;place-items:center}
+.cert-view-stage img{max-width:100%;max-height:50vh;width:auto;height:auto;display:block;margin:0 auto}
+.cert-view-thumbs{display:flex;align-items:flex-start;gap:10px;margin-top:12px}
+.cert-thumb{width:92px;padding:0;border-radius:10px;overflow:hidden;border:2px solid transparent;opacity:.55;transition:.25s;background:#fff}
+.cert-thumb img{width:100%;display:block}
+.cert-thumb.active,.cert-thumb:hover{opacity:1;border-color:var(--accent)}
+.cert-view-meta{margin-top:20px}
+.cert-view-meta h3{font-family:var(--font-en);font-size:25px;margin:6px 0 4px;line-height:1.2}
+.cert-view-issuer{color:var(--muted);font-size:14px;font-weight:600}
+.cert-view-rows{display:flex;flex-wrap:wrap;gap:14px 30px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.cert-view-rows small{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:1px}
+.cert-view-rows b{font-size:14px}
+@media(max-width:620px){
+  .cert-body{padding:18px}
+  .cert-view{padding:0}
+  .cert-view-card{border-radius:18px;max-height:94vh;padding:52px 14px 14px}
+  .cert-view-meta h3{font-size:20px}
+}
 
 /* ---------- impact ---------- */
 .impact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:54px}
@@ -259,13 +319,25 @@ footer{border-top:1px solid var(--line);padding:44px 5vw;background:var(--bg2)}
   .hero-ctas,.hero-facts{justify-content:center}
   .story-grid,.skills-grid,.contact-wrap{grid-template-columns:1fr}
   .work-grid,.impact-grid{grid-template-columns:repeat(2,1fr)}
-  .nav-links{position:fixed;inset:0;background:rgba(246,250,254,.97);flex-direction:column;justify-content:center;gap:30px;font-size:20px;transform:translateY(-100%);transition:.4s;z-index:-1}
+  .nav-links{position:fixed;inset:0;height:100vh;background:rgba(246,250,254,.97);flex-direction:column;justify-content:center;gap:30px;font-size:20px;transform:translateY(-100%);transition:.4s;z-index:-1}
   .nav-links.open{transform:none;z-index:99}
   .burger{display:flex;z-index:100}
 }
+@media(min-width:961px) and (max-width:1180px){
+  .nav-links{gap:16px}
+  .nav-links a{font-size:13px}
+}
 @media(max-width:620px){
-  .work-grid,.impact-grid,.stats-inner{grid-template-columns:1fr 1fr}
+  .logo span{display:none}.logo b{width:36px;height:36px}
+  .nav-cta{gap:8px}.nav-cta .btn{white-space:nowrap;padding:10px 16px;font-size:13px}
+  .work-grid,.impact-grid{grid-template-columns:1fr}
+  .stats-inner{grid-template-columns:1fr 1fr}
   .m-gallery{grid-template-columns:1fr 1fr}
+  .chip{padding:10px 14px;font-size:12px}
+  .chip b{font-size:12.5px}.chip span{font-size:11px}
+  .chip1{left:0;top:2%}
+  .chip2{right:0}
+  .chip3{left:0;bottom:-3%}
   section{padding:80px 5vw}
 }
 
@@ -309,6 +381,7 @@ body.play .scroll-hint{animation:hIn 1s ease 1.3s both}
     <a href="#experience" data-i18n="nav.experience">Experience</a>
     <a href="#skills" data-i18n="nav.skills">Skills</a>
     <a href="#work" data-i18n="nav.work">Work</a>
+    <a href="#certificates" data-i18n="nav.certificates">Certificates</a>
     <a href="#contact" data-i18n="nav.contact">Contact</a>
   </div>
   <div class="nav-cta">
@@ -328,7 +401,7 @@ body.play .scroll-hint{animation:hIn 1s ease 1.3s both}
       <span class="eyebrow" data-i18n="hero.eyebrow">Junior Media Buyer · Data Scientist</span>
       <h1><span data-i18n="hero.hi">Kazem</span> <span class="grad" data-i18n="hero.name">Salah</span></h1>
       <div class="hero-role" data-i18n="hero.role">I turn ad spend and data into growth — then build the web experiences that carry it.</div>
-      <p class="hero-lead" data-i18n="hero.lead">Junior Media Buyer working across paid social campaigns, A/B testing and KPI reporting — with ten live websites and apps shipped for real businesses.</p>
+      <p class="hero-lead" data-i18n="hero.lead">Junior Media Buyer working across paid social campaigns, A/B testing and KPI reporting — with eleven live websites and apps shipped for real businesses.</p>
       <div class="hero-ctas">
         <a href="#work" class="btn btn-primary" data-i18n="cta.work">View My Work</a>
         <a href="Kazem-Salah-CV.pdf" class="btn btn-ghost" download data-i18n="cta.cv">Download CV</a>
@@ -344,7 +417,7 @@ body.play .scroll-hint{animation:hIn 1s ease 1.3s both}
         <img src="assets/img/profile/kazem-formal.jpg" alt="Portrait of Kazem Salah">
       </div>
       <div class="portrait-ring"></div>
-      <div class="chip chip1"><b data-i18n="chip1t">Media Buying</b></span><span data-i18n="chip1s">Facebook · Instagram Ads</span></div>
+      <div class="chip chip1"><b data-i18n="chip1t">Media Buying</b><span data-i18n="chip1s">Facebook · Instagram Ads</span></div>
       <div class="chip chip2"><b data-i18n="chip2t">Data Reporting</b><span data-i18n="chip2s">GA · KPI · A/B Testing</span></div>
       <div class="chip chip3"><b data-i18n="chip3t">Web Builds</b><span data-i18n="chip3s">10 live projects</span></div>
     </div>
@@ -354,8 +427,8 @@ body.play .scroll-hint{animation:hIn 1s ease 1.3s both}
 
 <div class="stats">
   <div class="stats-inner">
-    <div class="stat reveal"><b data-count="10">0</b><span data-i18n="st1">Live projects shipped</span></div>
-    <div class="stat reveal"><b data-count="6">0</b><span data-i18n="st2">Client digital menus</span></div>
+    <div class="stat reveal"><b data-count="11">0</b><span data-i18n="st1">Live projects shipped</span></div>
+    <div class="stat reveal"><b data-count="5">0</b><span data-i18n="st2">Client digital menus</span></div>
     <div class="stat reveal"><b data-count="2">0</b><span data-i18n="st3">Current roles</span></div>
     <div class="stat reveal"><b data-count="2027">0</b><span data-i18n="st4">Graduation year</span></div>
   </div>
@@ -379,6 +452,8 @@ body.play .scroll-hint{animation:hIn 1s ease 1.3s both}
   <div class="timeline" id="timeline"></div>
 </section>
 
+
+
 <section id="skills">
   <svg class="sec-ico" viewBox="-50 -50 100 100" aria-hidden="true"><g class="g" fill="none" stroke="url(#icoGrad)" stroke-width="1.4" opacity=".8"><path d="M-20.0 -5.8L-27.0 -33.4M-20.0 -5.8L-42.0 9.2M-20.0 -5.8L-11.4 35.5M-20.0 -5.8L13.0 -33.4M-20.0 -5.8L22.6 9.2M-27.0 -33.4L-42.0 9.2M-27.0 -33.4L11.4 -35.5M-27.0 -33.4L-22.6 -9.2M-27.0 -33.4L13.0 -33.4M-42.0 9.2L-13.0 33.4M-42.0 9.2L-22.6 -9.2M-42.0 9.2L-11.4 35.5M11.4 -35.5L-22.6 -9.2M11.4 -35.5L13.0 -33.4M11.4 -35.5L20.0 5.8M11.4 -35.5L42.0 -9.2M-13.0 33.4L-22.6 -9.2M-13.0 33.4L-11.4 35.5M-13.0 33.4L20.0 5.8M-13.0 33.4L27.0 33.4M-22.6 -9.2L20.0 5.8M-11.4 35.5L22.6 9.2M-11.4 35.5L27.0 33.4M13.0 -33.4L22.6 9.2M13.0 -33.4L42.0 -9.2M22.6 9.2L27.0 33.4M22.6 9.2L42.0 -9.2M20.0 5.8L27.0 33.4M20.0 5.8L42.0 -9.2M27.0 33.4L42.0 -9.2"/></g></svg>
   <div class="kicker reveal" data-i18n="skills.kicker">Skills & abilities</div>
@@ -396,6 +471,15 @@ body.play .scroll-hint{animation:hIn 1s ease 1.3s both}
   <p class="sec-lead reveal" data-i18n="work.lead">Every project below is published and reachable. Open any card for the full brief and gallery.</p>
   <div class="filters reveal" id="filters"></div>
   <div class="work-grid" id="workGrid"></div>
+</section>
+
+<section id="certificates">
+  <svg class="sec-ico" viewBox="-50 -50 100 100" aria-hidden="true"><g class="g" fill="none" stroke="url(#icoGrad)" stroke-width="1.4" opacity=".8"><path d="M-20.0 -5.8L-27.0 -33.4M-20.0 -5.8L-42.0 9.2M-20.0 -5.8L-11.4 35.5M-20.0 -5.8L13.0 -33.4M-20.0 -5.8L22.6 9.2M-27.0 -33.4L-42.0 9.2M-27.0 -33.4L11.4 -35.5M-27.0 -33.4L-22.6 -9.2M-27.0 -33.4L13.0 -33.4M-42.0 9.2L-13.0 33.4M-42.0 9.2L-22.6 -9.2M-42.0 9.2L-11.4 35.5M11.4 -35.5L-22.6 -9.2M11.4 -35.5L13.0 -33.4M11.4 -35.5L20.0 5.8M11.4 -35.5L42.0 -9.2M-13.0 33.4L-22.6 -9.2M-13.0 33.4L-11.4 35.5M-13.0 33.4L20.0 5.8M-13.0 33.4L27.0 33.4M-22.6 -9.2L20.0 5.8M-11.4 35.5L22.6 9.2M-11.4 35.5L27.0 33.4M13.0 -33.4L22.6 9.2M13.0 -33.4L42.0 -9.2M22.6 9.2L27.0 33.4M22.6 9.2L42.0 -9.2M20.0 5.8L27.0 33.4M20.0 5.8L42.0 -9.2M27.0 33.4L42.0 -9.2"/></g></svg>
+  <div class="kicker reveal" data-i18n="cert.kicker">Certificates &amp; training</div>
+  <h2 class="sec-title reveal" data-i18n="cert.title">Training I actually finished</h2>
+  <p class="sec-lead reveal" data-i18n="cert.lead">Grouped by topic, newest first inside each group. Open any card to see the certificate itself.</p>
+  <div class="filters reveal" id="certFilters"></div>
+  <div class="cert-grid" id="certGrid"></div>
 </section>
 
 <section id="impact">
@@ -477,6 +561,26 @@ body.play .scroll-hint{animation:hIn 1s ease 1.3s both}
   </div>
 </div>
 
+<div class="cert-view" id="certView" role="dialog" aria-modal="true">
+  <div class="cert-view-bg" id="certViewBg"></div>
+  <div class="cert-view-card">
+    <button class="cert-view-close" id="certViewClose" aria-label="Close">✕</button>
+    <div class="cert-view-stage"><img id="certViewImg" src="" alt=""></div>
+    <div class="cert-view-cap" id="certViewCap"></div>
+    <div class="cert-view-thumbs" id="certViewThumbs"></div>
+    <div class="cert-view-meta">
+      <div class="m-cat" id="certViewType"></div>
+      <h3 id="certViewTitle"></h3>
+      <div class="cert-view-issuer" id="certViewIssuer"></div>
+      <div class="cert-view-rows" id="certViewRows"></div>
+      <div class="cert-view-points-wrap" id="certViewPointsWrap">
+        <h4 data-i18n="cert.covered">What it covered</h4>
+        <ul class="cert-view-points" id="certViewPoints"></ul>
+      </div>
+    </div>
+  </div>
+</div>
+
 <button id="toTop" aria-label="Back to top">↑</button>
 <div id="toast"></div>
 <script>
@@ -485,13 +589,16 @@ en: {
  'brand':'Kazem Salah','nav.story':'Story','nav.experience':'Experience','nav.skills':'Skills','nav.work':'Work','nav.contact':'Contact','cta.hire':'Hire Me','cta.work':'View My Work','cta.cv':'Download CV',
  'hero.eyebrow':'Junior Media Buyer · Data Scientist','hero.hi':'Kazem','hero.name':'Salah',
  'hero.role':'I turn ad spend and data into growth — then build the web experiences that carry it.',
- 'hero.lead':'Junior Media Buyer working across paid social campaigns, A/B testing and KPI reporting — with ten live websites and apps shipped for real businesses.',
+ 'hero.lead':'Junior Media Buyer working across paid social campaigns, A/B testing and KPI reporting — with eleven live websites and apps shipped for real businesses.',
  'hero.f1l':'Based in','hero.f1v':'Sohag, Egypt','hero.f2l':'Focus','hero.f2v':'Media Buying · Analytics','hero.f3l':'Languages','hero.scroll':'Scroll',
- 'chip1t':'Media Buying','chip1s':'Facebook · Instagram Ads','chip2t':'Data Reporting','chip2s':'GA · KPI · A/B Testing','chip3t':'Web Builds','chip3s':'10 live projects',
+ 'chip1t':'Media Buying','chip1s':'Facebook · Instagram Ads','chip2t':'Data Reporting','chip2s':'GA · KPI · A/B Testing','chip3t':'Web Builds','chip3s':'11 live projects',
  'st1':'Live projects shipped','st2':'Client digital menus','st3':'Current roles','st4':'Graduation year',
  'story.kicker':'The story','story.title':'Built by doing the work','story.lead':'A path built by doing — not by claiming.',
  'exp.kicker':'Experience & education','exp.title':'The timeline so far','exp.lead':'Roles, study and training arranged chronologically.',
  'skills.kicker':'Skills & abilities','skills.title':'What I actually work with','skills.lead':'Grouped by how they are used — every item below is a tool I have genuinely used or studied.','skills.stack':'Interactive technology stack',
+ 'nav.certificates':'Certificates','cert.kicker':'Certificates & training','cert.title':'Training I actually finished',
+ 'cert.lead':'Grouped by topic, newest first inside each group. Open any card to see the certificate itself.',
+ 'cert.pending':'Image coming soon','cert.covered':'What it covered','cert.open':'View certificate \u2197','cert.date':'Date','cert.hours':'Hours','cert.ref':'Certificate ID','cert.close':'Close',
  'work.kicker':'Selected work','work.title':'Live websites & apps, not concepts','work.lead':'Every project below is published and reachable. Open any card for the full brief and gallery.',
  'f.all':'All Projects','f.featured':'Featured','f.apps':'Apps & Products','f.menus':'Digital Menus','f.sites':'Websites',
  'impact.kicker':'Achievement highlights','impact.title':'Things that are actually done','impact.lead':'No invented metrics — each card below points to work you can open and check.',
@@ -509,11 +616,14 @@ ar: {
  'hero.role':'أحوّل الإنفاق الإعلاني والبيانات إلى نمو حقيقي — ثم أبني التجارب الرقمية التي تحمله.',
  'hero.lead':'ميديا باير أعمل على الحملات المدفوعة واختبارات A/B وتقارير مؤشرات الأداء — مع ١٠ مواقع وتطبيقات منشورة لأعمال حقيقية.',
  'hero.f1l':'الإقامة','hero.f1v':'سوهاج، مصر','hero.f2l':'التخصص','hero.f2v':'إدارة الإعلانات · تحليل البيانات','hero.f3l':'اللغات','hero.scroll':'مرّر',
- 'chip1t':'إدارة الإعلانات','chip1s':'فيسبوك · إنستجرام','chip2t':'تقارير البيانات','chip2s':'Analytics · مؤشرات · A/B','chip3t':'بناء المواقع','chip3s':'١٠ مشاريع منشورة',
+ 'chip1t':'إدارة الإعلانات','chip1s':'فيسبوك · إنستجرام','chip2t':'تقارير البيانات','chip2s':'Analytics · مؤشرات · A/B','chip3t':'بناء المواقع','chip3s':'١١ مشروعًا منشورًا',
  'st1':'مشروعًا منشورًا','st2':'منيو رقمي للعملاء','st3':'وظيفتان حاليتان','st4':'سنة التخرج',
  'story.kicker':'القصة المهنية','story.title':'مسار بُني بالعمل','story.lead':'طريق بُني بالفعل — لا بالادعاءات.',
  'exp.kicker':'الخبرة والتعليم','exp.title':'المسار الزمني حتى الآن','exp.lead':'الوظائف والدراسة والتدريب مرتبة زمنيًا.',
  'skills.kicker':'المهارات والقدرات','skills.title':'ما أعمل به فعليًا','skills.lead':'مرتبة حسب طريقة الاستخدام — كل عنصر أدناه أداة استخدمتها أو درستها بالفعل.','skills.stack':'التقنيات المستخدمة',
+ 'nav.certificates':'الشهادات','cert.kicker':'الشهادات والتدريب','cert.title':'تدريب أكملته فعلًا',
+ 'cert.lead':'مرتبة حسب الموضوع، والأحدث أولًا داخل كل مجموعة. افتح أي بطاقة لعرض الشهادة نفسها.',
+ 'cert.pending':'الصورة قريبًا','cert.covered':'ما غطّته','cert.open':'عرض الشهادة \u2197','cert.date':'التاريخ','cert.hours':'عدد الساعات','cert.ref':'رقم الشهادة','cert.close':'إغلاق',
  'work.kicker':'أعمال مختارة','work.title':'مواقع وتطبيقات منشورة، لا أفكار','work.lead':'كل مشروع أدناه منشور ويمكن الوصول إليه. افتح أي بطاقة لعرض التفاصيل والمعرض.',
  'f.all':'كل المشاريع','f.featured':'المميزة','f.apps':'تطبيقات ومنتجات','f.menus':'المنيو الرقمي','f.sites':'مواقع',
  'impact.kicker':'أبرز الإنجازات','impact.title':'أعمال أُنجزت فعلًا','impact.lead':'لا أرقام مُختلقة — كل بطاقة أدناه تشير إلى عمل يمكنك فتحه والتحقق منه.',
@@ -571,15 +681,14 @@ const SOCIALS = [
 ];
 
 const IMPACT = [
- {icon:'◈',t:{en:'Ten live projects',ar:'١٠ مشاريع منشورة'},b:{en:'Websites and apps published for restaurants, cafés, a dessert brand, students and businesses — each one reachable from this page.',ar:'مواقع وتطبيقات منشورة لمطاعم وكافيهات وعلامة حلويات وللطلاب والأعمال — كل واحد منها متاح من هذه الصفحة.'}},
+ {icon:'◈',t:{en:'Eleven live projects',ar:'١١ مشروعًا منشورًا'},b:{en:'Websites and apps published for restaurants, cafés, a tourism guide, students and businesses — each one reachable from this page.',ar:'مواقع وتطبيقات منشورة لمطاعم وكافيهات وعلامة حلويات وللطلاب والأعمال — كل واحد منها متاح من هذه الصفحة.'}},
  {icon:'▣',t:{en:'Print-ready QR codes',ar:'رموز QR جاهزة للطباعة'},b:{en:'Built an in-page QR generator into the Abo Rawia menu so staff can print a scannable code that opens the published menu, with PNG download built in.',ar:'بنيت مولّد رموز QR داخل منيو أبو راويه ليتمكن العاملون من طباعة كود يفتح المنيو المنشور، مع تحميله كصورة PNG.'}},
  {icon:'↔',t:{en:'Arabic-first RTL interfaces',ar:'واجهات عربية أصلية RTL'},b:{en:'Every menu and app is built natively right-to-left in Arabic with an English layer, rather than an English template translated afterwards.',ar:'كل منيو وتطبيق بُني أساسًا بالعربية من اليمين لليسار مع طبقة إنجليزية، وليس قالبًا إنجليزيًا مترجمًا لاحقًا.'}},
  {icon:'⌕',t:{en:'Search and filters everywhere',ar:'بحث وتصفية في كل مشروع'},b:{en:'Instant search plus tabbed categories across the menus and platforms, so a guest finds the dish — or the job — in seconds.',ar:'بحث فوري مع أقسام قابلة للتنقل في المنيوهات والمنصات، فيجد الضيف الطبق — أو الوظيفة — في ثوانٍ.'}},
  {icon:'◷',t:{en:'KPI reporting with Google Analytics',ar:'تقارير مؤشرات عبر Google Analytics'},b:{en:'Tracked campaign KPIs in Google Analytics and turned the numbers into actionable growth insights for the team.',ar:'تتبّعت مؤشرات الحملات في Google Analytics وحوّلت الأرقام إلى رؤى نمو قابلة للتنفيذ للفريق.'}},
  {icon:'⚗',t:{en:'Experimentation, not guesswork',ar:'تجربة وقياس، لا تخمين'},b:{en:'A/B testing applied to paid ads and landing pages to move click-through rate and conversions, supported by segmented targeting and consumer-trend research.',ar:'اختبارات A/B مطبّقة على الإعلانات وصفحات الهبوط لرفع نسبة النقر والتحويلات، مدعومة بالاستهداف المجزأ ودراسة اتجاهات المستهلك.'}}
 ];
-const PROJECTS = [
- {id:'masarak',featured:true,filters:['featured','apps'],cover:'assets/img/projects/masarak.jpg',
+const PROJECTS = [ {id:'masarak',featured:true,filters:['featured','apps'],cover:'assets/img/projects/masarak.jpg',
   name:'Masarak',nameAr:'مسارك',url:'https://masarak-ai.onrender.com',source:'https://github.com/phishscope-ops/degreepath-ai',
   cat:{en:'Web App · AI',ar:'تطبيق ويب · ذكاء اصطناعي'},role:{en:'Design, Development & ML',ar:'تصميم وتطوير وذكاء اصطناعي'},year:{en:'2026',ar:'2026'},loc:{en:'Egypt',ar:'مصر'},
   summary:{en:'An Arabic-first platform that maps a student’s courses to skills, matches them to 49 career tracks, shows the skill gap and builds a free learning roadmap.',ar:'منصة عربية أولًا تربط مواد الطالب بالمهارات، وتطابقها مع ٤٩ مسارًا وظيفيًا، وتوضح الفجوة المهارية وتبني خطة تعلم مجانية.'},
@@ -593,6 +702,27 @@ const PROJECTS = [
   about:{en:'PhishScope scans incoming SMS and warns about phishing, checks URLs, emails and QR codes, ships a secure in-app browser that verifies every link before it opens, and includes a device scan. Kazem owns the scanning backend (URL / email / SMS + secure browser) and the ML layer: XGBoost classifiers trained on ~46.5k URLs and ~21.9k messages, combined with static analysis, domain intelligence, urlscan and URLhaus evidence.',ar:'يفحص فيجي سكوب الرسائل الواردة ويحذر من التصيّد، ويتحقق من الروابط والإيميلات ورموز QR، ويحتوي متصفحًا آمنًا يفحص كل رابط قبل فتحه، إضافة إلى فحص للجهاز. يتولى كازم بناء محرك الفحص الخلفي (روابط / إيميلات / رسائل + المتصفح الآمن) وطبقة الذكاء الاصطناعي: نماذج XGBoost مدرّبة على نحو ٤٦.٥ ألف رابط و٢١.٩ ألف رسالة، مع التحليل الساكن وبيانات النطاقات وأدلة urlscan وURLhaus.'},
   features:{en:['SMS, URL, email and QR scanning with a decisive verdict','Secure in-app browser that checks every link before opening','XGBoost ML models trained on ~46.5k URLs and ~21.9k messages','Android APK built with Flutter, Arabic UI','FastAPI backend, PostgreSQL, daily model retraining','Owner admin dashboard and SOC alerting'],ar:['فحص الرسائل والروابط والإيميلات ورموز QR بحكم حاسم','متصفح آمن داخل التطبيق يفحص كل رابط قبل فتحه','نماذج XGBoost مدرّبة على ٤٦.٥ ألف رابط و٢١.٩ ألف رسالة','تطبيق أندرويد مبني بـ Flutter بواجهة عربية','باك إند FastAPI وقاعدة PostgreSQL وإعادة تدريب يومية','لوحة تحكم للمالك وتنبيهات SOC']},
   tech:['Python','FastAPI','Flutter','XGBoost','PostgreSQL','Render']},
+ {id:'sharik',featured:true,filters:['featured','apps'],cover:'assets/img/projects/sharik.jpg',
+  name:'Sharik',nameAr:'شريك',url:'https://sharik-hqsy.onrender.com/',source:null,
+  cat:{en:'B2B · SaaS',ar:'أعمال · برمجيات'},role:{en:'Founder · Design & Development',ar:'مؤسس · تصميم وتطوير'},year:{en:'2026',ar:'2026'},loc:{en:'Egypt',ar:'مصر'},
+  summary:{en:'A lead marketplace between companies: post a client you cannot serve, another company in the sector takes it, and both sides settle through the platform.',ar:'سوق ليدز بين الشركات: انشر عميلًا لا تستطيع خدمته، وتأخذه شركة أخرى في نفس المجال، وكلاهما يُحاسب عبر المنصة.'},
+  about:{en:'Sharik is built for the client a company has to turn away. Leads are posted by sector — cars, real estate, air and sea freight, freelance services — and stay browsable without an account, with counts beside each filter and sorting by newest, commission or least competition. Client contact stays hidden until a company accepts the terms, chat strips phone numbers and links so the deal closes inside the platform, and every deal moves through stages with its commission locked at closing. Payouts, reputation ratings, an owner admin panel and accounts that sit under review until verified are all part of it. Arabic-first, running on Render with Neon Postgres.',ar:'بُني شريك للعميل الذي تضطر الشركة لرفضه. تُنشر الليدز بحسب المجال — سيارات وعقارات وشحن جوي وبحري وخدمات فريلانس — ويمكن تصفحها دون حساب، مع عدد بجانب كل فلتر وترتيب بالأحدث أو العمولة أو الأقل منافسة. تبقى بيانات العميل مخفية حتى توافق الشركة على الشروط، وتُحذف الأرقام والروابط من المحادثة لتُغلق الصفقة داخل المنصة، وتمر كل صفقة بمراحل وعمولتها مثبتة عند الإغلاق. المستحقات والتقييمات ولوحة تحكم للمالك وحسابات تحت المراجعة حتى التوثيق كلها جزء منها. عربية أولًا، وتعمل على Render مع Neon Postgres.'},
+  features:{en:['Lead board by sector with counts beside every filter','Client contact hidden until a company accepts the terms','Deal stages in “my deals”, plus payouts and reputation ratings','In-platform chat that strips phone numbers and links','Owner admin panel to verify companies and manage leads and deals','Arabic-first RTL, mobile-first, email-code account recovery'],ar:['لوحة ليدز بحسب المجال مع عدد بجانب كل فلتر','بيانات العميل مخفية حتى توافق الشركة على الشروط','مراحل الصفقات في "صفقاتي" مع المستحقات والتقييمات','محادثة داخل المنصة تحذف الأرقام والروابط','لوحة تحكم للمالك لتوثيق الشركات وإدارة الليدز والصفقات','عربية أولًا ومصممة للجوال مع استعادة الحساب بكود على الإيميل']},
+  tech:['Neon Postgres','Render','Arabic RTL','InstaPay · Vodafone Cash']},
+ {id:'travel',featured:true,filters:['featured','sites','apps'],cover:'assets/img/projects/travel-portsaid.jpg',
+  name:'Travel Port Said',nameAr:'ترافيل بورسعيد',url:'https://travelportsaid.surge.sh',source:null,
+  cat:{en:'Tourism · Web + Android',ar:'سياحة · موقع وتطبيق'},role:{en:'Design & Development',ar:'تصميم وتطوير'},year:{en:'2026',ar:'2026'},loc:{en:'Port Said',ar:'بورسعيد'},
+  summary:{en:'A tourism guide to Port Said: 125 places with hours, cost and map links, three-day plans, ten transport lines, and a trip planner that builds a route from a budget.',ar:'دليل سياحي لبورسعيد: ١٢٥ مكانًا بساعات الزيارة والتكلفة وروابط الخريطة، وخطط ثلاثة أيام، وعشرة خطوط مواصلات، ومخطط رحلة يبني مسارًا من ميزانية.'},
+  about:{en:'Everything a visitor needs in one place: sights, restaurants, hotels, shops and the beach, each with opening hours, the best time to go, how long it takes, what it costs and a map link. On top of that sit three-day itineraries, ten transport lines with fares, a safety and taxi section, and a trip planner that takes one to five days plus a budget and orders the places by priority. Arabic-first in royal blue, with an Android build that installs and works offline.',ar:'كل ما يحتاجه الزائر في مكان واحد: أماكن سياحية ومطاعم وفنادق وأسواق والشاطئ، ولكل منها ساعات العمل وأفضل وقت للزيارة والمدة والتكلفة ورابط خريطة. وفوق ذلك خطط ثلاثة أيام، وعشرة خطوط مواصلات بأسعارها، وقسم للأمان والتاكسي، ومخطط رحلة يأخذ من يوم إلى خمسة أيام وميزانية ويرتب الأماكن بالأولوية. عربي أولًا باللون الأزرق الملكي، مع نسخة أندرويد تعمل دون إنترنت.'},
+  features:{en:['125 places with hours, best time, duration, cost and map links','Three-day itineraries and a 1-5 day trip planner built from a budget','Ten transport lines with fares, plus a taxi and safety section','Facts that could not be confirmed are flagged instead of stated as fact','Android app that installs and runs offline','Arabic-first RTL, fast static hosting'],ar:['١٢٥ مكانًا بساعات العمل وأفضل وقت والمدة والتكلفة وروابط الخريطة','خطط ثلاثة أيام ومخطط رحلة من يوم إلى خمسة أيام مبني على الميزانية','عشرة خطوط مواصلات بأسعارها مع قسم للتاكسي والأمان','المعلومات غير المؤكدة معلَّمة بدل تقديمها كحقيقة','تطبيق أندرويد يعمل دون إنترنت','عربية أولًا مع استضافة سريعة']},
+  tech:['HTML5','CSS3','JavaScript','Android APK','Surge']},
+ {id:'luxor',featured:false,filters:['sites'],cover:'assets/img/projects/luxor.jpg',
+  name:'Luxor Horizon',nameAr:'لوكسور هورايزون',url:'https://phishscope-ops.github.io/luxor-horizon/',source:'https://github.com/phishscope-ops/luxor-horizon',
+  cat:{en:'Tourism · Website',ar:'سياحة · موقع'},role:{en:'Design & Development',ar:'تصميم وتطوير'},year:{en:'2026',ar:'2026'},loc:{en:'Luxor',ar:'الأقصر'},
+  summary:{en:'A cinematic private-tours site for Luxor: an animated dawn-to-night temple hero, nine filterable tours with hourly itineraries and a WhatsApp trip builder.',ar:'موقع سينمائي لرحلات الأقصر الخاصة: غلاف متحرك للمعابد من الفجر إلى الليل، وتسع رحلات قابلة للتصفية ببرامج يومية مفصلة، ومُنشئ رحلات عبر واتساب.'},
+  about:{en:'Built to beat six competitor Luxor tour sites. The hero is a fully illustrated dawn-to-night scene of the Luxor skyline with animated sun, balloons and river. Nine private tours each have their own page with an hourly itinerary, and a trip-builder composes a ready WhatsApp message so the visitor books in one tap.',ar:'بُني ليتفوق على ستة مواقع منافسة لرحلات الأقصر. الغلاف مشهد مرسوم بالكامل لأفق الأقصر من الفجر إلى الليل بشمس ومناطيد ونهر متحركة. تسع رحلات خاصة لكل منها صفحة ببرنامج يومي مفصّل، ومُنشئ رحلات يجهّز رسالة واتساب جاهزة ليحجز الزائر بضغطة واحدة.'},
+  features:{en:['Animated dawn-to-night illustrated hero of the Luxor skyline','Nine filterable private tours with hourly itinerary pages','WhatsApp trip builder that composes the booking message','Price transparency: every price printed on the card','Fully responsive, fast static site on GitHub Pages'],ar:['غلاف متحرك مرسوم لأفق الأقصر من الفجر إلى الليل','تسع رحلات خاصة قابلة للتصفية بصفحات برامج يومية','مُنشئ رحلات يجهّز رسالة الحجز عبر واتساب','شفافية أسعار: كل سعر مطبوع على البطاقة','موقع سريع متجاوب بالكامل على GitHub Pages']},
+  tech:['HTML5','CSS3','JavaScript','GitHub Pages']},
  {id:'vokepos',featured:true,filters:['featured','apps'],cover:'assets/img/projects/vokepos.jpg',
   name:'VokePOS',nameAr:'VokePOS — فوك بوس',url:'https://vokeapps.com',source:null,
   cat:{en:'Product · SaaS',ar:'منتج · برمجيات'},role:{en:'Founder · Design & Development',ar:'مؤسس · تصميم وتطوير'},year:{en:'2026',ar:'2026'},loc:{en:'Egypt',ar:'مصر'},
@@ -608,6 +738,13 @@ const PROJECTS = [
   features:{en:['Full-bleed hero photograph with an editorial headline','Long brand story: the founding, the branches, the philosophy','Menu split into espresso, hot drinks, juices, desserts and signatures','Instant search across every category with a clear empty state','Product quick-view dialog with category, description and price','Floating actions for WhatsApp, map and back-to-top'],ar:['غلاف بصورة بملء الشاشة مع عنوان تحريري','قصة طويلة للعلامة: التأسيس والفروع والفلسفة','منيو مقسّم إلى إسبريسو وساخن وعصائر وحلويات وأصناف مميزة','بحث فوري في كل الأقسام مع رسالة واضحة','نافذة تفاصيل لكل منتج بالقسم والوصف والسعر','أزرار عائمة لواتساب والخريطة والعودة للأعلى']},
   tech:['HTML5','CSS3','JavaScript','Google Fonts','GitHub Pages'],
   gallery:['assets/img/projects/gallery/beetle-signatures.jpg','assets/img/projects/gallery/beetle-espresso.jpg','assets/img/projects/gallery/beetle-hot-drinks.jpg','assets/img/projects/gallery/beetle-desserts.jpg','assets/img/projects/gallery/beetle-juices.jpg']},
+ {id:'cups88',featured:false,filters:['menus'],cover:'assets/img/projects/88cups.jpg',
+  name:'88 Cups',nameAr:'٨٨ كابس',url:'https://88cups.vercel.app/',source:null,
+  cat:{en:'Café · Coffee',ar:'كافيه · قهوة'},role:{en:'Design & Development',ar:'تصميم وتطوير'},year:{en:'2026',ar:'2026'},loc:{en:'Port Said',ar:'بورسعيد'},
+  summary:{en:'A specialty coffee and matcha brand site: a menu with a running order, the brand story, hours and location, in English and Arabic.',ar:'موقع علامة قهوة مختصة وماتشا: منيو مع طلب جارٍ، وقصة العلامة، والمواعيد والموقع، بالإنجليزية والعربية.'},
+  about:{en:'88 Cups sells coffee, matcha and desserts, so the page opens on the drink rather than a slogan. The menu is a real ordering flow with a running order total, an “our story” section explains the brand, and a visit block carries the hours and the location. One button flips the whole page between English and Arabic.',ar:'يبيع ٨٨ كابس القهوة والماتشا والحلويات، لذلك تبدأ الصفحة بالمشروب لا بالشعار. المنيو مسار طلب حقيقي مع إجمالي الطلب، وقسم "قصتنا" يشرح العلامة، وكتلة الزيارة تحمل المواعيد والموقع. وزر واحد يقلب الصفحة كاملة بين الإنجليزية والعربية.'},
+  features:{en:['Menu with a running order total','English and Arabic with a one-tap switch','“Our story” section that carries the brand','Visit block with opening hours and location','Fast static build hosted on Vercel'],ar:['منيو مع إجمالي طلب جارٍ','الإنجليزية والعربية بضغطة واحدة','قسم "قصتنا" يحمل قصة العلامة','كتلة زيارة بالمواعيد والموقع','بناء ثابت سريع مستضاف على Vercel']},
+  tech:['HTML5','CSS3','JavaScript','Vercel']},
  {id:'galal',featured:false,filters:['menus'],cover:'assets/img/projects/galal-coffee.jpg',
   name:'Galal Coffee',nameAr:'جلال كوفي',url:'https://kazem-salah.github.io/galal-coffee/',source:'https://github.com/kazem-mohammed',
   cat:{en:'Café · Coffee',ar:'كافيه · قهوة'},role:{en:'Design & Development',ar:'تصميم وتطوير'},year:{en:'2026',ar:'2026'},loc:{en:'Port Said',ar:'بورسعيد'},
@@ -616,14 +753,6 @@ const PROJECTS = [
   features:{en:['Full-screen hero with a coffee-led visual','Instant menu search with category navigation','Photo strip showing bar preparation and the drink range','Three branch cards, each opening directly in Google Maps','Instagram and Facebook links for the brand'],ar:['غلاف بملء الشاشة بصورة قهوة','بحث فوري في المنيو مع تصفح للأقسام','شريط صور يعرض التحضير ومجموعة المشروبات','ثلاث بطاقات فروع تفتح مباشرة على خرائط جوجل','روابط إنستجرام وفيسبوك للعلامة']},
   tech:['HTML5','CSS3','JavaScript','Google Fonts','GitHub Pages'],
   gallery:['assets/img/projects/gallery/galal-barista.jpg','assets/img/projects/gallery/galal-matcha.jpg','assets/img/projects/gallery/galal-promo.jpg','assets/img/projects/gallery/galal-logo.png']},
- {id:'saidi',featured:false,filters:['menus'],cover:'assets/img/projects/al-saidi.jpg',
-  name:'Al-Saidi',nameAr:'جيلاتى الصعيدي',url:'https://kazem-salah.github.io/Al-Saidi-ice-cream/',source:'https://github.com/kazem-mohammed',
-  cat:{en:'Dessert · Ice Cream',ar:'حلويات · آيس كريم'},role:{en:'Design & Development',ar:'تصميم وتطوير'},year:{en:'2026',ar:'2026'},loc:{en:'Alexandria',ar:'الإسكندرية'},
-  summary:{en:'Ice cream and rice-pudding brand with six menu categories, instant search, a “from our place” photo gallery and direct map links for the branch.',ar:'علامة آيس كريم وأرز باللبن بستة أقسام للمنيو، وبحث فوري، ومعرض صور "من أجواء المكان"، وروابط مباشرة لموقع الفرع.'},
-  about:{en:'Al-Saidi sells two things people look for by name: ice cream and rice pudding — so the menu is split into six clear categories covering ice cream, rice pudding, family size, fruit rice and extras. Quick action cards sit under the hero, and a gallery shows the shop itself so customers recognise the place before they arrive.',ar:'يبيع جيلاتى الصعيدي صنفين يبحث عنهما الزبون بالاسم: الآيس كريم والأرز باللبن — لذلك قُسّم المنيو إلى ستة أقسام واضحة تشمل الآيس كريم والأرز باللبن والحجم العائلي وأرز الفواكه والإضافات. وتوجد بطاقات إجراءات سريعة أسفل الغلاف، ومعرض صور يعرض المحل نفسه ليتعرف عليه الزبون قبل الوصول.'},
-  features:{en:['Six menu categories: ice cream, rice pudding, family size, fruit rice and extras','Instant search with a clear no-results message','Quick-action cards for the menu, the map and the Facebook page','“From our place” gallery with real photographs of the branch','Brand notice clarifying unaffiliated carts'],ar:['ستة أقسام: آيس كريم وأرز باللبن وحجم عائلي وأرز فواكه وإضافات','بحث فوري مع رسالة واضحة عند عدم وجود نتائج','بطاقات إجراءات سريعة للمنيو والخريطة وصفحة فيسبوك','معرض "من أجواء المكان" بصور حقيقية للفرع','تنبيه يوضح العربات غير التابعة للعلامة']},
-  tech:['HTML5','CSS3','JavaScript','GitHub Pages'],
-  gallery:['assets/img/projects/gallery/saidi-ice-cream.jpg','assets/img/projects/gallery/saidi-rice-variety.jpg','assets/img/projects/gallery/saidi-rice-honey.jpg','assets/img/projects/gallery/saidi-logo.png']},
  {id:'rawia',featured:false,filters:['menus'],cover:'assets/img/projects/abo-rawia.png',
   name:'Abo Rawia',nameAr:'أبو راويه',url:'https://kazem-salah.github.io/abo_rawia-/',source:'https://github.com/kazem-mohammed',
   cat:{en:'Restaurant · Since 1968',ar:'مطعم · منذ 1968'},role:{en:'Design & Development',ar:'تصميم وتطوير'},year:{en:'2026',ar:'2026'},loc:{en:'Alexandria',ar:'الإسكندرية'},
@@ -632,14 +761,6 @@ const PROJECTS = [
   features:{en:['Eight menu sections with dine-in and takeaway pricing','Family tray packages and party/event offers','In-page QR code generator with PNG download for printing','Restaurant contact block with phone, WhatsApp and map links','Brand banner with the restaurant logo and “Since 1968”'],ar:['ثمانية أقسام بأسعار داخل المطعم والتوصيل','باقات صواني عائلية وعروض للحفلات والمناسبات','مولّد QR داخل الصفحة مع تحميل PNG للطباعة','كتلة تواصل بالهاتف وواتساب والخريطة','غلاف بالعلامة مع شعار المطعم و"منذ 1968"']},
   tech:['HTML5','CSS3','JavaScript','qrcodejs','GitHub Pages'],
   gallery:['assets/img/projects/gallery/abo-rawia-logo.png']},
- {id:'wael',featured:false,filters:['menus'],cover:'assets/img/projects/baba-wael.jpg',
-  name:'Baba Wael',nameAr:'بابا وائل',url:'https://kazem-salah.github.io/BABA-WAEL/',source:'https://github.com/kazem-mohammed',
-  cat:{en:'Restaurant · Grills',ar:'مطعم · مشويات'},role:{en:'Design & Development',ar:'تصميم وتطوير'},year:{en:'2026',ar:'2026'},loc:{en:'Alexandria',ar:'الإسكندرية'},
-  summary:{en:'A food-photography led menu with a running offer banner, category browsing, an item detail modal and a sticky mobile action bar for calls and WhatsApp.',ar:'منيو قائم على تصوير الطعام مع شريط عرض متحرك، وتصفح الأقسام، ونافذة تفاصيل لكل صنف، وشريط إجراءات ثابت أسفل الجوال للاتصال وواتساب.'},
-  about:{en:'Baba Wael sells a lot of grill and pizza, so the site opens with a photograph of the food rather than an abstract banner, and keeps a running offer visible. Browsing happens by category with instant search; every item opens in a detail modal showing the description and price without a page reload. On phones a sticky bar keeps call, WhatsApp and location one tap away.',ar:'يقدّم بابا وائل تشكيلة كبيرة من المشويات والبيتزا، لذلك يبدأ الموقع بصورة للطعام بدل غلاف مجرد، مع شريط عرض ظاهر دائمًا. التصفح بالأقسام مع بحث فوري، ويفتح أي صنف في نافذة تفاصيل بالوصف والسعر دون إعادة تحميل. وعلى الجوال يبقى شريط ثابت للاتصال وواتساب والموقع.'},
-  features:{en:['Food-photography hero with a menu entry point','Running offer banner with the current price','Category navigation plus instant menu search','Item detail modal with description and price','Sticky mobile action bar for call, WhatsApp and map'],ar:['غلاف بصورة طعام مع مدخل واضح للمنيو','شريط عرض متحرك بالسعر الحالي','تصفح للأقسام مع بحث فوري','نافذة تفاصيل لكل صنف بالوصف والسعر','شريط إجراءات ثابت أسفل الجوال للاتصال وواتساب والخريطة']},
-  tech:['HTML5','CSS3','JavaScript','GitHub Pages'],
-  gallery:['assets/img/projects/gallery/baba-wael-logo.png']},
  {id:'sham',featured:false,filters:['menus'],cover:'assets/img/projects/set-elsham.jpg',
   name:'Set Elsham',nameAr:'ست الشام',url:'https://kazem-salah.github.io/Set-Elsham/',source:'https://github.com/kazem-mohammed',
   cat:{en:'Restaurant · Syrian',ar:'مطعم · مأكولات سورية'},role:{en:'Design & Development',ar:'تصميم وتطوير'},year:{en:'2026',ar:'2026'},loc:{en:'Alexandria',ar:'الإسكندرية'},
@@ -647,15 +768,192 @@ const PROJECTS = [
   about:{en:'Set Elsham is a Syrian kitchen with two Alexandria addresses, so the site answers two questions immediately: what can I order, and where is the nearest branch. The header carries the hours and phone and WhatsApp actions; the menu supports instant search and category jumps; two location cards open Google Maps, and a note explains the 14% VAT added on dine-in bills.',ar:'ست الشام مطبخ سوري بعنوانين في الإسكندرية، لذلك يجيب الموقع فورًا عن سؤالين: ماذا أطلب؟ وأين أقرب فرع؟ تحمل الترويسة ساعات العمل وإجراءات الهاتف وواتساب، ويتيح المنيو بحثًا فوريًا وتنقلًا بين الأقسام، وبطاقتا موقع تفتحان خرائط جوجل، مع ملاحظة تشرح ضريبة 14% على فواتير الصالة.'},
   features:{en:['Instant menu search across dishes and sections','Category navigation with a clear active state','Opening hours and quick contact actions in the header','Two location cards that open Google Maps','A clear 14% dine-in VAT note'],ar:['بحث فوري في الأطباق والأقسام','تصفح للأقسام مع حالة نشطة واضحة','ساعات العمل وإجراءات تواصل سريعة في الترويسة','بطاقتا موقع تفتحان خرائط جوجل','ملاحظة واضحة عن ضريبة 14% للصالة']},
   tech:['HTML5','CSS3','JavaScript','GitHub Pages'],
-  gallery:['assets/img/projects/gallery/set-elsham-logo.jpg']},
- {id:'luxor',featured:false,filters:['sites'],cover:'assets/img/projects/luxor.jpg',
-  name:'Luxor Horizon',nameAr:'لوكسور هورايزون',url:'https://phishscope-ops.github.io/luxor-horizon/',source:'https://github.com/phishscope-ops/luxor-horizon',
-  cat:{en:'Tourism · Website',ar:'سياحة · موقع'},role:{en:'Design & Development',ar:'تصميم وتطوير'},year:{en:'2026',ar:'2026'},loc:{en:'Luxor',ar:'الأقصر'},
-  summary:{en:'A cinematic private-tours site for Luxor: an animated dawn-to-night temple hero, nine filterable tours with hourly itineraries and a WhatsApp trip builder.',ar:'موقع سينمائي لرحلات الأقصر الخاصة: غلاف متحرك للمعابد من الفجر إلى الليل، وتسع رحلات قابلة للتصفية ببرامج يومية مفصلة، ومُنشئ رحلات عبر واتساب.'},
-  about:{en:'Built to beat six competitor Luxor tour sites. The hero is a fully illustrated dawn-to-night scene of the Luxor skyline with animated sun, balloons and river. Nine private tours each have their own page with an hourly itinerary, and a trip-builder composes a ready WhatsApp message so the visitor books in one tap.',ar:'بُني ليتفوق على ستة مواقع منافسة لرحلات الأقصر. الغلاف مشهد مرسوم بالكامل لأفق الأقصر من الفجر إلى الليل بشمس ومناطيد ونهر متحركة. تسع رحلات خاصة لكل منها صفحة ببرنامج يومي مفصّل، ومُنشئ رحلات يجهّز رسالة واتساب جاهزة ليحجز الزائر بضغطة واحدة.'},
-  features:{en:['Animated dawn-to-night illustrated hero of the Luxor skyline','Nine filterable private tours with hourly itinerary pages','WhatsApp trip builder that composes the booking message','Price transparency: every price printed on the card','Fully responsive, fast static site on GitHub Pages'],ar:['غلاف متحرك مرسوم لأفق الأقصر من الفجر إلى الليل','تسع رحلات خاصة قابلة للتصفية بصفحات برامج يومية','مُنشئ رحلات يجهّز رسالة الحجز عبر واتساب','شفافية أسعار: كل سعر مطبوع على البطاقة','موقع سريع متجاوب بالكامل على GitHub Pages']},
-  tech:['HTML5','CSS3','JavaScript','GitHub Pages']},
+  gallery:['assets/img/projects/gallery/set-elsham-logo.jpg']}
 ];
+/* ---------- certificates ---------- */
+/* To add a certificate, push one object into CERTS. No layout work is needed.
+   group  : topic key, matching one of CERT_GROUPS. Certs sharing a group render
+            together, so photos from the same institute or topic stay in one group.
+   date   : completion date as yyyy-mm-dd. Inside a group, newest comes first.
+   images : photos of the certificate, best one first. images[0] is the card image
+            and the main view; any further entries become extra views in the viewer.
+            Leave it as [] and the card shows the "image coming soon" placeholder. */
+const CERT_GROUPS = [
+ {id:'creativa', title:{en:'CREATIVA Portsaid', ar:'CREATIVA Portsaid'}},
+ {id:'youth', title:{en:'Youth Empowered', ar:'Youth Empowered'}},
+ {id:'safety', title:{en:'First aid & safety', ar:'الإسعافات الأولية والسلامة'}},
+ {id:'inance', title:{en:'inance for training', ar:'inance for training'}},
+ {id:'leadership', title:{en:'Leadership Development Institute', ar:'معهد إعداد القادة'}},
+ {id:'campus', title:{en:'Google Developer Student Clubs', ar:'Google Developer Student Clubs'}}
+];
+
+const CERTS = [
+ {id:'creativa-digital-marketing-2026', group:'creativa', date:'2026-11-07',
+  type:{en:'Certificate of Appreciation', ar:'شهادة تقدير'},
+  title:{en:'Digital Marketing training', ar:'تدريب التسويق الرقمي'},
+  issuer:{en:'CREATIVA Portsaid · MCIT · ITIDA · TIEC', ar:'CREATIVA Portsaid · MCIT · ITIDA · TIEC'},
+  period:{en:'6 – 7 November 2026', ar:'٦ – ٧ نوفمبر ٢٠٢٦'},
+  hours:14, ref:'DG-CIH-PSD-2026-0010',
+  points:{en:['Digital marketing training across two days, 14 hours in total.',
+              'Run by CREATIVA Portsaid with the Ministry of Communications and IT, ITIDA and TIEC.',
+              'Signed by Nourhan Nabil, project manager at CREATIVA Portsaid.'],
+          ar:['تدريب في التسويق الرقمي على مدى يومين، ١٤ ساعة في المجموع.',
+              'من تنظيم CREATIVA Portsaid مع وزارة الاتصالات وتكنولوجيا المعلومات وITIDA وTIEC.',
+              'موقعة من نورهان نبيل، مديرة المشروعات في CREATIVA Portsaid.']},
+  images:[{src:'assets/img/certs/creativa-portsaid-digital-marketing.jpg',
+    alt:{en:'CREATIVA Portsaid certificate of appreciation for the Digital Marketing training, awarded to Kazem Salah', ar:'شهادة تقدير من CREATIVA Portsaid لتدريب التسويق الرقمي، ممنوحة لكازم صلاح'}}]},
+
+ {id:'creativa-ai-digital-marketing-2025', group:'creativa', date:'2025-10-30',
+  type:{en:'Certificate of Appreciation', ar:'شهادة تقدير'},
+  title:{en:'AI & Digital Marketing course', ar:'دورة الذكاء الاصطناعي والتسويق الرقمي'},
+  issuer:{en:'CREATIVA Portsaid · MCIT · ITIDA · TIEC', ar:'CREATIVA Portsaid · MCIT · ITIDA · TIEC'},
+  period:{en:'29 – 30 October 2025', ar:'٢٩ – ٣٠ أكتوبر ٢٠٢٥'},
+  hours:6, ref:'AE-CIH-PSD-2025-0019',
+  points:{en:['A six-hour course on AI and digital marketing.',
+              'Run by CREATIVA Portsaid with the Ministry of Communications and IT, ITIDA and TIEC.',
+              'Two days, 29 and 30 October 2025.'],
+          ar:['دورة من ست ساعات في الذكاء الاصطناعي والتسويق الرقمي.',
+              'من تنظيم CREATIVA Portsaid مع وزارة الاتصالات وتكنولوجيا المعلومات وITIDA وTIEC.',
+              'على مدى يومين، ٢٩ و٣٠ أكتوبر ٢٠٢٥.']},
+  images:[{src:'assets/img/certs/creativa-ai-digital-marketing-2025.jpg',
+    alt:{en:'CREATIVA Portsaid certificate for the AI & Digital Marketing course, awarded to Kazem Salah', ar:'شهادة CREATIVA Portsaid لدورة الذكاء الاصطناعي والتسويق الرقمي، ممنوحة لكازم صلاح'}}]},
+
+ {id:'creativa-sales-2025', group:'creativa', date:'2025-05-02',
+  type:{en:'Certificate of Appreciation', ar:'شهادة تقدير'},
+  title:{en:'Sales course', ar:'دورة المبيعات'},
+  issuer:{en:'CREATIVA Portsaid · MCIT · ITIDA · TIEC', ar:'CREATIVA Portsaid · MCIT · ITIDA · TIEC'},
+  period:{en:'24 April – 2 May 2025', ar:'٢٤ أبريل – ٢ مايو ٢٠٢٥'},
+  hours:28, ref:'S-CIH-PSD-2025-0038',
+  points:{en:['A 28-hour sales course.',
+              'Run by CREATIVA Portsaid with the Ministry of Communications and IT, ITIDA and TIEC.',
+              'Held over nine days, 24 April to 2 May 2025.'],
+          ar:['دورة مبيعات من ٢٨ ساعة.',
+              'من تنظيم CREATIVA Portsaid مع وزارة الاتصالات وتكنولوجيا المعلومات وITIDA وTIEC.',
+              'على مدى تسعة أيام، من ٢٤ أبريل إلى ٢ مايو ٢٠٢٥.']},
+  images:[{src:'assets/img/certs/creativa-sales-2025.jpg',
+    alt:{en:'CREATIVA Portsaid certificate for the Sales course, awarded to Kazem Salah', ar:'شهادة CREATIVA Portsaid لدورة المبيعات، ممنوحة لكازم صلاح'}}]},
+
+ {id:'creativa-freelancing-2025', group:'creativa', date:'2025-04-27',
+  type:{en:'Certificate of Appreciation', ar:'شهادة تقدير'},
+  title:{en:'Freelancing course', ar:'دورة العمل الحر'},
+  issuer:{en:'CREATIVA Portsaid · MCIT · ITIDA · TIEC', ar:'CREATIVA Portsaid · MCIT · ITIDA · TIEC'},
+  period:{en:'24 – 27 April 2025', ar:'٢٤ – ٢٧ أبريل ٢٠٢٥'},
+  hours:21, ref:'F-CIH-PSD-2025-0014',
+  points:{en:['A 21-hour freelancing course.',
+              'Run by CREATIVA Portsaid with the Ministry of Communications and IT, ITIDA and TIEC.',
+              'Four days, 24 to 27 April 2025.'],
+          ar:['دورة في العمل الحر من ٢١ ساعة.',
+              'من تنظيم CREATIVA Portsaid مع وزارة الاتصالات وتكنولوجيا المعلومات وITIDA وTIEC.',
+              'أربعة أيام، من ٢٤ إلى ٢٧ أبريل ٢٠٢٥.']},
+  images:[{src:'assets/img/certs/creativa-freelancing-2025.jpg',
+    alt:{en:'CREATIVA Portsaid certificate for the Freelancing course, awarded to Kazem Salah', ar:'شهادة CREATIVA Portsaid لدورة العمل الحر، ممنوحة لكازم صلاح'}}]},
+
+ {id:'creativa-digital-marketing-2025', group:'creativa', date:'2025-03-21',
+  type:{en:'Certificate of Attendance', ar:'شهادة حضور'},
+  title:{en:'Digital Marketing — 35-hour course', ar:'التسويق الرقمي — دورة ٣٥ ساعة'},
+  issuer:{en:'CREATIVA Portsaid · MCIT · ITIDA · TIEC', ar:'CREATIVA Portsaid · MCIT · ITIDA · TIEC'},
+  period:{en:'15 – 21 March 2025', ar:'١٥ – ٢١ مارس ٢٠٢٥'},
+  hours:35, ref:'DM-CIH-PSD-2025-0009',
+  points:{en:['Business and management basics, marketing fundamentals and the promotional mix.',
+              'Digital marketing introduction and models, plus social media marketing.',
+              'Marketing and sales content, and visual content creation using AI.',
+              'Google and SEO, Facebook page management, and Facebook and Instagram ads.'],
+          ar:['أساسيات إدارة الأعمال ومبادئ التسويق والمزيج الترويجي.',
+              'مقدمة التسويق الرقمي ونماذجه، والتسويق عبر السوشيال ميديا.',
+              'محتوى التسويق والمبيعات، وإنشاء المحتوى البصري بالذكاء الاصطناعي.',
+              'Google وSEO، وإدارة صفحة فيسبوك، وإعلانات فيسبوك وإنستجرام.']},
+  images:[{src:'assets/img/certs/creativa-digital-marketing-35h-2025.jpg',
+    alt:{en:'CREATIVA Portsaid certificate of attendance for the 35-hour Digital Marketing course, awarded to Kazem Salah', ar:'شهادة حضور من CREATIVA Portsaid لدورة التسويق الرقمي ٣٥ ساعة، ممنوحة لكازم صلاح'}}]},
+
+ {id:'youth-empowered-space', group:'youth', date:'2026-09-08',
+  type:{en:'Certificate of Completion', ar:'شهادة إتمام'},
+  title:{en:'Space Certificate', ar:'Space Certificate'},
+  issuer:{en:'Coca-Cola HBC Egypt · Youth Empowered (#YE)', ar:'Coca-Cola HBC Egypt · Youth Empowered (#YE)'},
+  period:{en:'8 September 2026', ar:'٨ سبتمبر ٢٠٢٦'},
+  ref:'216C215C',
+  points:{en:['Completed the Space Certificate on the Youth Empowered platform.',
+              'Issued by Coca-Cola HBC Egypt, signed by the sustainability and community manager.',
+              'Completed 8 September 2026.'],
+          ar:['إتمام Space Certificate على منصة Youth Empowered.',
+              'صادرة من Coca-Cola HBC Egypt وموقعة من مدير الاستدامة والمجتمع.',
+              'أُكملت في ٨ سبتمبر ٢٠٢٦.']},
+  images:[{src:'assets/img/certs/youth-empowered-space.jpg',
+    alt:{en:'Coca-Cola HBC Egypt Youth Empowered certificate of completion for the Space Certificate, awarded to Kazem Salah', ar:'شهادة إتمام Space Certificate من Youth Empowered — Coca-Cola HBC Egypt، ممنوحة لكازم صلاح'}}]},
+
+ {id:'bls-first-aid', group:'safety', date:'2026-04-30',
+  type:{en:'Certificate of Achievement', ar:'شهادة إنجاز'},
+  title:{en:'Basic Life Support, CPR and First Aid', ar:'دعم الحياة الأساسي والإنعاش القلبي والإسعافات الأولية'},
+  issuer:{en:'cert.the-paramedics.com', ar:'cert.the-paramedics.com'},
+  period:{en:'30 April 2026', ar:'٣٠ أبريل ٢٠٢٦'},
+  ref:'POR2F066',
+  points:{en:['Basic life support for adults, children and infants.',
+              'CPR, plus the first-aid courses that run with it.',
+              'Issued by an ISO 9001:2015 certified provider; the certificate can be checked with the ID above.'],
+          ar:['دعم الحياة الأساسي للبالغين والأطفال والرضع.',
+              'الإنعاش القلبي، مع دورات الإسعافات الأولية المصاحبة.',
+              'من جهة معتمدة ISO 9001:2015؛ ويمكن التحقق من الشهادة بالرقم أعلاه.']},
+  images:[
+   {src:'assets/img/certs/bls-first-aid-scan.jpg',
+    alt:{en:'Basic Life Support, CPR and First Aid certificate, flat scan', ar:'شهادة دعم الحياة الأساسي والإنعاش القلبي والإسعافات الأولية — نسخة مسطحة'},
+    cap:{en:'The certificate, scanned flat.', ar:'الشهادة بمسح مسطح.'}},
+   {src:'assets/img/certs/bls-first-aid-photo.jpg',
+    alt:{en:'The same certificate held in hand at the training venue', ar:'الشهادة نفسها في اليد داخل مكان التدريب'},
+    cap:{en:'Held at the training venue.', ar:'في مكان التدريب.'}}]},
+
+ {id:'inance-digital-marketing', group:'inance', date:'2025-10-30',
+  type:{en:'Certificate of Attendance', ar:'شهادة حضور'},
+  title:{en:'Digital Marketing workshop', ar:'ورشة التسويق الإلكتروني'},
+  issuer:{en:'inance for training', ar:'inance for training'},
+  period:{en:'29 – 30 October 2025', ar:'٢٩ – ٣٠ أكتوبر ٢٠٢٥'},
+  points:{en:['Digital-marketing jobs with AI: content creation, social media management and paid ads.',
+              'Led by Dr. Abu Bakr Fathy.',
+              'Two-day workshop, 29 and 30 October 2025.'],
+          ar:['وظائف التسويق الإلكتروني بالذكاء الاصطناعي: إنشاء المحتوى وإدارة السوشيال ميديا والإعلانات المدفوعة.',
+              'بقيادة د. أبو بكر فتحي.',
+              'ورشة على مدى يومين، ٢٩ و٣٠ أكتوبر ٢٠٢٥.']},
+  images:[{src:'assets/img/certs/inance-digital-marketing-workshop.jpg',
+    alt:{en:'inance for training certificate of attendance for the digital marketing workshop', ar:'شهادة حضور من inance for training لورشة التسويق الإلكتروني'}}]},
+
+ {id:'leadership-institute-2025', group:'leadership', date:'2025-10-12',
+  type:{en:'Certificate of Appreciation', ar:'شهادة شكر وتقدير'},
+  title:{en:'Strategic planning, institutional development and leadership', ar:'التخطيط الاستراتيجي والتطوير المؤسسي والقيادة والتغيير'},
+  issuer:{en:'Leadership Development Institute · Ministry of Higher Education', ar:'معهد إعداد القادة · وزارة التعليم العالي والبحث العلمي'},
+  period:{en:'1 – 12 October 2025', ar:'١ – ١٢ أكتوبر ٢٠٢٥'},
+  points:{en:['Strategic planning.',
+              'Institutional development.',
+              'Leadership and change management.',
+              'Twelve-day course, 1 to 12 October 2025.'],
+          ar:['التخطيط الاستراتيجي.',
+              'التطوير المؤسسي.',
+              'القيادة وإدارة التغيير.',
+              'دورة على مدى اثني عشر يومًا، من ١ إلى ١٢ أكتوبر ٢٠٢٥.']},
+  images:[
+   {src:'assets/img/certs/leadership-institute-certificate.jpg',
+    alt:{en:'Certificate of appreciation from the Leadership Development Institute, Ministry of Higher Education', ar:'شهادة شكر وتقدير من معهد إعداد القادة بوزارة التعليم العالي'},
+    cap:{en:'The certificate.', ar:'الشهادة.'}},
+   {src:'assets/img/certs/leadership-institute-cohort.jpg',
+    alt:{en:'The full cohort photographed in front of the Leadership Development Institute banner', ar:'صورة الدفعة كاملة أمام بانر معهد إعداد القادة'},
+    cap:{en:'The full cohort, in front of the institute’s banner.', ar:'الدفعة كاملة أمام بانر المعهد.'}},
+   {src:'assets/img/certs/leadership-institute-graduates.jpg',
+    alt:{en:'Five graduates holding their certificates in front of the institute banner', ar:'خمسة من الخريجين يحملون شهاداتهم أمام بانر المعهد'},
+    cap:{en:'Graduates with their certificates.', ar:'الخريجون مع شهاداتهم.'}}]},
+
+ {id:'gdsc-devfest-2023', group:'campus', date:'2023-12-25',
+  type:{en:'Certificate of Appreciation', ar:'شهادة تقدير'},
+  title:{en:'DevFest On Campus Port Said 2023', ar:'DevFest On Campus بورسعيد ٢٠٢٣'},
+  issuer:{en:'Google Developer Student Clubs · Port Said University', ar:'Google Developer Student Clubs · جامعة بورسعيد'},
+  period:{en:'25 December 2023', ar:'٢٥ ديسمبر ٢٠٢٣'},
+  ref:'662I-G4X1JB4G56',
+  points:{en:['Awarded for attending DevFest On Campus Port Said 2023.',
+              'From GDSC Port Said University, for the 2023–2024 academic year.',
+              'Signed by the club lead, Mohamed Mostafa.'],
+          ar:['ممنوحة لحضور DevFest On Campus بورسعيد ٢٠٢٣.',
+              'من GDSC جامعة بورسعيد، للعام الدراسي ٢٠٢٣–٢٠٢٤.',
+              'موقعة من قائد النادي، محمد مصطفى.']},
+  images:[{src:'assets/img/certs/gdsc-devfest-2023.jpg',
+    alt:{en:'Google Developer Student Clubs certificate of appreciation for DevFest On Campus Port Said 2023', ar:'شهادة تقدير من Google Developer Student Clubs لحضور DevFest On Campus بورسعيد ٢٠٢٣'}}]}
+];
+
 let lang = 'en';
 const $ = s => document.querySelector(s);
 const $$ = s => document.querySelectorAll(s);
@@ -736,7 +1034,7 @@ function renderSocials(){
   $('#socials').innerHTML = SOCIALS.map(s => `<a href="${s.url}" target="_blank" rel="noopener" title="${s.label}" aria-label="${s.label}">${s.icon}</a>`).join('');
 }
 function renderAll(){
-  renderMarquee(); renderStory(); renderExp(); renderSkills(); renderFilters(); renderWork(); renderImpact(); renderSocials();
+  renderMarquee(); renderStory(); renderExp(); renderCerts(); renderSkills(); renderFilters(); renderWork(); renderImpact(); renderSocials();
   observeReveals();
 }
 
@@ -774,6 +1072,113 @@ function closeModal(){ $('#modal').classList.remove('open'); document.body.style
 $('#modalClose').addEventListener('click', closeModal);
 $('#modalBg').addEventListener('click', closeModal);
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+/* ---------- certificates: filters, entries, viewer ---------- */
+const certTime = c => Date.parse(c.date + 'T00:00:00Z') || 0;
+let certView = null;
+let certFilter = 'all';
+
+function certCard(c){
+  const img = c.images && c.images[0];
+  const shots = c.images ? c.images.length : 0;
+  const meta = [];
+  if (c.hours) meta.push(lang === 'ar' ? `${c.hours.toLocaleString('ar-EG')} ساعة` : `${c.hours} hours`);
+  if (c.ref) meta.push(`ID · ${c.ref}`);
+  return `<article class="cert-card reveal${img ? ' has-img' : ''}" data-cert="${c.id}"${img ? ' role="button" tabindex="0"' : ''}>
+    <div class="cert-shot${img ? '' : ' placeholder'}">
+      ${img
+        ? `<img src="${img.src}" alt="${L(img.alt)}" loading="lazy">`
+        : `<div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="url(#icoGrad)" stroke-width="1.2" aria-hidden="true"><rect x="2.6" y="4.2" width="18.8" height="12.6" rx="2.2"/><path d="M6.4 8.6h7.2M6.4 12h5.2"/><circle cx="17.4" cy="17.6" r="3.1"/><path d="M17.4 16.3v1.5l1.1.7"/></svg><span>${t('cert.pending')}</span></div>`}
+      ${img ? `<span class="cert-zoom">${t('cert.open')}</span>` : ''}
+      ${shots > 1 ? `<span class="cert-badge">${lang === 'ar' ? shots.toLocaleString('ar-EG') + ' صور' : shots + ' photos'}</span>` : ''}
+    </div>
+    <div class="cert-body">
+      <div class="cert-date">${L(c.period)}</div>
+      <h4>${L(c.title)}</h4>
+      <div class="cert-issuer">${L(c.issuer)}</div>
+      <div class="cert-meta"><span class="cert-type">${L(c.type)}</span>${meta.map(m => `<span>${m}</span>`).join('')}</div>
+    </div>
+  </article>`;
+}
+
+function markTallImages(){
+  $$('#certGrid .cert-shot img').forEach(img => {
+    const mark = () => { if (img.naturalHeight > img.naturalWidth) img.parentElement.classList.add('tall'); };
+    if (img.complete) mark(); else img.addEventListener('load', mark, {once: true});
+  });
+}
+
+function renderCertGrid(){
+  const list = CERTS
+    .filter(c => certFilter === 'all' || c.group === certFilter)
+    .sort((a, b) => certTime(b) - certTime(a));
+  $('#certGrid').innerHTML = list.map(certCard).join('');
+  markTallImages();
+}
+
+function renderCerts(){
+  const groups = CERT_GROUPS.filter(g => CERTS.some(c => c.group === g.id));
+  const items = [{id: 'all', title: {en: 'All certificates', ar: 'كل الشهادات'}}].concat(groups);
+  $('#certFilters').innerHTML = items.map(g =>
+    `<button class="filter-btn${g.id === certFilter ? ' active' : ''}" data-g="${g.id}">${L(g.title)}</button>`).join('');
+  $$('#certFilters .filter-btn').forEach(b => b.addEventListener('click', () => {
+    certFilter = b.dataset.g;
+    $$('#certFilters .filter-btn').forEach(x => x.classList.toggle('active', x === b));
+    renderCertGrid();
+  }));
+  renderCertGrid();
+}
+
+function showCertImage(i){
+  if (!certView || !certView.images[i]) return;
+  const img = certView.images[i];
+  $('#certViewImg').src = img.src;
+  $('#certViewImg').alt = L(img.alt);
+  const cap = $('#certViewCap');
+  const capText = img.cap ? L(img.cap) : '';
+  cap.textContent = capText;
+  cap.style.display = capText ? '' : 'none';
+  $('#certViewThumbs').innerHTML = certView.images.length > 1
+    ? certView.images.map((x, j) => `<button class="cert-thumb${j === i ? ' active' : ''}" data-i="${j}" aria-label="${j + 1}"><img src="${x.src}" alt=""></button>`).join('')
+    : '';
+}
+
+function openCert(id){
+  const c = CERTS.find(x => x.id === id);
+  if (!c || !c.images || !c.images.length) return;
+  certView = c;
+  $('#certViewType').textContent = L(c.type);
+  $('#certViewTitle').textContent = L(c.title);
+  $('#certViewIssuer').textContent = L(c.issuer);
+  const rows = [[t('cert.date'), L(c.period)]];
+  if (c.hours) rows.push([t('cert.hours'), lang === 'ar' ? c.hours.toLocaleString('ar-EG') : String(c.hours)]);
+  if (c.ref) rows.push([t('cert.ref'), c.ref]);
+  $('#certViewRows').innerHTML = rows.map(r => `<div><small>${r[0]}</small><b>${r[1]}</b></div>`).join('');
+  $('#certViewPoints').innerHTML = L(c.points).map(p => `<li>${p}</li>`).join('');
+  $('#certViewPointsWrap').style.display = 'block';
+  showCertImage(0);
+  $('#certView').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeCert(){ $('#certView').classList.remove('open'); document.body.style.overflow = ''; }
+
+$('#certViewClose').addEventListener('click', closeCert);
+$('#certViewBg').addEventListener('click', closeCert);
+$('#certViewThumbs').addEventListener('click', e => {
+  const b = e.target.closest('.cert-thumb');
+  if (b) showCertImage(+b.dataset.i);
+});
+$('#certGrid').addEventListener('click', e => {
+  const card = e.target.closest('.cert-card.has-img');
+  if (card) openCert(card.dataset.cert);
+});
+$('#certGrid').addEventListener('keydown', e => {
+  if (e.key !== 'Enter' && e.key !== ' ') return;
+  const card = e.target.closest('.cert-card.has-img');
+  if (card){ e.preventDefault(); openCert(card.dataset.cert); }
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeCert(); });
 
 /* ---------- reveal on scroll ---------- */
 let io;
