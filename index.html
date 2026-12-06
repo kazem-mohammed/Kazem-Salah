@@ -17,6 +17,7 @@
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="assets/img/profile/kazem-formal.webp" type="image/webp" fetchpriority="high">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -93,6 +94,7 @@ nav.scrolled{background:rgba(246,250,254,.85);backdrop-filter:blur(18px);border-
 .portrait-ring{position:absolute;inset:-14px;border-radius:36px;border:1px dashed rgba(2,132,199,.5);animation:spin 24s linear infinite;z-index:-1}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes glowFloat{from{transform:translate(0,0) scale(1)}to{transform:translate(60px,40px) scale(1.12)}}
+picture{display:contents}
 .chip{position:absolute;background:rgba(255,255,255,.88);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:16px;padding:12px 18px;font-size:13px;box-shadow:0 14px 40px rgba(11,39,64,.16);animation:float 5s ease-in-out infinite}
 .chip b{display:block;font-size:13.5px}
 .chip span{color:var(--muted);font-size:12px}
@@ -414,7 +416,7 @@ body.play .scroll-hint{animation:hIn 1s ease 1.3s both}
     </div>
     <div class="hero-visual">
       <div class="portrait" id="portrait">
-        <img src="assets/img/profile/kazem-formal.jpg" alt="Portrait of Kazem Salah">
+        <picture><source srcset="assets/img/profile/kazem-formal.webp" type="image/webp"><img src="assets/img/profile/kazem-formal.jpg" alt="Portrait of Kazem Salah" width="800" height="1096" fetchpriority="high" decoding="async"></picture>
       </div>
       <div class="portrait-ring"></div>
       <div class="chip chip1"><b data-i18n="chip1t">Media Buying</b><span data-i18n="chip1s">Facebook · Instagram Ads</span></div>
@@ -1009,13 +1011,16 @@ function renderFilters(){
     });
   }));
 }
+function imgW(src){ return src.replace(/\.(jpe?g|png)$/i,'')+'.webp'; }
+function certW(src){ return src.replace(/\.(jpe?g|png)$/i,'')+'-700.webp'; }
+function certWBig(src){ return src.replace(/\.(jpe?g|png)$/i,'')+'-1200.webp'; }
 function renderWork(){
   $('#workGrid').innerHTML = PROJECTS.map(p => `
     <article class="work-card reveal" data-filters="${p.filters.join(' ')}" data-id="${p.id}">
       <div class="thumb">
         <span class="work-cat">${L(p.cat)}</span>
         ${p.featured ? `<span class="work-featured">${t('feat')}</span>` : ''}
-        <img src="${p.cover}" alt="${p.name}" loading="lazy">
+        <picture><source srcset="${imgW(p.cover)}" type="image/webp"><img src="${p.cover}" alt="${p.name}" loading="lazy" decoding="async"></picture>
       </div>
       <div class="work-body">
         <h3>${p.name}</h3>
@@ -1042,7 +1047,7 @@ function renderAll(){
 function openModal(id){
   const p = PROJECTS.find(x => x.id === id);
   if (!p) return;
-  $('#mImg').src = p.cover; $('#mImg').alt = p.name;
+  $('#mImg').src = imgW(p.cover); $('#mImg').onerror = function(){ this.onerror=null; this.src = p.cover; }; $('#mImg').alt = p.name;
   $('#mCat').textContent = L(p.cat);
   $('#mTitle').textContent = lang === 'ar' ? p.nameAr : p.name;
   $('#mSummary').textContent = L(p.summary);
@@ -1055,7 +1060,7 @@ function openModal(id){
   const g = $('#mGalleryWrap');
   if (p.gallery && p.gallery.length){
     g.style.display = 'block';
-    $('#mGallery').innerHTML = p.gallery.map(src => `<img src="${src}" style="width:100%;border-radius:14px;border:1px solid var(--line);aspect-ratio:16/10;object-fit:cover" loading="lazy">`).join('');
+    $('#mGallery').innerHTML = p.gallery.map(src => `<img src="${imgW(src)}" onerror="this.onerror=null;this.src='${src}'" style="width:100%;border-radius:14px;border:1px solid var(--line);aspect-ratio:16/10;object-fit:cover" loading="lazy" decoding="async">`).join('');
     $('#mGallery').style.cssText = 'display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px';
   } else g.style.display = 'none';
   $('#mVisit').href = p.url;
@@ -1087,7 +1092,7 @@ function certCard(c){
   return `<article class="cert-card reveal${img ? ' has-img' : ''}" data-cert="${c.id}"${img ? ' role="button" tabindex="0"' : ''}>
     <div class="cert-shot${img ? '' : ' placeholder'}">
       ${img
-        ? `<img src="${img.src}" alt="${L(img.alt)}" loading="lazy">`
+        ? `<picture><source type="image/webp" srcset="${certW(img.src)} 700w, ${certWBig(img.src)} 1200w" sizes="(max-width:620px) 92vw, 400px"><img src="${img.src}" alt="${L(img.alt)}" loading="lazy" decoding="async"></picture>`
         : `<div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="url(#icoGrad)" stroke-width="1.2" aria-hidden="true"><rect x="2.6" y="4.2" width="18.8" height="12.6" rx="2.2"/><path d="M6.4 8.6h7.2M6.4 12h5.2"/><circle cx="17.4" cy="17.6" r="3.1"/><path d="M17.4 16.3v1.5l1.1.7"/></svg><span>${t('cert.pending')}</span></div>`}
       ${img ? `<span class="cert-zoom">${t('cert.open')}</span>` : ''}
       ${shots > 1 ? `<span class="cert-badge">${lang === 'ar' ? shots.toLocaleString('ar-EG') + ' صور' : shots + ' photos'}</span>` : ''}
@@ -1132,14 +1137,15 @@ function renderCerts(){
 function showCertImage(i){
   if (!certView || !certView.images[i]) return;
   const img = certView.images[i];
-  $('#certViewImg').src = img.src;
+  $('#certViewImg').src = certWBig(img.src);
+  $('#certViewImg').onerror = function(){ this.onerror=null; this.src = img.src; };
   $('#certViewImg').alt = L(img.alt);
   const cap = $('#certViewCap');
   const capText = img.cap ? L(img.cap) : '';
   cap.textContent = capText;
   cap.style.display = capText ? '' : 'none';
   $('#certViewThumbs').innerHTML = certView.images.length > 1
-    ? certView.images.map((x, j) => `<button class="cert-thumb${j === i ? ' active' : ''}" data-i="${j}" aria-label="${j + 1}"><img src="${x.src}" alt=""></button>`).join('')
+    ? certView.images.map((x, j) => `<button class="cert-thumb${j === i ? ' active' : ''}" data-i="${j}" aria-label="${j + 1}"><img src="${certW(x.src)}" onerror="this.onerror=null;this.src='${x.src}'" alt="" loading="lazy" decoding="async"></button>`).join('')
     : '';
 }
 
