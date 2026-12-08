@@ -1011,11 +1011,11 @@ function renderSkills(){
 function renderFilters(){
   const fs = ['all','featured','apps','menus','sites'];
   $('#filters').innerHTML = fs.map((f,i) => `<button class="filter-btn${i===0?' active':''}" data-f="${f}">${t('f.'+f)}</button>`).join('');
-  $$('.filter-btn').forEach(b => b.addEventListener('click', () => {
-    $$('.filter-btn').forEach(x => x.classList.remove('active'));
+  $$('#filters .filter-btn').forEach(b => b.addEventListener('click', () => {
+    $$('#filters .filter-btn').forEach(x => x.classList.remove('active'));
     b.classList.add('active');
     const f = b.dataset.f;
-    $$('.work-card').forEach(c => {
+    $$('#workGrid .work-card').forEach(c => {
       c.classList.toggle('hidden', f !== 'all' && !c.dataset.filters.split(' ').includes(f));
     });
   }));
@@ -1128,6 +1128,7 @@ function renderCertGrid(){
     .sort((a, b) => certTime(b) - certTime(a));
   $('#certGrid').innerHTML = list.map(certCard).join('');
   markTallImages();
+  revealRendered('#certGrid');
 }
 
 function renderCerts(){
@@ -1197,12 +1198,22 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') closeCert();
 
 /* ---------- reveal on scroll ---------- */
 let io;
-function observeReveals(){
-  if (io) io.disconnect();
-  io = new IntersectionObserver(es => es.forEach((e,i) => {
+function observeReveals(scope){
+  if (!io) io = new IntersectionObserver(es => es.forEach(e => {
     if (e.isIntersecting){ setTimeout(() => e.target.classList.add('in'), (e.target.dataset.d || 0)); io.unobserve(e.target); }
   }), { threshold: .12 });
-  $$('.reveal').forEach((el,i) => { el.dataset.d = (i % 4) * 90; io.observe(el); });
+  const root = scope || document;
+  root.querySelectorAll('.reveal:not(.in)').forEach((el,i) => { el.dataset.d = (i % 4) * 90; io.observe(el); });
+}
+/* Anything re-rendered after boot has to be registered with the observer again,
+   otherwise its .reveal cards stay at opacity 0 for good. The safety pass also
+   reveals anything already on screen in case the observer never fires. */
+function revealRendered(sel){
+  observeReveals($(sel));
+  setTimeout(() => $$(sel + ' .reveal:not(.in)').forEach(el => {
+    const r = el.getBoundingClientRect();
+    if (r.top < innerHeight && r.bottom > 0) el.classList.add('in');
+  }), 900);
 }
 
 /* ---------- counters ---------- */
