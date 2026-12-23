@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kazem-salah.github.io/sitemap.xml
+Sitemap: https://kazemsalah.vercel.app/sitemap.xml

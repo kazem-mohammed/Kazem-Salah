@@ -1,12 +1,204 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://kazem-salah.github.io/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kazem-salah.github.io/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kazem-salah.github.io/?lang=ar"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kazem-salah.github.io/"/>
+    <loc>https://kazemsalah.vercel.app/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kazemsalah.vercel.app/?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kazemsalah.vercel.app/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kazemsalah.vercel.app/"/>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://kazemsalah.vercel.app/furniture/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kazemsalah.vercel.app/furniture/?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kazemsalah.vercel.app/furniture/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kazemsalah.vercel.app/furniture/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kazemsalah.vercel.app/food/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kazemsalah.vercel.app/food/?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kazemsalah.vercel.app/food/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kazemsalah.vercel.app/food/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kazemsalah.vercel.app/apps/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kazemsalah.vercel.app/apps/?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kazemsalah.vercel.app/apps/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kazemsalah.vercel.app/apps/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kazemsalah.vercel.app/other/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kazemsalah.vercel.app/other/?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kazemsalah.vercel.app/other/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kazemsalah.vercel.app/other/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kazemsalah.vercel.app/project/masarak/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kazemsalah.vercel.app/project/phishscope/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kazemsalah.vercel.app/project/sharik/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kazemsalah.vercel.app/project/travel/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kazemsalah.vercel.app/project/luxor/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kazemsalah.vercel.app/project/aadati/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kazemsalah.vercel.app/project/beetle/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kazemsalah.vercel.app/project/cups88/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kazemsalah.vercel.app/project/galal/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kazemsalah.vercel.app/project/rawia/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kazemsalah.vercel.app/project/sham/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kazemsalah.vercel.app/project/arafa/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kazemsalah.vercel.app/project/mostafa/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kazemsalah.vercel.app/project/karawia/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kazemsalah.vercel.app/project/awadko/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kazemsalah.vercel.app/project/elhosiny/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kazemsalah.vercel.app/project/ebdaa/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kazemsalah.vercel.app/project/moataz/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kazemsalah.vercel.app/project/abouelsayed/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kazemsalah.vercel.app/project/elalamy/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kazemsalah.vercel.app/project/magico/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kazemsalah.vercel.app/project/zoozsaad/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kazemsalah.vercel.app/project/alzein/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kazemsalah.vercel.app/project/elmasry/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kazemsalah.vercel.app/project/offers/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kazemsalah.vercel.app/project/portfolio/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>
