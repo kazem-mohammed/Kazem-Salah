@@ -114,3 +114,11 @@ body{overflow-x:hidden;max-width:100%}
 .acc:not(.acc-open) .sec-lead{font-size:13.8px;opacity:.85;max-width:60ch}
 .acc:not(.acc-open) .acc-head:hover .sec-title{color:var(--accent)}
 @media(max-width:620px){.acc:not(.acc-open){padding-top:32px;padding-bottom:32px}.acc:not(.acc-open) .sec-lead{font-size:13px}}
+
+/* ---------- avatar replaces the KS mark ---------- */
+.logo b.logo-img{width:38px;height:38px;border-radius:50%;overflow:hidden;background:none;padding:0;display:block;flex:none;box-shadow:0 6px 16px -8px rgba(7,60,110,.55);border:2px solid #fff}
+.logo b.logo-img picture{display:block;width:100%;height:100%}
+.logo b.logo-img img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block}
+@media(max-width:620px){.logo b.logo-img{width:36px;height:36px}}
+/* the floating WhatsApp button stands alone: no back-to-top circle behind it on phones */
+@media(max-width:860px){#toTop{display:none!important}}
