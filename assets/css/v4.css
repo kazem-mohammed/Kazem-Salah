@@ -122,3 +122,10 @@ body{overflow-x:hidden;max-width:100%}
 @media(max-width:620px){.logo b.logo-img{width:38px;height:38px;border-width:2px}}
 /* the floating WhatsApp button stands alone: no blue back-to-top circle behind it */
 #toTop{display:none!important}
+
+/* ---------- LinkedIn in place of the header avatar ---------- */
+.brand{display:flex;align-items:center;gap:10px}
+.li{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:#0a66c2;color:#fff;flex:none;transition:transform .25s,background .25s;box-shadow:0 8px 18px -12px rgba(10,102,194,.9)}
+.li:hover{transform:translateY(-2px);background:#0a5aab}
+.li svg{width:19px;height:19px;fill:currentColor;display:block}
+@media(max-width:620px){.brand{gap:8px}.li{width:34px;height:34px;border-radius:10px}.li svg{width:17px;height:17px}}
