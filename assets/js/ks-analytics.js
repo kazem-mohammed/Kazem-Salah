@@ -13,10 +13,20 @@
     } catch (e) { return 'anon'; }
   }
   var did = rid(window.localStorage, 'ks_vid');
-  var sid = rid(window.sessionStorage, 'ks_sid');
+  var sid = (function () {
+    try {
+      var v = window.sessionStorage.getItem('ks_sid');
+      if (!v) {
+        v = (window.crypto && window.crypto.randomUUID) ? window.crypto.randomUUID()
+          : (Date.now().toString(36) + Math.random().toString(36).slice(2, 10));
+        window.sessionStorage.setItem('ks_sid', v);
+      }
+      return v;
+    } catch (e) { return 'anon'; }
+  })();
 
   function send(event, props) {
-    var p = { distinct_id: did, $session_id: sid, $lib: 'ks-analytics' };
+    var p = { distinct_id: did, $session_id: sid, $lib: 'web' };
     if (props) for (var k in props) if (Object.prototype.hasOwnProperty.call(props, k)) p[k] = props[k];
     var body = JSON.stringify({
       api_key: KEY,
