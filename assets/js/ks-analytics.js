@@ -12,7 +12,17 @@
       return v;
     } catch (e) { return 'anon'; }
   }
-  var did = rid(window.localStorage, 'ks_vid');
+  var did = (function () {
+    try {
+      var v = window.localStorage.getItem('ks_vid');
+      if (!v || !/^[0-9a-f]{8}-/.test(v)) {
+        v = (window.crypto && window.crypto.randomUUID) ? window.crypto.randomUUID()
+          : (Date.now().toString(36) + Math.random().toString(36).slice(2, 10));
+        window.localStorage.setItem('ks_vid', v);
+      }
+      return v;
+    } catch (e) { return 'anon'; }
+  })();
   var sid = (function () {
     try {
       var v = window.sessionStorage.getItem('ks_sid');
@@ -26,7 +36,7 @@
   })();
 
   function send(event, props) {
-    var p = { distinct_id: did, $session_id: sid, $lib: 'web' };
+    var p = { distinct_id: did, $device_id: did, $session_id: sid, $lib: 'web', $lib_version: '1.0.0' };
     if (props) for (var k in props) if (Object.prototype.hasOwnProperty.call(props, k)) p[k] = props[k];
     var body = JSON.stringify({
       api_key: KEY,
