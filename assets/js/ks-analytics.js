@@ -60,6 +60,26 @@
     } catch (e) {}
   }
 
+  function uaInfo() {
+    var ua = navigator.userAgent || '';
+    var info = { browser: 'Other', os: 'Other', device: 'Desktop' };
+    if (/Edg\//.test(ua)) info.browser = 'Edge';
+    else if (/OPR\//.test(ua)) info.browser = 'Opera';
+    else if (/SamsungBrowser/.test(ua)) info.browser = 'Samsung Internet';
+    else if (/Firefox\//.test(ua)) info.browser = 'Firefox';
+    else if (/Chrome\//.test(ua)) info.browser = 'Chrome';
+    else if (/Safari\//.test(ua)) info.browser = 'Safari';
+    if (/Windows/.test(ua)) info.os = 'Windows';
+    else if (/iPhone|iPad|iPod/.test(ua)) info.os = 'iOS';
+    else if (/Android/.test(ua)) info.os = 'Android';
+    else if (/Mac OS X/.test(ua)) info.os = 'Mac OS X';
+    else if (/Linux/.test(ua)) info.os = 'Linux';
+    if (/iPad|Tablet/.test(ua)) info.device = 'Tablet';
+    else if (/Mobile|iPhone|Android/.test(ua)) info.device = 'Mobile';
+    return info;
+  }
+  var ua = uaInfo();
+
   window.POSTHOG_KEY = KEY;
   if (!window.posthog) window.posthog = { capture: function (name, props) { send(name, props || {}); } };
   window.ksSend = send;
@@ -70,7 +90,11 @@
     $host: location.host,
     $referrer: document.referrer || '',
     $title: document.title,
-    site_lang: document.documentElement.lang || ''
+    site_lang: document.documentElement.lang || '',
+    $browser: ua.browser,
+    $os: ua.os,
+    $device_type: ua.device,
+    $useragent: navigator.userAgent || ''
   };
   try {
     var u = new URL(location.href);
